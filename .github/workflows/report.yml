@@ -22,10 +22,10 @@ jobs:
       RUN: ${{ github.event.workflow_run.id }}
       WHAT: ${{ github.event.action }}
     steps:
-      - uses: actions/checkout@v7
       - name: Write down what the build did
         run: |
           mkdir report
+          exec 2> report/errors.txt
           gh run view "$RUN" --json conclusion,createdAt,event,headSha,jobs,status,updatedAt,url > report/run.json
           if [ "$WHAT" = completed ]; then
             gh run view "$RUN" --log > log.txt || echo "no log" > log.txt
@@ -33,18 +33,19 @@ jobs:
             grep "Make the image" log.txt | tail -n 300 > report/image.txt || true
             gh run view "$RUN" --log-failed 2> /dev/null | tail -n 1500 > report/failed.txt || true
             if gh release view --json assets,isDraft,isPrerelease,name,tagName,targetCommitish > report/release.json; then
-              gh release download --dir zips
+              gh release download --pattern "*.zip" --dir zips
+              mkdir files
               for zip in zips/*.zip; do name=$(basename "$zip" .zip); unzip -q "$zip" -d "files/$name"; done
               (cd files && find . -type f -not -path "*/licences/*" -exec sha256sum {} + | sort -k 2) > report/sums.txt
             fi
           fi
           ls -la report
       - name: Put it on the branch
+        if: ${{ !cancelled() }}
         run: |
+          git init -q -b report .
           git config user.name "West Wind Lab"
           git config user.email "west-wind-lab@users.noreply.github.com"
-          git checkout -q --orphan report-now
-          git rm -rfq --cached .
-          git add -f report
+          git add report
           git commit -qm "$WHAT: run $RUN"
-          git push -qf origin HEAD:report
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GH_REPO" report
