@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/A13-two-cores` checks. The
+# runs, with a serial port for each core, are in capture.sh; it also builds
+# "together", which needs the PC's own compiler.
+
+[[build]]
+app = "station"
+board = "esp32_devkitc/esp32/procpu"
+sysbuild = true
+
+[[build]]
+name = "station-qemu"
+app = "station"
+board = "esp32_devkitc/esp32/procpu/qemu"
+sysbuild = true

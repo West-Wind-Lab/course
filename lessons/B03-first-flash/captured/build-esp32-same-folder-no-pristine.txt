@@ -1,0 +1,2 @@
+ERROR: Build directory /work/build/b03/ws/build targets board nucleo_f401re, but board esp32_devkitc/esp32/procpu was specified. (Clean the directory, use --pristine, or use --build-dir to specify a different one.)
+FATAL ERROR: refusing to proceed without --force due to above error

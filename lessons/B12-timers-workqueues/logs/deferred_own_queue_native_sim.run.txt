@@ -1,0 +1,15 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.110,000] <inf> app: blink 1 in sysworkq, ignored 0
+[00:00:00.210,000] <inf> app: blink 2 in sysworkq, ignored 0
+[00:00:00.310,000] <inf> app: blink 3 in sysworkq, ignored 0
+[00:00:00.310,000] <inf> app: report: start in slow_q
+[00:00:00.410,000] <inf> app: blink 4 in sysworkq, ignored 0
+[00:00:00.510,000] <inf> app: blink 5 in sysworkq, ignored 0
+[00:00:00.560,000] <inf> app: report: done
+[00:00:00.610,000] <inf> app: blink 6 in sysworkq, ignored 0
+[00:00:00.710,000] <inf> app: blink 7 in sysworkq, ignored 0
+[00:00:00.810,000] <inf> app: blink 8 in sysworkq, ignored 0
+[00:00:00.910,000] <inf> app: blink 9 in sysworkq, ignored 0
+[00:00:01.010,000] <inf> app: blink 10 in sysworkq, ignored 0
+
+Stopped at 1.050s

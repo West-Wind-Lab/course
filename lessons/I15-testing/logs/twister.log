@@ -1,0 +1,20 @@
+WARNING: Couldn't create 'parsetab'. [Errno 13] Permission denied: '/opt/zephyrproject/zephyr/scripts/pylib/twister/parsetab.py'
+INFO    - Using Ninja..
+INFO    - Zephyr version: v4.5.0
+INFO    - Using 'zephyr/gnu' toolchain variant.
+INFO    - Building initial testsuite list...
+INFO    - Built testsuite list in 0.00 seconds
+INFO    - Writing JSON report /tmp/twister/testplan.json
+INFO    - JOBS: 2
+INFO    - Adding tasks to the queue...
+INFO    - Added initial list of jobs to queue
+
+INFO    - 3 test scenarios (6 configurations) selected, 2 configurations filtered (2 by static filter, 0 at runtime).
+INFO    - 4 of 4 executed test configurations passed (100.00%), 0 built (not run), 0 failed, 0 errored, with no warnings in 51.18 seconds.
+INFO    - 8 of 8 executed test cases passed (100.00%) on 2 out of total 1784 platforms (0.11%).
+INFO    - 4 test configurations executed on platforms, 0 test configurations were only built.
+INFO    - Saving reports...
+INFO    - Writing JSON report /tmp/twister/twister.json
+INFO    - Writing xunit report /tmp/twister/twister.xml...
+INFO    - Writing xunit report /tmp/twister/twister_report.xml...
+INFO    - Run completed

@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: main: nothing left to do, returning
+[00:00:00.000,000] <inf> app: LED on
+[00:00:00.000,000] <inf> app: temperature 25.3 C
+[00:00:00.510,000] <inf> app: LED off
+[00:00:01.020,000] <inf> app: LED on
+[00:00:01.310,000] <inf> app: temperature 25.6 C
+[00:00:01.530,000] <inf> app: LED off
+[00:00:02.040,000] <inf> app: LED on
+[00:00:02.550,000] <inf> app: LED off
+[00:00:02.620,000] <inf> app: temperature 25.9 C
+
+Stopped at 3.000s

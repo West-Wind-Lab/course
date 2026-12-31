@@ -1,0 +1,7 @@
+⠋ Connecting to /dev/pts/0... OK
+/tmp/f3/station/zephyr/zephyr.signed.bin ━━━━━━━━━━━━━━ 100.0% • 160.3/160.3 kB • 2.0 kB/s • 0:00:00
+⠙ Waiting for image states... OK
+⠸ Marking uploaded image for test upgrade... OK
+⠋ Waiting for response to ResetWrite... OK
+Upgrade complete.
+The device may take a few minutes to boot the new image.

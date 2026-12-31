@@ -1,0 +1,45 @@
+[0;39m*** Booting Zephyr OS build v4.5.0 ***
+[0;39m[0;39m[00:00:00.000,000] [0m<inf> app: main: nothing left to do, returning[0m
+[0;39m[0;39m[00:00:00.000,000] [0m<inf> app: LED on[0m
+[0;39m[0;39m[00:00:00.000,000] [0m<inf> app: temperature 25.3 C[0m
+[m
+[1;32muart:~$ [m[0;39m[0;39m[00:00:00.510,000] [0m<inf> app: LED off[0m
+[8D[J[00:00:00.510,000] [0m<inf> app: LED off[0m
+[1;32muart:~$ [m[0;39m[0;39m[00:00:01.020,000] [0m<inf> app: LED on[0m
+[8D[J[00:00:01.020,000] [0m<inf> app: LED on[0m
+[1;32muart:~$ [mkernel thread list
+Scheduler: 0 since last call
+Threads:
+ 0x8061520 sensor    
+	options: 0x0, priority: 7 timeout: 8
+	state: sleeping, entry: 0x8049d85
+	stack size 1024, unused 1000, usage 24 / 1024 (2 %)
+
+ 0x80615e0 blink     
+	options: 0x0, priority: 7 timeout: 22
+	state: sleeping, entry: 0x8049c9c
+	stack size 1024, unused 1000, usage 24 / 1024 (2 %)
+
+*0x8061a20 shell_uart
+	options: 0x0, priority: 14 timeout: 0
+	state: queued, entry: 0x804f05b
+	stack size 2048, unused 2024, usage 24 / 2048 (1 %)
+
+ 0x8062380 idle      
+	options: 0x1, priority: 15 timeout: 0
+	state: , entry: 0x805309d
+	stack size 256, unused 232, usage 24 / 256 (9 %)
+
+[1;32muart:~$ [m[0;39m[0;39m[00:00:01.310,000] [0m<inf> app: temperature 25.6 C[0m
+[8D[J[00:00:01.310,000] [0m<inf> app: temperature 25.6 C[0m
+[1;32muart:~$ [m[0;39m[0;39m[00:00:01.530,000] [0m<inf> app: LED off[0m
+[8D[J[00:00:01.530,000] [0m<inf> app: LED off[0m
+[1;32muart:~$ [m[0;39m[0;39m[00:00:02.040,000] [0m<inf> app: LED on[0m
+[8D[J[00:00:02.040,000] [0m<inf> app: LED on[0m
+[1;32muart:~$ [m[0;39m[0;39m[00:00:02.550,000] [0m<inf> app: LED off[0m
+[8D[J[00:00:02.550,000] [0m<inf> app: LED off[0m
+[1;32muart:~$ [m[0;39m[0;39m[00:00:02.620,000] [0m<inf> app: temperature 25.9 C[0m
+[8D[J[00:00:02.620,000] [0m<inf> app: temperature 25.9 C[0m
+[1;32muart:~$ [m[0;39m[0;39m
+Stopped at 3.000s
+[0;39m

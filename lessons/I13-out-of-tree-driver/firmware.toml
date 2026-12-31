@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/I13-out-of-tree-driver`
+# checks. The build that must fail runs in capture.sh.
+
+[[build]]
+app = "thermo/app"
+board = "native_sim"
+name = "app-native_sim"
+seconds = 3
+expect = ["21.500 C", "0.500 C", "-5.500 C"]
+
+[[build]]
+app = "thermo/app"
+board = "nucleo_f401re"
+name = "app-nucleo_f401re"

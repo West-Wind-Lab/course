@@ -1,0 +1,10 @@
+*** Booting Zephyr OS build v4.5.0 ***
+node app on native_sim/native, a reading every 100 ms
+[00:00:00.000,000] <dbg> payload.payload: 24250 -> "24.25 C"
+uplink: 24.25 C
+[00:00:00.110,000] <dbg> payload.payload: 24310 -> "24.31 C"
+uplink: 24.31 C
+[00:00:00.220,000] <dbg> payload.payload: -500 -> "-0.50 C"
+uplink: -0.50 C
+
+Stopped at 1.000s

@@ -1,0 +1,20 @@
+=== updating hal_stm32 (modules/hal/stm32):
+--- hal_stm32: initializing
+Initialized empty Git repository in /home/user/zephyrproject/modules/hal/stm32/.git/
+--- hal_stm32: fetching, need revision c9550199186236d610092f4005f8c9bae2a6bfcf
+remote: Enumerating objects: 55137, done.
+remote: Counting objects: 100% (86/86), done.
+remote: Compressing objects: 100% (59/59), done.
+Receiving objects:  99% (54586/55137), 156.92 MiB | 16.39 MiB/sremote: Total 55137 (delta 46), reused 27 (delta 27), pack-reused 55051 (from 3)
+Receiving objects: 100% (55137/55137), 166.53 MiB | 15.77 MiB/s, done.
+Resolving deltas: 100% (48742/48742), done.
+From https://github.com/zephyrproject-rtos/hal_stm32
+ * [new branch]        main        -> refs/west/main
+ * [new branch]        master      -> refs/west/master
+ * [new branch]        v3.7-branch -> refs/west/v3.7-branch
+ * [new branch]        v4.4-branch -> refs/west/v4.4-branch
+Updating files: 100% (8337/8337), done.
+HEAD is now at c9550199 lib: stm32_psa_crypto_drivers: AES authenticated encryption HAL driver
+HEAD is now at c9550199 lib: stm32_psa_crypto_drivers: AES authenticated encryption HAL driver
+=== updating hal_tdk (modules/hal/tdk):
+--- hal_tdk: initializing

@@ -1,0 +1,15 @@
+*** Booting Zephyr OS build v4.5.0 ***
+main       queued
+t_ready    queued
+t_sleeper  sleeping
+t_waiter   pending
+t_ender    dead
+-- suspend t_ready, give the semaphore
+t_ready    suspended
+t_waiter   dead
+-- resume t_ready, then main sleeps
+t_ready    queued
+ready: my turn at last
+t_ready    dead
+
+Stopped at 2.000s

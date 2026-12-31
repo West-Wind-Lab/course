@@ -1,0 +1,29 @@
+INFO    - Using Ninja..
+INFO    - Zephyr version: v4.5.0
+INFO    - Using 'zephyr/gnu' toolchain variant.
+INFO    - Selecting all possible platforms per testsuite scenario
+INFO    - Building initial testsuite list...
+INFO    - Built testsuite list in 0.04 seconds
+INFO    - Writing JSON report /tmp/night/testplan.json
+INFO    - JOBS: 2
+INFO    - Adding tasks to the queue...
+INFO    - Added initial list of jobs to queue
+INFO    - 1/8 nucleo_f401re/stm32f401xe station.wire                                       NOT RUN (build <zephyr/gnu>)
+INFO    - 2/8 esp32_devkitc/esp32/procpu/qemu station.wire                                 NOT RUN (build <zephyr/gnu>)
+INFO    - 3/8 nucleo_f401re/stm32f401xe station.report                                     NOT RUN (build <zephyr/gnu>)
+INFO    - 4/8 esp32_devkitc/esp32/procpu/qemu station.report                               NOT RUN (build <zephyr/gnu>)
+INFO    - 5/8 native_sim/native         station.report                                     PASSED (native 0.005s <host/gnu>)
+INFO    - 6/8 nucleo_f401re/stm32f401xe station.average                                    NOT RUN (build <zephyr/gnu>)
+INFO    - 7/8 esp32_devkitc/esp32/procpu/qemu station.average                              NOT RUN (build <zephyr/gnu>)
+INFO    - 8/8 native_sim/native         station.average                                    PASSED (native 0.002s <host/gnu>)
+
+INFO    - 3 test scenarios (5313 configurations) selected, 5305 configurations filtered (5305 by static filter, 0 at runtime).
+INFO    - 2 of 8 executed test configurations passed (25.00%), 6 built (not run), 0 failed, 0 errored, with no warnings in 124.00 seconds.
+INFO    - 3 of 3 executed test cases passed (100.00%) on 1 out of total 1784 platforms (0.06%).
+INFO    - 8 selected test cases not executed: 8 not run (built only).
+INFO    - 2 test configurations executed on platforms, 6 test configurations were only built.
+INFO    - Saving reports...
+INFO    - Writing JSON report /tmp/night/twister.json
+INFO    - Writing xunit report /tmp/night/twister.xml...
+INFO    - Writing xunit report /tmp/night/twister_report.xml...
+INFO    - Run completed

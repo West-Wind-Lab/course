@@ -1,0 +1,23 @@
+# Every build `python3 tools/build_lesson.py lessons/B07-first-overlay` runs.
+# `expect` lines are checked on native_sim.
+#
+# Builds shown in the video that fail on purpose are NOT listed here
+# (tools/build_lesson.py must pass): the ESP32 build without the overlay and
+# the build without CONFIG_GPIO. capture.sh makes them, with the logs in logs/
+# (README.md lists the commands).
+
+[[build]]
+app = "led_button"
+board = "nucleo_f401re"
+
+# boards/esp32_devkitc_esp32_procpu.overlay is found by name.
+[[build]]
+app = "led_button"
+board = "esp32_devkitc/esp32/procpu"
+
+# boards/native_sim.overlay adds the button native_sim lacks.
+[[build]]
+app = "led_button"
+board = "native_sim"
+expect = ["*** Booting Zephyr OS build v4.5.0 ***",
+          "Ready on native_sim/native: press the button", "Button released"]

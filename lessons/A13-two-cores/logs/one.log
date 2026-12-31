@@ -1,0 +1,3 @@
+the first thread starts on core 0
+the second thread starts on core 0
+both done after 1940 ms

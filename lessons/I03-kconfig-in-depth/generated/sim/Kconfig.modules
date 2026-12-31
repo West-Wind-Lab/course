@@ -1,0 +1,33 @@
+menu "node (/home/you/node-workspace/node)"
+osource "/home/you/node-workspace/node/Kconfig"
+config ZEPHYR_NODE_MODULE
+	bool
+	default y
+endmenu
+menu "cmsis_6 (/home/you/node-workspace/modules/hal/cmsis_6)"
+osource "$(ZEPHYR_CMSIS_6_KCONFIG)"
+config ZEPHYR_CMSIS_6_MODULE
+	bool
+	default y
+endmenu
+menu "hal_espressif (/home/you/node-workspace/modules/hal/espressif)"
+osource "/home/you/node-workspace/modules/hal/espressif/zephyr/Kconfig"
+config ZEPHYR_HAL_ESPRESSIF_MODULE
+	bool
+	default y
+
+config ZEPHYR_HAL_ESPRESSIF_MODULE_BLOBS
+	bool
+endmenu
+config ZEPHYR_HAL_STM32_MODULE
+	bool
+	default y
+
+config ZEPHYR_HAL_STM32_MODULE_BLOBS
+	bool
+menu "picolibc (/home/you/node-workspace/modules/lib/picolibc)"
+osource "/home/you/node-workspace/modules/lib/picolibc/zephyr/Kconfig"
+config ZEPHYR_PICOLIBC_MODULE
+	bool
+	default y
+endmenu

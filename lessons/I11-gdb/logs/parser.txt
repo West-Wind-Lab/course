@@ -1,0 +1,3 @@
+Input file /work/videos/29-gdb/code/logs/dump.run.txt
+Output file /tmp/core.bin
+Bytes written 13489

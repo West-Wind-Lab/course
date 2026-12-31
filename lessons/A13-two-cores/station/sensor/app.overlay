@@ -1,0 +1,35 @@
+#include <zephyr/dt-bindings/pinctrl/esp32-pinctrl.h>
+#include "../shared/link.dtsi"
+
+/ {
+	chosen {
+		zephyr,ipc_shm = &to_station;
+		zephyr,console = &uart1;
+	};
+};
+
+&link {
+	tx-region = <&to_station>;
+	rx-region = <&to_sensor>;
+	mboxes = <&bell 1>, <&bell 0>;
+};
+
+/* its own serial port: TX is pin 17 */
+&pinctrl {
+	sensor_uart: sensor_uart {
+		group1 {
+			pinmux = <UART1_TX_GPIO17>;
+		};
+		group2 {
+			pinmux = <UART1_RX_GPIO16>;
+			bias-pull-up;
+		};
+	};
+};
+
+&uart1 {
+	status = "okay";
+	current-speed = <115200>;
+	pinctrl-0 = <&sensor_uart>;
+	pinctrl-names = "default";
+};

@@ -1,0 +1,66 @@
+z_arm_reset () at /opt/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+147	    ldr r0, =z_main_stack + CONFIG_MAIN_STACK_SIZE
+== table
+0x00000000: 0x200018d8
+0x00000004: 0x00000779
+z_main_stack + 1020 in section noinit
+z_arm_reset + 1 in section text
+== start
+pc: 0x00000778
+sp: 0x200018d8
+z_arm_reset in section text
+== reset
+#0  z_arm_reset () at /opt/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+147	    ldr r0, =z_main_stack + CONFIG_MAIN_STACK_SIZE
+148	    msr msp, r0
+157	    movs.n r0, #0
+158	    ldr r1, =z_sys_post_kernel
+159	    strb r0, [r1]
+183	    movs.n r0, #_EXC_IRQ_DEFAULT_PRIO
+184	    msr BASEPRI, r0
+213	    ldr r0, =z_interrupt_stacks
+214	    ldr r1, =CONFIG_ISR_STACK_SIZE + MPU_GUARD_ALIGN_AND_SIZE
+215	    adds r0, r0, r1
+216	    msr PSP, r0
+217	    mrs r0, CONTROL
+218	    movs r1, #(2 | CONTROL_ARM_PAC_MASK | CONTROL_ARM_BTI_MASK)
+219	    orrs r0, r1 /* CONTROL_SPSEL_Msk */
+220	    msr CONTROL, r0
+z_arm_reset () at /opt/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:226
+226	    isb
+233	    bl z_prep_c
+z_prep_c () at /opt/zephyrproject/zephyr/arch/arm/core/cortex_m/prep_c.c:202
+202		relocate_vector_table();
+== memory
+in flash: 7
+in RAM: 0
+Breakpoint 1 at 0x11b4: file /opt/zephyrproject/zephyr/kernel/init.c, line 541.
+
+Breakpoint 1, z_cstart () at /opt/zephyrproject/zephyr/kernel/init.c:541
+541		z_sys_init_run_level(INIT_LEVEL_EARLY);
+== c ready
+in flash: 7
+in RAM: 7
+Breakpoint 2 at 0xdc: file /work/videos/45-from-reset-to-main/code/boot/src/main.c, line 20.
+
+Breakpoint 2, before_kernel () at /work/videos/45-from-reset-to-main/code/boot/src/main.c:20
+20		calls++;
+== before_kernel
+z_interrupt_stacks + 4040 in section noinit
+Breakpoint 3 at 0x114: file /work/videos/45-from-reset-to-main/code/boot/src/main.c, line 27.
+
+Breakpoint 3, after_kernel () at /work/videos/45-from-reset-to-main/code/boot/src/main.c:27
+27		calls++;
+== after_kernel
+z_main_stack + 944 in section noinit
+#0  after_kernel () at /work/videos/45-from-reset-to-main/code/boot/src/main.c:27
+#1  0x00001076 in z_sys_init_run_level (level=level@entry=INIT_LEVEL_POST_KERNEL) at /opt/zephyrproject/zephyr/kernel/init.c:233
+#2  0x00001094 in bg_thread_main (unused1=<optimized out>, unused2=<optimized out>, unused3=<optimized out>) at /opt/zephyrproject/zephyr/kernel/init.c:295
+#3  0x0000021a in z_thread_entry (entry=0x107d <bg_thread_main>, p1=0x0 <z_early_rand_get>, p2=0x0 <z_early_rand_get>, p3=0x0 <z_early_rand_get>) at /opt/zephyrproject/zephyr/kernel/sys/thread_entry.c:60
+Breakpoint 4 at 0x144: file /work/videos/45-from-reset-to-main/code/boot/src/main.c, line 46.
+
+Breakpoint 4, main () at /work/videos/45-from-reset-to-main/code/boot/src/main.c:46
+46		printk("main: %d calls before me\n", calls);
+== main
+calls: 4
+[Inferior 1 (process 1) detached]

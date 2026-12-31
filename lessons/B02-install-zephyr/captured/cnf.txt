@@ -1,0 +1,5 @@
+--- bash alone:
+bash: west: command not found
+--- Ubuntu 26.04 (package command-not-found), a user with sudo:
+Command 'west' not found, but can be installed with:
+sudo apt install west

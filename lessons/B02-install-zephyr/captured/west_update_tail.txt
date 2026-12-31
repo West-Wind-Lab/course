@@ -1,0 +1,14 @@
+=== updating zephyr-xenlib (modules/lib/zephyr-xenlib):
+--- zephyr-xenlib: initializing
+Initialized empty Git repository in /home/user/zephyrproject/modules/lib/zephyr-xenlib/.git/
+--- zephyr-xenlib: fetching, need revision 8b13d0b709314b7de6cb5877c286d52e71095cc8
+remote: Enumerating objects: 2089, done.
+remote: Counting objects: 100% (737/737), done.
+remote: Compressing objects: 100% (244/244), done.
+Receiving objects:  93% (1943/2089)remote: Total 2089 (delta 541), reused 546 (delta 484), pack-reused 1352 (from 2)
+Receiving objects: 100% (2089/2089), 809.42 KiB | 10.25 MiB/s, done.
+Resolving deltas: 100% (1110/1110), done.
+From https://github.com/zephyrproject-rtos/zephyr-xenlib
+ * [new branch]      main       -> refs/west/main
+HEAD is now at 8b13d0b xenstore-srv: include shared API from server header
+HEAD is now at 8b13d0b xenstore-srv: include shared API from server header

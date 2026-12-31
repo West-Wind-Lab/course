@@ -1,0 +1,9 @@
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      149952 B    4194048 B      3.58%
+     iram0_0_seg:       42496 B       221 KB     18.78%
+     dram0_0_seg:       12896 B       192 KB      6.56%
+     irom0_0_seg:       18880 B     11456 KB      0.16%
+    rtc_iram_seg:           0 B         8 KB      0.00%
+    rtc_slow_seg:          56 B       8168 B      0.69%
+    rtc_data_seg:           0 B         8 KB      0.00%
+        IDT_LIST:           0 B         8 KB      0.00%

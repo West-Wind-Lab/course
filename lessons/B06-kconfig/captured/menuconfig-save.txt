@@ -1,0 +1,3 @@
+Loaded configuration '/work/build/b06/m/zephyr/.config'
+LOG = n
+Configuration saved to '/work/build/b06/m/zephyr/.config'

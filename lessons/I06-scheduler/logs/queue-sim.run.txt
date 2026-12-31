@@ -1,0 +1,14 @@
+*** Booting Zephyr OS build v4.5.0 ***
+  0.0 ms  idle
+ 11.0 ms  A
+ 21.0 ms  urgent
+ 26.0 ms  A
+ 47.0 ms  B
+ 67.0 ms  C
+ 87.0 ms  A
+ 87.0 ms  B
+ 97.0 ms  C
+117.0 ms  idle
+301.0 ms  main
+
+Stopped at 2.000s

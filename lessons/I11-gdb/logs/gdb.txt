@@ -1,0 +1,20 @@
++target remote localhost:1234
+sys_heap_aligned_realloc (heap=..., ptr=..., align=..., bytes=...) at /opt/zephyrproject/zephyr/lib/heap/heap.c:782
+782	{
++backtrace
+#0  sys_heap_aligned_realloc (heap=..., ptr=..., align=..., bytes=...) at /opt/zephyrproject/zephyr/lib/heap/heap.c:782
+#1  0x0000506a in do_job (job=...) at /work/videos/29-gdb/code/crash/src/main.c:26
+#2  0x000001c6 in work (a=..., b=..., c=...) at /work/videos/29-gdb/code/crash/src/main.c:35
+#3  0x000017e2 in z_thread_entry (entry=..., p1=..., p2=..., p3=...) at /opt/zephyrproject/zephyr/kernel/sys/thread_entry.c:60
++frame 2
+#2  0x000001c6 in work (a=..., b=..., c=...) at /work/videos/29-gdb/code/crash/src/main.c:35
+35			do_job(job);
++print *job
+$1 = {name = 0x6f60 "pressure", run = 0x0 <sys_heap_aligned_realloc>, value = 1013}
++info threads
+  Id   Target Id                                                          Frame 
+* 1    Thread 1 (name: worker, state: 0x80, user_options: 0x0, prio: 0x5) sys_heap_aligned_realloc (heap=..., ptr=..., align=..., bytes=...) at /opt/zephyrproject/zephyr/lib/heap/heap.c:782
+  2    Thread 2 (name: buttons, state: 0x2, user_options: 0x0, prio: 0x6) __ISB () at /opt/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h:175
+  3    Thread 3 (name: logging, state: 0x2, user_options: 0x0, prio: 0xe) __ISB () at /opt/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h:175
+  4    Thread 4 (name: idle, state: 0x0, user_options: 0x1, prio: 0xf)    __ISB () at /opt/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h:175
+  5    Thread 5 (name: main, state: 0x4, user_options: 0x1, prio: 0x0)    __ISB () at /opt/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h:175

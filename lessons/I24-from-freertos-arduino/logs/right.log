@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.5.0 ***
+motor: at 1010 ms
+logger: at 1310 ms
+motor: at 2020 ms
+logger: at 2320 ms
+motor: at 3030 ms
+logger: at 3330 ms
+motor: at 4040 ms
+logger: at 4340 ms
+motor: at 5050 ms
+logger: at 5350 ms
+motor: at 6060 ms
+logger: at 6360 ms

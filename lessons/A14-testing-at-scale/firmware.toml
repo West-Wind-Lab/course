@@ -1,0 +1,19 @@
+# Builds `python3 tools/build_lesson.py lessons/A14-testing-at-scale` checks.
+# The Twister runs are in capture.sh.
+
+[[build]]
+name = "report"
+app = "station/tests/report"
+board = "native_sim"
+seconds = 1
+expect = ["PROJECT EXECUTION SUCCESSFUL"]
+
+[[build]]
+name = "report-nucleo"
+app = "station/tests/report"
+board = "nucleo_f401re"
+
+[[build]]
+name = "wire-nucleo"
+app = "station/tests/wire"
+board = "nucleo_f401re"

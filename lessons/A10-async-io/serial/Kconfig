@@ -1,0 +1,5 @@
+source "Kconfig.zephyr"
+
+config APP_WHOLE_LINES
+	bool "Put the pieces together before a line counts"
+	default y

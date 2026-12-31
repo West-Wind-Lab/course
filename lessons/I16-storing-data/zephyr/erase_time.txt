@@ -1,0 +1,2 @@
+				/* maximum erase time (ms) for a 128K sector */
+				max-erase-time = <4000>;

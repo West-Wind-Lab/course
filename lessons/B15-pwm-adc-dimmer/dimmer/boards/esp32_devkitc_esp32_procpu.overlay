@@ -1,0 +1,58 @@
+/* The knob: a potentiometer on GPIO34 (ADC1 channel 6, adc0 here), read
+ * with 12 dB attenuation (ADC_GAIN_1_4). The LED: B07's, with its 330 ohm
+ * resistor from GPIO2 to GND, now driven by LEDC channel 0.
+ */
+#include <zephyr/dt-bindings/pwm/pwm.h>
+
+/ {
+	aliases {
+		pwm-led0 = &lamp;
+	};
+
+	pwmleds {
+		compatible = "pwm-leds";
+		lamp: lamp {
+			pwms = <&ledc0 0 PWM_MSEC(1) PWM_POLARITY_NORMAL>;
+		};
+	};
+
+	zephyr,user {
+		io-channels = <&adc0 6>;
+	};
+};
+
+&pinctrl {
+	ledc0_default: ledc0_default {
+		group1 {
+			pinmux = <LEDC_CH0_GPIO2>;
+			output-enable;
+		};
+	};
+};
+
+&ledc0 {
+	pinctrl-0 = <&ledc0_default>;
+	pinctrl-names = "default";
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	channel0@0 {
+		reg = <0x0>;
+		timer = <0>;
+	};
+};
+
+&adc0 {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	channel@6 {
+		reg = <6>;
+		zephyr,gain = "ADC_GAIN_1_4";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+		zephyr,resolution = <12>;
+	};
+};

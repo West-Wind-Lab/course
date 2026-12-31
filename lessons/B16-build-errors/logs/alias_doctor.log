@@ -1,0 +1,65 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /opt/zephyrproject/field
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: nucleo_f401re, qualifiers: stm32f401xe
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /opt/zephyrproject/zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts
+-- Generated zephyr.dts: /opt/zephyrproject/build/zephyr/zephyr.dts
+-- Generated pickled edt: /opt/zephyrproject/build/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /opt/zephyrproject/build/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /opt/zephyrproject/field/Kconfig
+Loaded configuration '/opt/zephyrproject/zephyr/boards/st/nucleo_f401re/nucleo_f401re_defconfig'
+Merged configuration '/opt/zephyrproject/field/prj.conf'
+Configuration saved to '/opt/zephyrproject/build/zephyr/.config'
+Kconfig header saved to '/opt/zephyrproject/build/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found GnuLd: /opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd (found version "2.43.1")
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Found gen_kobject_list: /opt/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (2.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: /opt/zephyrproject/build
+-- west build: building application
+[1/165] Preparing syscall dependency handling
+
+[2/165] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr), build: v4.5.0
+[3/165] Generating misc/generated/syscalls_subdirs.trigger
+[4/165] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/165] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[6/165] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[7/165] Generating include/generated/zephyr/driver-validation.h
+[8/165] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[9/165] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[10/165] Generating ../../include/generated/zephyr/heap_constants.h
+[11/165] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+[12/165] Generating include/generated/zephyr/offsets.h
+[13/165] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[14/165] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[15/165] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/boot_banner.c.obj
+[16/165] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[17/165] Building C object CMakeFiles/app.dir/src/main.c.obj
+FAILED: CMakeFiles/app.dir/src/main.c.obj 
+/usr/bin/cmake -E env PYTHON_EXECUTABLE=/opt/venv/bin/python3 srctree=/opt/zephyrproject/zephyr ZEPHYR_CMSIS_MODULE_DIR=/opt/zephyrproject/modules/hal/cmsis ZEPHYR_CMSIS_6_MODULE_DIR=/opt/zephyrproject/modules/hal/cmsis_6 ZEPHYR_HAL_ESPRESSIF_MODULE_DIR=/opt/zephyrproject/modules/hal/espressif ZEPHYR_HAL_STM32_MODULE_DIR=/opt/zephyrproject/modules/hal/stm32 ZEPHYR_MCUBOOT_MODULE_DIR=/opt/zephyrproject/bootloader/mcuboot ZEPHYR_PICOLIBC_MODULE_DIR=/opt/zephyrproject/modules/lib/picolibc ZEPHYR_SEGGER_MODULE_DIR=/opt/zephyrproject/modules/debug/segger KERNELVERSION=0x4050000 APPVERSION= APP_VERSION_EXTENDED_STRING= APP_VERSION_TWEAK_STRING= APP_DIR=/opt/zephyrproject/field CONFIG_=CONFIG_ KCONFIG_CONFIG=/opt/zephyrproject/build/zephyr/.config KCONFIG_BOARD_DIR=/opt/zephyrproject/build/Kconfig/boards BOARD=nucleo_f401re BOARD_REVISION= BOARD_QUALIFIERS=stm32f401xe HWM_SCHEME=v2 KCONFIG_BINARY_DIR=/opt/zephyrproject/build/Kconfig APPLICATION_SOURCE_DIR=/opt/zephyrproject/field ZEPHYR_TOOLCHAIN_VARIANT=zephyr TOOLCHAIN_VARIANT_COMPILER=gnu TOOLCHAIN_KCONFIG_DIR=/opt/zephyr-sdk-1.0.1/cmake/zephyr TOOLCHAIN_HAS_NEWLIB=n TOOLCHAIN_HAS_PICOLIBC=y TOOLCHAIN_HAS_GLIBCXX=y TOOLCHAIN_HAS_LIBCXX=n EDT_PICKLE=/opt/zephyrproject/build/zephyr/edt.pickle ZEPHYR_CMSIS_KCONFIG=/opt/zephyrproject/zephyr/modules/cmsis/Kconfig ZEPHYR_CMSIS_6_KCONFIG=/opt/zephyrproject/zephyr/modules/cmsis_6/Kconfig ZEPHYR_SEGGER_KCONFIG=/opt/zephyrproject/zephyr/modules/segger/Kconfig "ARCH=*" ARCH_DIR=/opt/zephyrproject/zephyr/arch /opt/venv/bin/python3 /opt/zephyrproject/zephyr/scripts/dts/dtdoctor_sca_wrapper.py --edt-pickle /opt/zephyrproject/build/zephyr/edt.pickle -- /opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -DCORE_CM4 -DHSE_VALUE=8000000 -DK_HEAP_MEM_POOL_SIZE=0 -DPICOLIBC_LONG_LONG_PRINTF_SCANF -DSTM32F401xE -DUSE_FULL_LL_DRIVER -DUSE_HAL_DMA_MODULE=0 -DUSE_HAL_DRIVER -D_POSIX_THREAD_SAFE_FUNCTIONS=200809L -D__LINUX_ERRNO_EXTENSIONS__ -D__PROGRAM_START -D__ZEPHYR__=1 -I/opt/zephyrproject/zephyr/include -I/opt/zephyrproject/build/zephyr/include/generated -I/opt/zephyrproject/zephyr/soc/st/stm32 -I/opt/zephyrproject/zephyr/lib/libc/picolibc/include -I/opt/zephyrproject/zephyr/soc/st/stm32/common/. -I/opt/zephyrproject/zephyr/drivers -I/opt/zephyrproject/zephyr/soc/st/stm32/stm32f4x/. -I/opt/zephyrproject/zephyr/subsys/portability/posix/c_lib_ext/getopt -I/opt/zephyrproject/zephyr/modules/cmsis_6/. -I/opt/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include -I/opt/zephyrproject/modules/hal/stm32/stm32cube/stm32f4xx/soc -I/opt/zephyrproject/modules/hal/stm32/stm32cube/stm32f4xx/drivers/include -I/opt/zephyrproject/modules/hal/stm32/stm32cube/common_ll/include -isystem /opt/zephyrproject/zephyr/lib/libc/common/include -fno-strict-aliasing -Os -imacros /opt/zephyrproject/build/zephyr/include/generated/zephyr/autoconf.h -fno-printf-return-value -fno-common -g -ftrack-macro-expansion=0 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mabi=aapcs -mfp16-format=ieee --sysroot=/opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi -imacros /opt/zephyrproject/zephyr/include/zephyr/toolchain/zephyr_stdint.h -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -ftls-model=local-exec -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/opt/zephyrproject/field=CMAKE_SOURCE_DIR -fmacro-prefix-map=/opt/zephyrproject/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/opt/zephyrproject=WEST_TOPDIR -ffunction-sections -fdata-sections -mtp=soft -specs=picolibc.specs -std=c17 -MD -MT CMakeFiles/app.dir/src/main.c.obj -MF CMakeFiles/app.dir/src/main.c.obj.d -o CMakeFiles/app.dir/src/main.c.obj -c /opt/zephyrproject/field/src/main.c
+/opt/zephyrproject/field/src/main.c:15:40: error: '__device_dts_ord_DT_N_ALIAS_led1_P_gpios_IDX_0_PH_ORD' undeclared here (not in a function)
+   15 | static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(DT_ALIAS(led1), gpios);
+      |                                        ^~~~~~~~~~~~~~~~
+/opt/zephyrproject/field/src/main.c:15:40: error: 'DT_N_ALIAS_led1_P_gpios_IDX_0_VAL_pin' undeclared here (not in a function); did you mean 'DT_N_S_leds_S_led_2_P_gpios_IDX_0_VAL_pin'?
+   15 | static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(DT_ALIAS(led1), gpios);
+      |                                        ^~~~~~~~~~~~~~~~
+      |                                        DT_N_S_leds_S_led_2_P_gpios_IDX_0_VAL_pin
+[18/165] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[19/165] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+ninja: build stopped: subcommand failed.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /opt/zephyrproject/build

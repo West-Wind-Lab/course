@@ -1,0 +1,6 @@
+/* The simulator's window plays the display: 320 x 240, two bytes for a pixel. */
+#include <zephyr/dt-bindings/display/panel.h>
+
+&sdl_dc {
+	pixel-format = <PANEL_PIXEL_FORMAT_RGB_565X>;
+};

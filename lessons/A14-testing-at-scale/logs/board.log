@@ -1,0 +1,46 @@
+INFO    - Using Ninja..
+INFO    - Zephyr version: v4.5.0
+INFO    - Using 'zephyr/gnu' toolchain variant.
+INFO    - Building initial testsuite list...
+INFO    - Built testsuite list in 0.00 seconds
+INFO    - Writing JSON report /tmp/board/testplan.json
+
+Device testing on:
+
+| Platform                        | ID         | Serial device   |
+|---------------------------------|------------|-----------------|
+| esp32_devkitc/esp32/procpu/qemu | emulated-1 |                 |
+
+INFO    - JOBS: 2
+INFO    - Adding tasks to the queue...
+INFO    - Added initial list of jobs to queue
+INFO    - 1/2 esp32_devkitc/esp32/procpu/qemu station.average                              PASSED (device: emulated-1, 0.926s <zephyr/gnu>)
+INFO    - 2/2 esp32_devkitc/esp32/procpu/qemu station.report                               FAILED Fault detected while running test (device: emulated-1, 60.505s <zephyr/gnu>)
+ERROR   - see: /tmp/board/esp32_devkitc_esp32_procpu_qemu/zephyr_gnu/work/videos/56-testing-at-scale/code/station/tests/report/station.report/handler.log
+
+INFO    - 3 test scenarios (3 configurations) selected, 1 configurations filtered (1 by static filter, 0 at runtime).
+INFO    - 1 of 2 executed test configurations passed (50.00%), 0 built (not run), 1 failed, 0 errored, with no warnings in 117.52 seconds.
+INFO    - 2 of 3 executed test cases passed (66.67%), 1 failed on 1 out of total 1784 platforms (0.06%).
+INFO    - 2 test configurations executed on platforms, 0 test configurations were only built.
+
+Hardware distribution summary:
+
+| Board                           | ID         |   Counter |   Failures |
+|---------------------------------|------------|-----------|------------|
+| esp32_devkitc/esp32/procpu/qemu | emulated-1 |         2 |          1 |
+INFO    - Saving reports...
+INFO    - Writing JSON report /tmp/board/twister.json
+INFO    - Writing xunit report /tmp/board/twister.xml...
+INFO    - Writing xunit report /tmp/board/twister_report.xml...
+INFO    - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+INFO    - The following issues were found (showing the top 10 items):
+INFO    - 1) station.report on esp32_devkitc/esp32/procpu/qemu (zephyr/gnu) failed (Fault detected while running test)
+INFO    - 
+INFO    - To rerun the tests, call twister using the following commandline:
+INFO    - west twister -p <PLATFORM> -s <TEST ID>, for example:
+INFO    - 
+INFO    - west twister -p esp32_devkitc/esp32/procpu/qemu -s station.report
+INFO    - or with west:
+INFO    - west build -p -b esp32_devkitc/esp32/procpu/qemu tests/report -T station.report
+INFO    - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+INFO    - Run completed

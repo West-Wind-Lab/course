@@ -1,0 +1,99 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /home/you/radio-nostatus
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: nucleo_f401re, qualifiers: stm32f401xe
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /opt/zephyrproject/zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts
+-- Found devicetree overlay: /home/you/radio-nostatus/boards/nucleo_f401re.overlay
+-- Generated zephyr.dts: /home/you/build-nostatus/zephyr/zephyr.dts
+-- Generated pickled edt: /home/you/build-nostatus/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/you/build-nostatus/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /opt/zephyrproject/zephyr/Kconfig
+Loaded configuration '/opt/zephyrproject/zephyr/boards/st/nucleo_f401re/nucleo_f401re_defconfig'
+Merged configuration '/home/you/radio-nostatus/prj.conf'
+Configuration saved to '/home/you/build-nostatus/zephyr/.config'
+Kconfig header saved to '/home/you/build-nostatus/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found GnuLd: /opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd (found version "2.43.1")
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Found gen_kobject_list: /opt/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (3.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/you/build-nostatus
+-- west build: building application
+[1/160] Preparing syscall dependency handling
+
+[2/160] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr), build: v4.5.0
+[3/160] Generating misc/generated/syscalls_subdirs.trigger
+[4/160] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/160] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[6/160] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[7/160] Generating include/generated/zephyr/driver-validation.h
+[8/160] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[9/160] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[10/160] Generating ../../include/generated/zephyr/heap_constants.h
+[11/160] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+[12/160] Generating include/generated/zephyr/offsets.h
+[13/160] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[14/160] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[15/160] Building C object CMakeFiles/app.dir/src/main.c.obj
+FAILED: CMakeFiles/app.dir/src/main.c.obj 
+/opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc -DCORE_CM4 -DHSE_VALUE=8000000 -DK_HEAP_MEM_POOL_SIZE=0 -DPICOLIBC_LONG_LONG_PRINTF_SCANF -DSTM32F401xE -DUSE_FULL_LL_DRIVER -DUSE_HAL_DMA_MODULE=0 -DUSE_HAL_DRIVER -D_POSIX_THREAD_SAFE_FUNCTIONS=200809L -D__LINUX_ERRNO_EXTENSIONS__ -D__PROGRAM_START -D__ZEPHYR__=1 -I/opt/zephyrproject/zephyr/include -I/home/you/build-nostatus/zephyr/include/generated -I/opt/zephyrproject/zephyr/soc/st/stm32 -I/opt/zephyrproject/zephyr/lib/libc/picolibc/include -I/opt/zephyrproject/zephyr/soc/st/stm32/common/. -I/opt/zephyrproject/zephyr/drivers -I/opt/zephyrproject/zephyr/soc/st/stm32/stm32f4x/. -I/opt/zephyrproject/zephyr/subsys/portability/posix/c_lib_ext/getopt -I/opt/zephyrproject/zephyr/modules/cmsis_6/. -I/opt/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include -I/opt/zephyrproject/modules/hal/stm32/stm32cube/stm32f4xx/soc -I/opt/zephyrproject/modules/hal/stm32/stm32cube/stm32f4xx/drivers/include -I/opt/zephyrproject/modules/hal/stm32/stm32cube/common_ll/include -isystem /opt/zephyrproject/zephyr/lib/libc/common/include -fno-strict-aliasing -Os -imacros /home/you/build-nostatus/zephyr/include/generated/zephyr/autoconf.h -fno-printf-return-value -fno-common -g -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mabi=aapcs -mfp16-format=ieee --sysroot=/opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi -imacros /opt/zephyrproject/zephyr/include/zephyr/toolchain/zephyr_stdint.h -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -ftls-model=local-exec -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/you/radio-nostatus=CMAKE_SOURCE_DIR -fmacro-prefix-map=/opt/zephyrproject/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/opt/zephyrproject=WEST_TOPDIR -ffunction-sections -fdata-sections -mtp=soft -specs=picolibc.specs -std=c17 -MD -MT CMakeFiles/app.dir/src/main.c.obj -MF CMakeFiles/app.dir/src/main.c.obj.d -o CMakeFiles/app.dir/src/main.c.obj -c /home/you/radio-nostatus/src/main.c
+In file included from /opt/zephyrproject/zephyr/include/zephyr/toolchain/gcc.h:98,
+                 from /opt/zephyrproject/zephyr/include/zephyr/toolchain.h:66,
+                 from /opt/zephyrproject/zephyr/include/zephyr/kernel_includes.h:23,
+                 from /opt/zephyrproject/zephyr/include/zephyr/kernel.h:17,
+                 from /home/you/radio-nostatus/src/main.c:1:
+/home/you/radio-nostatus/src/main.c: In function 'main':
+/opt/zephyrproject/zephyr/include/zephyr/device.h:102:41: error: '__device_dts_ord_73' undeclared (first use in this function); did you mean '__device_dts_ord_3'?
+  102 | #define DEVICE_NAME_GET(dev_id) _CONCAT(__device_, dev_id)
+      |                                         ^~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/toolchain/common.h:194:26: note: in definition of macro '_DO_CONCAT'
+  194 | #define _DO_CONCAT(x, y) x ## y
+      |                          ^
+/opt/zephyrproject/zephyr/include/zephyr/device.h:102:33: note: in expansion of macro '_CONCAT'
+  102 | #define DEVICE_NAME_GET(dev_id) _CONCAT(__device_, dev_id)
+      |                                 ^~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/device.h:306:37: note: in expansion of macro 'DEVICE_NAME_GET'
+  306 | #define DEVICE_DT_NAME_GET(node_id) DEVICE_NAME_GET(Z_DEVICE_DT_DEV_ID(node_id))
+      |                                     ^~~~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/device.h:323:34: note: in expansion of macro 'DEVICE_DT_NAME_GET'
+  323 | #define DEVICE_DT_GET(node_id) (&DEVICE_DT_NAME_GET(node_id))
+      |                                  ^~~~~~~~~~~~~~~~~~
+/home/you/radio-nostatus/src/main.c:9:38: note: in expansion of macro 'DEVICE_DT_GET'
+    9 |         const struct device *radio = DEVICE_DT_GET(RADIO);
+      |                                      ^~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/device.h:102:41: note: each undeclared identifier is reported only once for each function it appears in
+  102 | #define DEVICE_NAME_GET(dev_id) _CONCAT(__device_, dev_id)
+      |                                         ^~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/toolchain/common.h:194:26: note: in definition of macro '_DO_CONCAT'
+  194 | #define _DO_CONCAT(x, y) x ## y
+      |                          ^
+/opt/zephyrproject/zephyr/include/zephyr/device.h:102:33: note: in expansion of macro '_CONCAT'
+  102 | #define DEVICE_NAME_GET(dev_id) _CONCAT(__device_, dev_id)
+      |                                 ^~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/device.h:306:37: note: in expansion of macro 'DEVICE_NAME_GET'
+  306 | #define DEVICE_DT_NAME_GET(node_id) DEVICE_NAME_GET(Z_DEVICE_DT_DEV_ID(node_id))
+      |                                     ^~~~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/device.h:323:34: note: in expansion of macro 'DEVICE_DT_NAME_GET'
+  323 | #define DEVICE_DT_GET(node_id) (&DEVICE_DT_NAME_GET(node_id))
+      |                                  ^~~~~~~~~~~~~~~~~~
+/home/you/radio-nostatus/src/main.c:9:38: note: in expansion of macro 'DEVICE_DT_GET'
+    9 |         const struct device *radio = DEVICE_DT_GET(RADIO);
+      |                                      ^~~~~~~~~~~~~
+[16/160] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[17/160] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/boot_banner.c.obj
+ninja: build stopped: subcommand failed.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /home/you/build-nostatus

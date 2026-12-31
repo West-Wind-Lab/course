@@ -1,0 +1,24 @@
+mainmenu "Two parts of a car on a CAN bus"
+
+config APP_ENGINE
+	bool "This board is the engine: it sends"
+	default y
+
+config APP_DASHBOARD
+	bool "This board is the dashboard: it listens"
+	default y
+
+config APP_ALONE
+	bool "One board, no second node: hear your own messages"
+	default y
+
+config APP_MASK
+	hex "Which bits of the ID the dashboard compares"
+	default 0x7ff
+	range 0x0 0x7ff
+
+config APP_ROUNDS
+	int "How often the engine sends (0: for ever)"
+	default 0
+
+source "Kconfig.zephyr"

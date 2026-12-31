@@ -1,0 +1,2 @@
+# The node module's options, shown in menuconfig under "Modules".
+rsource "lib/payload/Kconfig"

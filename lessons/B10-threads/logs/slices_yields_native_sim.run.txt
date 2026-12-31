@@ -1,0 +1,15 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: a: job 1
+[00:00:00.025,000] <inf> app: b: job 1
+[00:00:00.050,000] <inf> app: a: job 2
+[00:00:00.075,000] <inf> app: b: job 2
+[00:00:00.100,000] <inf> app: a: job 3
+[00:00:00.125,000] <inf> app: b: job 3
+[00:00:00.150,000] <inf> app: a: job 4
+[00:00:00.175,000] <inf> app: b: job 4
+[00:00:00.200,000] <inf> app: a: job 5
+[00:00:00.225,000] <inf> app: b: job 5
+[00:00:00.250,000] <inf> app: a: job 6
+[00:00:00.275,000] <inf> app: b: job 6
+
+Stopped at 0.300s

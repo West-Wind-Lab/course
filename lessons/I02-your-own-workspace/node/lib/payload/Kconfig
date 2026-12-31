@@ -1,0 +1,5 @@
+config NODE_PAYLOAD
+	bool "Readings as text, for the uplink"
+	help
+	  payload() writes a reading in thousandths of a degree as text
+	  with two decimals, cut and not rounded: 24250 becomes "24.25".

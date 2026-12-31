@@ -1,0 +1,12 @@
+~/my_app$ west build -b nucleo_f401re > /dev/null
+Loading Zephyr default modules (Zephyr base).
+~/my_app$ grep -n 'gpios = < &gpioa 0x5' build/zephyr/zephyr.dts
+1282:			gpios = < &gpioa 0x5 0x0 >; /* in zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts:31 */
+# (edit in an editor: pin 0x5 -> 0x6)
+~/my_app$ sed -i 's/gpios = < &gpioa 0x5 0x0 >/gpios = < \&gpioa 0x6 0x0 >/' build/zephyr/zephyr.dts
+~/my_app$ grep -n 'gpios = < &gpioa 0x6' build/zephyr/zephyr.dts
+1282:			gpios = < &gpioa 0x6 0x0 >; /* in zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts:31 */
+~/my_app$ west build
+ninja: no work to do.
+~/my_app$ grep -n 'led_2_P_gpios_IDX_0_VAL_pin ' build/zephyr/include/generated/zephyr/devicetree_generated.h
+8449:#define DT_N_S_leds_S_led_2_P_gpios_IDX_0_VAL_pin 5

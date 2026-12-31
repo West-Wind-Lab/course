@@ -1,0 +1,10 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Waiting for the button on native_sim/native
+ASSERTION FAIL [(!arch_is_in_isr())] @ WEST_TOPDIR/zephyr/kernel/sleep.c:54
+	
+@ WEST_TOPDIR/zephyr/subsys/debug/zassert/zassert.c:61
+>>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+Current thread: 0x80577a0 (unknown)
+Halting system
+Exiting due to fatal error
+

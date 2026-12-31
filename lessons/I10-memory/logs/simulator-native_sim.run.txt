@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.5.0 ***
+counter: 1
+counter: 2
+parser: 12 levels
+parser: done
+counter: 3
+counter: 4
+counter: 5
+counter: 6
+counter: 7
+counter: 8
+
+Stopped at 2.000s

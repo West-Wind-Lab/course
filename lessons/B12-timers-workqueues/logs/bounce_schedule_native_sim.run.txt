@@ -1,0 +1,10 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: edge 1
+[00:00:00.010,000] <inf> app: edge 2
+[00:00:00.020,000] <inf> app: edge 3
+[00:00:00.035,000] <inf> app: edge 4
+[00:00:00.040,000] <inf> app: settled: runs
+[00:00:00.050,000] <inf> app: edge 5
+[00:00:00.090,000] <inf> app: settled: runs
+
+Stopped at 0.200s

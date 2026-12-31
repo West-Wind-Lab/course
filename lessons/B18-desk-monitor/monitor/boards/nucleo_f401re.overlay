@@ -1,0 +1,31 @@
+/*
+ * Lesson B18 on the NUCLEO-F401RE: B14's BME280 on the Arduino header's
+ * I2C pins (SCL on D15/PB8, SDA on D14/PB9), the green user LED LD2 as the
+ * status LED, and a red LED with a resistor on D7 (PA8) as the alarm LED.
+ * The blue user button B1 is already a gpio-keys key in the board's
+ * devicetree.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	aliases {
+		ambient = &bme280;
+		status-led = &green_led_2;
+		alarm-led = &red_led;
+	};
+};
+
+&leds {
+	red_led: led_d7 {
+		gpios = <&gpioa 8 GPIO_ACTIVE_HIGH>;
+		label = "Alarm LED";
+	};
+};
+
+&arduino_i2c {
+	bme280: bme280@76 {
+		compatible = "bosch,bme280";
+		reg = <0x76>;
+	};
+};

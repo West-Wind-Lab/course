@@ -1,0 +1,47 @@
+# SPDX-License-Identifier: Apache-2.0
+mainmenu "Two boards talking over a UART"
+
+choice TALK_ROLE
+	prompt "Which end of the line this board is"
+	default TALK_ANSWER
+
+config TALK_ANSWER
+	bool "Answer each \"ping N\" line with \"pong N\""
+
+config TALK_ASK
+	bool "Send \"ping N\" lines and wait for the answers"
+
+endchoice
+
+choice TALK_RX
+	prompt "How lines are received"
+	default TALK_RX_POLLED
+
+config TALK_RX_POLLED
+	bool "uart_poll_in() in a loop (line_polled.c)"
+
+config TALK_RX_IRQ
+	bool "An interrupt callback and a message queue (line_irq.c)"
+	select UART_INTERRUPT_DRIVEN
+
+endchoice
+
+config TALK_COUNT
+	int "How many ping lines the asking board sends"
+	default 5
+
+config TALK_BURST
+	bool "Send all ping lines at once, then read the answers"
+	depends on TALK_ASK
+
+config TALK_WORK_MS
+	int "Time the answering board spends on each line, in ms"
+	default 0
+	depends on TALK_ANSWER
+
+config TALK_QUEUE_LINES
+	int "Whole lines the interrupt callback can queue"
+	default 4
+	depends on TALK_RX_IRQ
+
+source "Kconfig.zephyr"

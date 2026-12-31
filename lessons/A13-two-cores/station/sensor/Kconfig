@@ -1,0 +1,7 @@
+config APP_START_DELAY
+	int "Wait after waking up, in milliseconds"
+	default 200
+	help
+	  By then, the station has seen that this side is awake, and listens.
+
+source "Kconfig.zephyr"

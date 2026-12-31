@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20.0)
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(station)
+target_sources_ifndef(CONFIG_STATION_SMALL app PRIVATE src/history.c)
+target_sources_ifdef(CONFIG_STATION_SMALL app PRIVATE src/history_small.c)
+target_sources(app PRIVATE src/main.c)

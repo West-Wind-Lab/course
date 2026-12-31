@@ -1,0 +1,21 @@
+/*
+ * Lesson B09: B07's LED (with a resistor) on GPIO 2 of the
+ * ESP32-DevKitC, wired on a breadboard. The board has no led0 of its own.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	leds {
+		compatible = "gpio-leds";
+
+		ext_led: led_0 {
+			gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+			label = "External LED";
+		};
+	};
+
+	aliases {
+		led0 = &ext_led;
+	};
+};

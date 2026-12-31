@@ -1,0 +1,18 @@
+# Builds `python3 tools/build_lesson.py lessons/B17-step-through` checks. The
+# program has its bug on purpose: the first average is right, the second is
+# twice too high. The debugging session and the fixed version are made by
+# capture.sh.
+
+[[build]]
+app = "average"
+board = "native_sim"
+seconds = 2
+expect = ["round 1: 24.00 C", "round 2: 48.00 C", "round 3: 72.00 C"]
+
+[[build]]
+app = "average"
+board = "nucleo_f401re"
+
+[[build]]
+app = "average"
+board = "esp32_devkitc/esp32/procpu"

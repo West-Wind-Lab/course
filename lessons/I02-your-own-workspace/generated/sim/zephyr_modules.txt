@@ -1,0 +1,5 @@
+"node":"/home/you/node-workspace/node":"/home/you/node-workspace/node"
+"cmsis_6":"/home/you/node-workspace/modules/hal/cmsis_6":"${ZEPHYR_CMSIS_6_CMAKE_DIR}"
+"hal_espressif":"/home/you/node-workspace/modules/hal/espressif":"/home/you/node-workspace/modules/hal/espressif/zephyr"
+"hal_stm32":"/home/you/node-workspace/modules/hal/stm32":"/home/you/node-workspace/modules/hal/stm32"
+"picolibc":"/home/you/node-workspace/modules/lib/picolibc":"/home/you/node-workspace/modules/lib/picolibc"

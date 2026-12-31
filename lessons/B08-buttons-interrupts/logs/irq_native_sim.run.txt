@@ -1,0 +1,11 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Waiting for the button on native_sim/native
+press 1 at 500 ms, in an interrupt: yes
+press 2 at 502 ms, in an interrupt: yes
+press 3 at 504 ms, in an interrupt: yes
+press 4 at 905 ms, in an interrupt: yes
+press 5 at 1506 ms, in an interrupt: yes
+press 6 at 1509 ms, in an interrupt: yes
+press 7 at 1910 ms, in an interrupt: yes
+
+Stopped at 3.000s

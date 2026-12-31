@@ -1,0 +1,11 @@
+-- west flash: rebuilding
+ninja: no work to do.
+-- west flash: using runner esp32
+reset after flashing requested
+WARNING: No port with a esp32 chip found; falling back to esptool auto-detection
+Flashing esp32 chip on auto-detect (921600bps)
+esptool v5.7.0
+Found 0 serial ports...
+
+ERROR: A fatal error occurred: Could not connect to an Espressif device on any of the 0 available serial ports.
+FATAL ERROR: command exited with status 2: esptool --baud 921600 --before default-reset --after hard-reset write-flash -u --flash-mode dio --flash-freq 40m --flash-size 4MB 0x1000 /work/build/b03/i/zephyr/zephyr.bin

@@ -1,0 +1,19 @@
+/* native_sim, the asking program: its line is the pseudo-terminal the
+ * answering program opened, attached as a host serial port. Its path is
+ * given when the program starts: --peer_tty_port=/dev/pts/N (pair.sh).
+ */
+/ {
+	aliases {
+		peer = &peer_tty;
+	};
+
+	peer_tty: peer_tty {
+		compatible = "zephyr,native-tty-uart";
+		current-speed = <115200>;
+		status = "okay";
+	};
+};
+
+&uart1 {
+	status = "disabled";
+};

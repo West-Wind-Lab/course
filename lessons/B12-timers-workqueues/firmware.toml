@@ -1,0 +1,65 @@
+# Lesson B12: the programs `python3 tools/build_lesson.py
+# lessons/B12-timers-workqueues` builds. native_sim builds also run for a few
+# simulated seconds and must print every `expect` line.
+
+[[build]]
+app = "periodic"
+board = "nucleo_f401re"
+
+[[build]]
+app = "periodic"
+board = "native_sim"
+expect = ["<inf> app: turn 1", "<inf> app: turn 8"]
+
+[[build]]
+name = "periodic-timer-native_sim"
+app = "periodic"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/timer.conf"]
+expect = ["<inf> app: turn 1", "<inf> app: turn 10"]
+
+[[build]]
+name = "periodic-slow-native_sim"
+app = "periodic"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/slow.conf"]
+expect = ["<wrn> app: missed 1"]
+
+[[build]]
+app = "deferred"
+board = "nucleo_f401re"
+
+[[build]]
+app = "deferred"
+board = "native_sim"
+expect = ["<inf> app: blink 1 in sysworkq, ignored 0"]
+
+[[build]]
+name = "deferred-slow-item-native_sim"
+app = "deferred"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/slow_item.conf"]
+expect = ["<inf> app: report: start in sysworkq", "<inf> app: report: done"]
+
+[[build]]
+name = "deferred-own-queue-native_sim"
+app = "deferred"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/own_queue.conf"]
+expect = ["<inf> app: report: start in slow_q", "<inf> app: report: done"]
+
+[[build]]
+app = "bounce"
+board = "nucleo_f401re"
+
+[[build]]
+app = "bounce"
+board = "native_sim"
+expect = ["<inf> app: edge 5", "<inf> app: settled: runs"]
+
+[[build]]
+name = "bounce-schedule-native_sim"
+app = "bounce"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/schedule.conf"]
+expect = ["<inf> app: edge 5", "<inf> app: settled: runs"]

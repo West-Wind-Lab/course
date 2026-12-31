@@ -1,0 +1,20 @@
+
+uart:~$ pwm frequency pwm 0
+Frequency: 1000000 Hz
+uart:~$ adc_emul adc mv 0 1650
+adc: ch0 mv=1650
+uart:~$ [8D[J[00:00:00.880,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 499
+uart:~$ [8D[J[00:00:00.880,000] <inf> app: knob 2047, 1649 mV: pulse 499696 ns, 49%
+uart:~$ pwm usec pwm 0 1000 250
+[00:00:01.180,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 250
+uart:~$ [8D[J[00:00:01.210,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 499
+uart:~$ device list
+devices:
+- uart (READY)
+  DT node labels: uart0
+- adc (READY)
+  DT node labels: adc0
+- pwm (READY)
+  DT node labels: fake_pwm
+uart:~$ 
+Stopped at 3.000s

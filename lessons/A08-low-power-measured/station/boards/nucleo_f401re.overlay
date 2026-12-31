@@ -1,0 +1,6 @@
+/* The RTC keeps the time in Stop mode, when the normal clock is off. */
+/ {
+	chosen {
+		zephyr,system-timer-companion = &rtc;
+	};
+};

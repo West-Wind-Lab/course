@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.5.0 ***
+***** MPU FAULT *****
+  Data Access Violation
+  MMFAR Address: 0x2000063c
+r0/a1:  0x20000660  r1/a2:  0x000030b4  r2/a3:  0x20000694
+r3/a4:  0x00000125 r12/ip:  0x00000000 r14/lr:  0x00000157
+ xpsr:  0x21000000
+Faulting instruction address (r15/pc): 0x00001cc4
+>>> ZEPHYR FATAL ERROR 19: Unknown error on CPU 0
+Current thread: 0x20000160 (motor_id)
+Halting system
+qemu-system-arm: terminating on signal 15 from pid 1885 (timeout)
+ninja: build stopped: interrupted by user.

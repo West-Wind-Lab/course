@@ -1,0 +1,26 @@
+# Builds `python3 tools/build_lesson.py lessons/A12-ota-security` checks. The
+# downloads, the listener and the flash's contents are in capture.sh.
+
+[[build]]
+app = "station"
+board = "native_sim"
+
+[[build]]
+app = "station"
+board = "esp32_devkitc/esp32/procpu"
+sysbuild = true
+args = ["-Dstation_EXTRA_CONF_FILE=wifi.conf.example"]
+
+[[build]]
+app = "secret"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=secure.conf"]
+seconds = 1
+expect = ["the password is roof-1234"]
+
+[[build]]
+name = "secret-plain"
+app = "secret"
+board = "native_sim"
+seconds = 1
+expect = ["the password is roof-1234"]

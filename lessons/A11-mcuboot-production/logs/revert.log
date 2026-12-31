@@ -1,0 +1,97 @@
+ets Jul 29 2019 12:21:46
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3ffe8008,len:1880
+load:0x3ffe8c00,len:6904
+load:0x40078000,len:7084
+ho 0 tail 12 room 4
+load:0x400a0000,len:43920
+entry 0x400a16a8
+I (soc_init): MCUboot 2nd stage bootloader
+I (soc_init): compile time Dec 24 2026 05:52:52
+W (soc_init): Unicore bootloader
+I (soc_init): chip revision: v3.0
+I (flash_init): SPI Speed      : 40MHz
+I (flash_init): SPI Mode       : DIO
+I (flash_init): SPI Flash Size : 4MB
+*** Using Zephyr OS build v4.5.0 ***
+*** Booting MCUboot 725d63c9d5bc ***
+I: Starting bootloader
+I: Image index: 0, Swap type: test
+I: Primary image: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+I: Secondary image: magic=good, swap_type=0x2, copy_done=0x3, image_ok=0x3
+I: Boot source: none
+I: Image index: 0, Swap type: test
+I: Image index: 0, Swap type: test
+I: Image index: 0, Swap type: test
+I: Starting swap using offset algorithm.
+I: Image index: 0, Swap type: none
+I: Image index: 0, Swap type: revert
+I: Bootloader chainload address offset: 0x20000
+I: Image version: v3.0.0
+I: Jumping to the first image slot
+I: br_image_off = 0x20000
+I: ih_hdr_size = 0x20
+I (boot): Loading image 0 - slot 0 from flash, area id: 2
+I (boot): Application start=40083e64h
+I (boot): RTC_RAM	: lma=00020080h vma=50000000h size=00028h (    40) load
+I (boot): DRAM	: lma=00028da4h vma=3ffb0000h size=01414h (  5140) load
+I (boot): IRAM	: lma=000200a8h vma=40080000h size=08cfch ( 36092) load
+I (boot): IROM	: lma=00040000h vma=400d0000h size=070C0h ( 28864) map
+I (boot): DROM	: lma=00030000h vma=3f400000h size=01370h (  4976) map
+I (boot): libc heap size 171 kB.
+I (spi_flash): detected chip: gd
+I (spi_flash): flash io: dio
+*** Booting Zephyr OS build v4.5.0 ***
+station 3.0.0
+self test failed
+ets Jul 29 2019 12:21:46
+rst:0xc (SW_CPU_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3ffe8008,len:1880
+load:0x3ffe8c00,len:6904
+load:0x40078000,len:7084
+ho 0 tail 12 room 4
+load:0x400a0000,len:43920
+entry 0x400a16a8
+I (soc_init): MCUboot 2nd stage bootloader
+I (soc_init): compile time Dec 24 2026 05:52:52
+W (soc_init): Unicore bootloader
+I (soc_init): chip revision: v3.0
+I (flash_init): SPI Speed      : 40MHz
+I (flash_init): SPI Mode       : DIO
+I (flash_init): SPI Flash Size : 4MB
+*** Using Zephyr OS build v4.5.0 ***
+*** Booting MCUboot 725d63c9d5bc ***
+I: Starting bootloader
+I: Image index: 0, Swap type: revert
+I: Primary image: magic=good, swap_type=0x2, copy_done=0x1, image_ok=0x3
+I: Secondary image: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+I: Boot source: none
+I: Image index: 0, Swap type: revert
+I: Image index: 0, Swap type: revert
+I: Image index: 0, Swap type: revert
+I: Starting swap using offset algorithm.
+I: Secondary image: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+I: Image index: 0, Swap type: none
+I: Bootloader chainload address offset: 0x20000
+I: Image version: v2.0.0
+I: Jumping to the first image slot
+I: br_image_off = 0x20000
+I: ih_hdr_size = 0x20
+I (boot): Loading image 0 - slot 0 from flash, area id: 2
+I (boot): Application start=40083e64h
+I (boot): RTC_RAM	: lma=00020080h vma=50000000h size=00028h (    40) load
+I (boot): DRAM	: lma=00028da4h vma=3ffb0000h size=01414h (  5140) load
+I (boot): IRAM	: lma=000200a8h vma=40080000h size=08cfch ( 36092) load
+I (boot): IROM	: lma=00040000h vma=400d0000h size=070D0h ( 28880) map
+I (boot): DROM	: lma=00030000h vma=3f400000h size=01380h (  4992) map
+I (boot): libc heap size 171 kB.
+I (spi_flash): detected chip: gd
+I (spi_flash): flash io: dio
+*** Booting Zephyr OS build v4.5.0 ***
+station 2.0.0

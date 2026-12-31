@@ -1,0 +1,25 @@
+# A Zephyr workspace for this course without Docker: Zephyr 4.5.0 and only the
+# modules the lessons need (docker/Dockerfile has the same ones).
+#   west init -l course && west update
+manifest:
+  projects:
+    - name: zephyr
+      url: https://github.com/zephyrproject-rtos/zephyr
+      revision: v4.5.0
+      import:
+        name-allowlist:
+          - cmsis
+          - cmsis_6
+          - hal_stm32
+          - hal_espressif
+          - picolibc
+          - mcuboot
+          - segger
+          - mbedtls
+          - tf-psa-crypto
+          - zcbor
+          - hal_nordic
+          - nrf_hw_models
+          - lvgl
+  self:
+    path: course

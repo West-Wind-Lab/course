@@ -1,0 +1,22 @@
+/*
+ * Written for West Wind Lab B03. The ESP32-DevKitC has no user LED, so
+ * blinky has no led0 to blink. Wire one: GPIO 2 -> 330 ohm resistor ->
+ * LED -> GND. This file describes it. Zephyr picks it up by its name: the
+ * board target esp32_devkitc/esp32/procpu with / turned into _.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	leds {
+		compatible = "gpio-leds";
+
+		my_led: led_0 {
+			gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+		};
+	};
+
+	aliases {
+		led0 = &my_led;
+	};
+};

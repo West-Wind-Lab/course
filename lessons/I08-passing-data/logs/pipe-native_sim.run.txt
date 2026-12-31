@@ -1,0 +1,11 @@
+*** Booting Zephyr OS build v4.5.0 ***
+ 20 ms  16 bytes
+  line: 24.10 C
+  line: 24.20 C
+104 ms  4 bytes
+116 ms  7 bytes
+  line: 24.10 C
+122 ms  5 bytes
+  line: 24.20 C
+
+Stopped at 2.000s

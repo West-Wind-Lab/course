@@ -1,0 +1,12 @@
+~/my_app$ west build -t run
+-- west build: running target run
+[1/3] Building native simulator runner, and linking final executable
+[2/3] Running utility command for native_runner_executable
+[2/3] cd /home/user/my_app/build && /home/user/my_app/build/zephyr/zephyr.exe
+*** Booting Zephyr OS build v4.5.0 ***
+Board: native_sim/native
+led0 is pin 0
+
+Stopped at 2.270s
+ninja: build stopped: interrupted by user.
+^C

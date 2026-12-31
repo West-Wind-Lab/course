@@ -1,0 +1,6 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> station: wind: 4.0 m/s
+[00:00:01.010,000] <inf> station: wind: 4.1 m/s
+[00:00:02.020,000] <inf> station: wind: 4.2 m/s
+[00:00:03.030,000] <inf> station: wind: 4.3 m/s
+[00:00:04.040,000] <inf> station: wind: 4.4 m/s

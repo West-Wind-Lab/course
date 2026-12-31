@@ -1,0 +1,7 @@
+# Builds `python3 tools/build_lesson.py lessons/I05-pin-control` checks. The
+# overlays broken on purpose are built by capture.sh.
+
+# USART6 awake on PC6/PC7, SPI1 off
+[[build]]
+app = "radio"
+board = "nucleo_f401re"

@@ -1,0 +1,11 @@
+# Lesson B08: two experiments, both wrong on purpose (experiments/*.conf).
+#
+# SPDX-License-Identifier: Apache-2.0
+
+config EXPERIMENT_SLEEP
+	bool "Sleep inside the button callback (wrong, on purpose)"
+
+config EXPERIMENT_WAIT
+	bool "Wait for a semaphore inside the button callback (wrong, on purpose)"
+
+source "Kconfig.zephyr"

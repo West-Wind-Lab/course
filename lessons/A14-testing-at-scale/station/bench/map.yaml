@@ -1,0 +1,9 @@
+# The boards on our bench. This one is an emulated ESP32: "bench/board.sh"
+# plays the board and its serial port.
+- connected: true
+  id: emulated-1
+  platform: esp32_devkitc/esp32/procpu/qemu
+  product: emulated
+  runner: none
+  flash_before: true
+  serial_pty: bench/board.sh

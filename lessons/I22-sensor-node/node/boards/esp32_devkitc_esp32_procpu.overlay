@@ -1,0 +1,12 @@
+/ {
+	chosen {
+		zephyr,uart-mcumgr = &uart0;
+	};
+};
+
+&i2c0 {
+	thermo: thermo@48 {
+		compatible = "westwind,thermo";
+		reg = <0x48>;
+	};
+};

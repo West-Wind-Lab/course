@@ -1,0 +1,22 @@
+*** Booting Zephyr OS build v4.5.0 ***
+node 1.0.0, a reading every 5 s
+21.5 C
+broker: -113
+online
+21.5 C
+broker: 0
+21.5 C
+21.5 C
+21.5 C
+interval 2: saved
+21.5 C
+21.5 C
+21.5 C
+interval 0: refused
+21.5 C
+21.5 C
+21.5 C
+21.5 C
+21.5 C
+
+Stopped at 34.000s

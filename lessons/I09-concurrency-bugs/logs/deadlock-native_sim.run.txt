@@ -1,0 +1,8 @@
+*** Booting Zephyr OS build v4.5.0 ***
+after one second:
+  t_show     pending
+  t_adjust   pending
+  idle       
+  main       queued
+
+Stopped at 2.000s

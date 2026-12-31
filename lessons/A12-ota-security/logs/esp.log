@@ -1,0 +1,8 @@
+     mcuboot_hdr:          32 B         32 B    100.00%
+        metadata:          80 B         96 B     83.33%
+           FLASH:      671520 B    4194176 B     16.01%
+     iram0_0_seg:       57856 B       221 KB     25.57%
+     dram0_0_seg:      191720 B       192 KB     97.51%
+     dram1_0_seg:           0 B        93 KB      0.00%
+     irom0_0_seg:      475040 B     11456 KB      4.05%
+     drom0_0_seg:         64 KB         4 MB      1.56%

@@ -1,0 +1,6 @@
+board:
+  name: wind_node
+  full_name: West Wind Lab sensor node
+  vendor: westwind
+  socs:
+    - name: stm32f401xe

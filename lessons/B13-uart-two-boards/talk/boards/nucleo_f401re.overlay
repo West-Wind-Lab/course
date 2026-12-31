@@ -1,0 +1,16 @@
+/* NUCLEO-F401RE: the line to the other board is USART1. The board file
+ * puts it on PB6 and PB7, and PB7 is not on the Arduino header: move it
+ * to PA9 (D8, TX) and PA10 (D2, RX). The console stays on USART2, the
+ * ST-LINK's USB serial port.
+ */
+/ {
+	aliases {
+		peer = &usart1;
+	};
+};
+
+&usart1 {
+	pinctrl-0 = <&usart1_tx_pa9 &usart1_rx_pa10>;
+	current-speed = <115200>;
+	status = "okay";
+};

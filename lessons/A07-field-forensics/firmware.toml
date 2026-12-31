@@ -1,0 +1,18 @@
+# Builds `python3 tools/build_lesson.py lessons/A07-field-forensics` checks.
+# The other builds are in capture.sh.
+
+[[build]]
+app = "station"
+board = "mps2/an385"
+
+[[build]]
+app = "station"
+board = "nucleo_f401re"
+
+[[build]]
+app = "station"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "desk"
+board = "native_sim"

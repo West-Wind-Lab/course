@@ -1,0 +1,16 @@
+# Builds `python3 tools/build_lesson.py lessons/I15-testing` checks: the two
+# tests, on native_sim. The first tries, the sanitizers one by one and Twister
+# run in capture.sh.
+
+[[build]]
+app = "station/tests/average"
+board = "native_sim"
+name = "test-average"
+args = ["-DCONFIG_ASAN=y", "-DCONFIG_UBSAN=y"]
+expect = ["PROJECT EXECUTION SUCCESSFUL"]
+
+[[build]]
+app = "station/tests/thermo"
+board = "native_sim"
+name = "test-thermo"
+expect = ["PROJECT EXECUTION SUCCESSFUL"]

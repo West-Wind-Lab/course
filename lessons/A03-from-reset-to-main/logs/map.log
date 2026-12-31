@@ -1,0 +1,28 @@
+                0x000029bc                        __init_EARLY_start = .
+ .z_init_EARLY_P_0_SUB_0_
+                0x000029c4                        __init_PRE_KERNEL_1_start = .
+ .z_init_PRE_KERNEL_1_P_40_SUB_00028_
+ .z_init_PRE_KERNEL_1_P_40_SUB_00029_
+ .z_init_PRE_KERNEL_1_P_40_SUB_00030_
+ .z_init_PRE_KERNEL_1_P_40_SUB_00031_
+ .z_init_PRE_KERNEL_1_P_50_SUB_00008_
+ .z_init_PRE_KERNEL_1_P_50_SUB_00012_
+ .z_init_PRE_KERNEL_1_P_50_SUB_00036_
+ .z_init_PRE_KERNEL_1_P_50_SUB_00041_
+ .z_init_PRE_KERNEL_1_P_50_SUB_00042_
+ .z_init_PRE_KERNEL_1_P_50_SUB_00043_
+ .z_init_PRE_KERNEL_1_P_60_SUB_0_
+                0x00002a1c                        __init_PRE_KERNEL_2_start = .
+ .z_init_PRE_KERNEL_2_P_0_SUB_0_
+ .z_init_PRE_KERNEL_2_P_0_SUB_0_
+                0x00002a2c                        __init_POST_KERNEL_start = .
+ .z_init_POST_KERNEL_P_0_SUB_0_
+ .z_init_POST_KERNEL_P_35_SUB_0_
+                0x00002a3c                        __init_APPLICATION_start = .
+ .z_init_APPLICATION_P_0_SUB_0_
+ .z_init_APPLICATION_P_0_SUB_0_
+                0x00002a4c                        __init_SMP_start = .
+                0x000035bc                        _light_list_start = .
+ ._light.static.green_
+ ._light.static.red_
+                0x000035cc                        _light_list_end = .

@@ -1,0 +1,5 @@
+config APP_URL
+	string "Where the new version is"
+	default "https://192.0.2.1:8443/station.bin"
+
+source "Kconfig.zephyr"

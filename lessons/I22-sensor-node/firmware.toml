@@ -1,0 +1,13 @@
+# Builds `python3 tools/build_lesson.py lessons/I22-sensor-node` checks. The
+# runs (network, update, tests) are in capture.sh.
+
+[[build]]
+app = "node"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=network.conf"]
+
+[[build]]
+app = "node"
+board = "esp32_devkitc/esp32/procpu"
+sysbuild = true
+args = ["-DEXTRA_CONF_FILE=network.conf;update.conf;wifi.conf.example"]

@@ -1,0 +1,16 @@
+# Lesson B11: the consumer's speed and the semaphore's limit
+# (experiments/slow.conf, experiments/slow_counted.conf).
+#
+# SPDX-License-Identifier: Apache-2.0
+
+config SIGNAL_WORK_MS
+	int "Milliseconds of work for each sample"
+	default 30
+	range 1 1000
+
+config SIGNAL_LIMIT
+	int "The semaphore's limit (1: a plain signal)"
+	default 1
+	range 1 100
+
+source "Kconfig.zephyr"

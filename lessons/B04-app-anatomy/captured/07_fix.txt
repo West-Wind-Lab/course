@@ -1,0 +1,25 @@
+~/my_app$ echo CONFIG_BOOT_BANNER=n >> prj.conf
+~/my_app$ cat prj.conf
+CONFIG_GPIO=y
+CONFIG_LOG=y
+CONFIG_BOOT_BANNER=n
+~/my_app$ west build | grep -i configuration
+Loading Zephyr default modules (Zephyr base (cached)).
+Loaded configuration '/opt/zephyrproject/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/user/my_app/prj.conf'
+Configuration saved to '/home/user/my_app/build/zephyr/.config'
+~/my_app$ build/zephyr/zephyr.exe --stop_at=1
+Board: native_sim/native
+led0 is pin 0
+
+Stopped at 1.000s
+~/my_app$ west build -p -b native_sim | grep -i configuration
+Loading Zephyr default modules (Zephyr base).
+Loaded configuration '/opt/zephyrproject/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/user/my_app/prj.conf'
+Configuration saved to '/home/user/my_app/build/zephyr/.config'
+~/my_app$ build/zephyr/zephyr.exe --stop_at=1
+Board: native_sim/native
+led0 is pin 0
+
+Stopped at 1.000s

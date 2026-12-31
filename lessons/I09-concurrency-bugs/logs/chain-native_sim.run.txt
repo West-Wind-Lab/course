@@ -1,0 +1,7 @@
+*** Booting Zephyr OS build v4.5.0 ***
+ 20 ms  low: priority 5
+ 30 ms  high: has the lock, after 19 ms
+ 30 ms  busy: starts
+130 ms  busy: done
+
+Stopped at 2.000s

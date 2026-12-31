@@ -1,0 +1,44 @@
+# Builds `python3 tools/build_lesson.py lessons/B16-build-errors` checks.
+#
+# The builds the video shows failing on purpose are NOT listed here
+# (tools/build_lesson.py must pass): capture.sh makes them, one mistake each,
+# with their logs in logs/ (README.md lists them).
+
+# the field app as it should be: its ID, its buffer, the LED blinking
+[[build]]
+app = "field"
+board = "native_sim"
+seconds = 2
+expect = ["buffer: 4 KB", "LED on", "LED off"]
+
+[[build]]
+app = "field"
+board = "nucleo_f401re"
+
+[[build]]
+app = "field"
+board = "esp32_devkitc/esp32/procpu"
+
+# blinking off: the loop that reads CONFIG_FIELD_BLINK_MS still compiles
+[[build]]
+app = "field"
+board = "native_sim"
+name = "field-no_blink-native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/no_blink.conf"]
+seconds = 1
+expect = ["buffer: 4 KB", "blinking is off"]
+
+# a 128 KB buffer: too big for the Nucleo (capture.sh), fine here
+[[build]]
+app = "field"
+board = "native_sim"
+name = "field-big-native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/big_buffer.conf"]
+seconds = 1
+expect = ["buffer: 128 KB"]
+
+[[build]]
+app = "field"
+board = "esp32_devkitc/esp32/procpu"
+name = "field-big-esp32_devkitc_esp32_procpu"
+args = ["-DEXTRA_CONF_FILE=../experiments/big_buffer.conf"]

@@ -1,0 +1,51 @@
+[+] Building 247.9s (35/35) FINISHED                             docker:default
+ => [internal] load build definition from Dockerfile                       0.0s
+ => => transferring dockerfile: 10.72kB                                    0.0s
+ => resolve image config for docker-image://docker.io/docker/dockerfile:1  1.1s
+ => docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84  0.5s
+ => => resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077  0.0s
+ => => sha256:03f648a05b5780c2a0e4b43c93eb1838c6b9b3213 15.19MB / 15.19MB  0.4s
+ => => extracting sha256:03f648a05b5780c2a0e4b43c93eb1838c6b9b32131b25f41  0.1s
+ => [internal] load metadata for docker.io/library/debian:trixie-slim      0.9s
+ => [internal] load .dockerignore                                          0.0s
+ => => transferring context: 2B                                            0.0s
+ => [internal] preparing inline document                                   0.0s
+ => [ 4/25] ADD --checksum=sha256:21b85981cb5a1818d9bc53d82af80f208946ec0  5.2s
+ => [ 1/25] FROM docker.io/library/debian:trixie-slim@sha256:faa19aad47c2  1.1s
+ => => resolve docker.io/library/debian:trixie-slim@sha256:faa19aad47c2ba  0.0s
+ => => sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edeb 29.93MB / 29.93MB  0.6s
+ => => extracting sha256:95e67d9a68c49a4851abf3fb57c4ce47e2062edebb16dd0a  0.4s
+ => [ 5/25] ADD --checksum=sha256:39f6bc4cd6d542b41a5189fb71869eea19bd54e  4.0s
+ => [ 3/25] ADD --checksum=sha256:ca9bc0ff66fafca1dac9d592a36d953cf16d096  4.5s
+ => [ 2/25] RUN apt-get update  && apt-get install -y --no-install-recom  21.7s
+ => [ 3/25] ADD --checksum=sha256:ca9bc0ff66fafca1dac9d592a36d953cf16d096  0.1s
+ => [ 4/25] ADD --checksum=sha256:21b85981cb5a1818d9bc53d82af80f208946ec0  0.1s
+ => [ 5/25] ADD --checksum=sha256:39f6bc4cd6d542b41a5189fb71869eea19bd54e  0.1s
+ => [ 6/25] RUN tar -xJf /tmp/sdk/zephyr-sdk-1.0.1_linux-x86_64_minimal.t  1.1s
+ => [ 7/25] RUN git config --system --add safe.directory '*'  && git clo  19.7s
+ => [ 8/25] WORKDIR /opt/zephyrproject                                     0.4s
+ => [ 9/25] RUN west init -l zephyr  && west config manifest.project-fil  61.3s
+ => [10/25] RUN west packages -m hal_espressif -m mcuboot pip --install    4.8s
+ => [11/25] RUN cd "/opt/zephyr-sdk-1.0.1/hosttools"  && ./zephyr-sdk-x86  2.8s
+ => [12/25] RUN west config manifest.project-filter --       '-.*,+cmsis,  3.0s
+ => [13/25] RUN pip install --no-cache-dir natsort==8.4.0 ply==3.11 junit  1.0s
+ => [14/25] RUN apt-get update  && apt-get install -y --no-install-recomm  7.7s
+ => [15/25] RUN west config manifest.project-filter --       '-.*,+cmsis,  1.2s
+ => [16/25] RUN pip install --no-cache-dir smpmgr==0.20.3                  8.2s
+ => [17/25] RUN apt-get update  && apt-get install -y --no-install-recomm  2.7s
+ => [18/25] RUN apt-get update  && apt-get install -y --no-install-recomm  2.5s
+ => [19/25] WORKDIR /opt/zephyrproject                                     0.0s
+ => [20/25] RUN west config manifest.group-filter -- +babblesim  && west  46.5s
+ => [21/25] RUN apt-get update  && apt-get install -y --no-install-recomm  9.0s
+ => [22/25] RUN west config manifest.project-filter -- "$(west config ma  11.0s
+ => [23/25] RUN mkdir -m 1777 /var/cache/zephyr /home/you  && printf '%s\  0.1s
+ => [24/25] COPY --chmod=755 <<EOF /usr/local/bin/shell                    0.0s
+ => [25/25] WORKDIR /work                                                  0.0s
+ => exporting to image                                                    39.1s
+ => => exporting layers                                                   23.4s
+ => => exporting manifest sha256:3ce0b03c699c087560b47c0fda7730a267c18534  0.0s
+ => => exporting config sha256:510cbe77223cc8360e9af36313929570105740ac53  0.0s
+ => => exporting attestation manifest sha256:7837138ed3eda4e45905f35d2d88  0.0s
+ => => exporting manifest list sha256:9c44e45bbbef4b4e40fcdc8482a107fd3b9  0.0s
+ => => naming to docker.io/library/westwind:latest                         0.0s
+ => => unpacking to docker.io/library/westwind:latest                     15.7s

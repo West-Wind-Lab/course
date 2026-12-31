@@ -1,0 +1,7 @@
+*** Booting Zephyr OS build v4.5.0 ***
+sensor: outdoor (enum index 1), offset -150, always on, 3 readings
+uplink: 24.10 C
+uplink: 24.16 C
+uplink: -0.65 C
+
+Stopped at 1.000s

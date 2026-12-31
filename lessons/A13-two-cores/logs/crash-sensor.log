@@ -1,0 +1,88 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.208,000] <inf> sensor: measuring every 500 ms
+[00:00:00.208,000] <inf> sensor: measured 1
+[00:00:00.710,000] <inf> sensor: measured 2
+[00:00:01.210,000] <inf> sensor: measured 3
+[00:00:01.712,000] <inf> sensor: measured 4
+[00:00:02.213,000] <inf> sensor: measured 5
+[00:00:02.714,000] <inf> sensor: measured 6
+[00:00:03.214,000] <inf> sensor: measured 7
+[00:00:03.715,000] <inf> sensor: measured 8
+[00:00:04.216,000] <inf> sensor: measured 9
+[00:00:04.716,000] <inf> sensor: measured 10
+[00:00:05.216,000] <inf> sensor: measured 11
+[00:00:05.718,000] <inf> sensor: measured 12
+[00:00:06.218,000] <inf> sensor: measured 13
+[00:00:06.719,000] <inf> sensor: measured 14
+[00:00:07.220,000] <inf> sensor: measured 15
+[00:00:07.232,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:07.232,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:07.733,000] <inf> sensor: measured 16
+[00:00:07.745,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:07.745,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:08.246,000] <inf> sensor: measured 17
+[00:00:08.258,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:08.258,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:08.759,000] <inf> sensor: measured 18
+[00:00:08.771,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:08.771,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:09.272,000] <inf> sensor: measured 19
+[00:00:09.284,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:09.284,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:09.784,000] <inf> sensor: measured 20
+[00:00:09.797,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:09.797,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:10.298,000] <inf> sensor: measured 21
+[00:00:10.310,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:10.310,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:10.810,000] <inf> sensor: measured 22
+[00:00:10.823,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:10.823,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:11.324,000] <inf> sensor: measured 23
+[00:00:11.336,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:11.336,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:11.836,000] <inf> sensor: measured 24
+[00:00:11.849,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:11.849,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:12.350,000] <inf> sensor: measured 25
+[00:00:12.362,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:12.362,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:12.862,000] <inf> sensor: measured 26
+[00:00:12.875,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:12.875,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:13.376,000] <inf> sensor: measured 27
+[00:00:13.388,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:13.388,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:13.888,000] <inf> sensor: measured 28
+[00:00:13.901,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:13.901,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:14.402,000] <inf> sensor: measured 29
+[00:00:14.414,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:14.414,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:14.914,000] <inf> sensor: measured 30
+[00:00:14.915,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:14.915,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12
+[00:00:15.415,000] <inf> sensor: measured 31
+[00:00:15.415,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:15.415,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12
+[00:00:15.915,000] <inf> sensor: measured 32
+[00:00:15.915,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:15.915,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12
+[00:00:16.416,000] <inf> sensor: measured 33
+[00:00:16.416,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:16.416,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12
+[00:00:16.917,000] <inf> sensor: measured 34
+[00:00:16.917,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:16.917,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12
+[00:00:17.417,000] <inf> sensor: measured 35
+[00:00:17.417,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:17.417,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12
+[00:00:17.918,000] <inf> sensor: measured 36
+[00:00:17.918,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:17.918,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12
+[00:00:18.419,000] <inf> sensor: measured 37
+[00:00:18.419,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:18.419,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12
+[00:00:18.919,000] <inf> sensor: measured 38
+[00:00:18.919,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -12
+[00:00:18.919,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -12

@@ -1,0 +1,12 @@
+		usart6: serial@40011400 {
+			compatible = "st,stm32-usart",
+			             "st,stm32-uart";                  /* in zephyr/dts/arm/st/f4/stm32f4.dtsi:310 */
+			reg = < 0x40011400 0x400 >;                    /* in zephyr/dts/arm/st/f4/stm32f4.dtsi:311 */
+			clocks = < &rcc 0x44 0x20 >;                   /* in zephyr/dts/arm/st/f4/stm32f4.dtsi:312 */
+			resets = < &rctl 0x485 >;                      /* in zephyr/dts/arm/st/f4/stm32f4.dtsi:313 */
+			interrupts = < 0x47 0x0 >;                     /* in zephyr/dts/arm/st/f4/stm32f4.dtsi:314 */
+			pinctrl-0 = < &usart6_tx_pc6 &usart6_rx_pc7 >; /* in ../../home/you/radio/boards/nucleo_f401re.overlay:10 */
+			pinctrl-names = "default";                     /* in ../../home/you/radio/boards/nucleo_f401re.overlay:11 */
+			current-speed = < 0x2580 >;                    /* in ../../home/you/radio/boards/nucleo_f401re.overlay:12 */
+			status = "okay";                               /* in ../../home/you/radio/boards/nucleo_f401re.overlay:13 */
+		};

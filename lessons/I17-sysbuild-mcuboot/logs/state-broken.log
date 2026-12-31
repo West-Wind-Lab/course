@@ -1,0 +1,25 @@
+⠋ Connecting to /dev/pts/0... OK
+⠙ Waiting for image states... OK
+ImageState(
+    slot=0,
+    version='1.0.0',
+    image=None,
+    hash=HashBytes('082F7A42E24D7AF7A26B5F631994A31D501750318DBB4D6B503CFE9026A6D2EC'),
+    bootable=True,
+    pending=False,
+    confirmed=True,
+    active=True,
+    permanent=False
+)
+ImageState(
+    slot=1,
+    version='2.0.0',
+    image=None,
+    hash=HashBytes('819C79B115A70994FABC2FE4E0FF207CA5ACFBA8C8C3D795AF400C6E1C557697'),
+    bootable=True,
+    pending=False,
+    confirmed=False,
+    active=False,
+    permanent=False
+)
+splitStatus: 0

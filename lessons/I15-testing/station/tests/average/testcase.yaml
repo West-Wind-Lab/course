@@ -1,0 +1,10 @@
+tests:
+  station.average:
+    platform_allow:
+      - native_sim
+      - qemu_cortex_m3
+  station.average.sanitizers:
+    platform_allow: native_sim
+    extra_configs:
+      - CONFIG_ASAN=y
+      - CONFIG_UBSAN=y

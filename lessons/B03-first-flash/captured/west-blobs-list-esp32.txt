@@ -1,0 +1,9 @@
+A lib/esp32/libbtdm_app.a
+A lib/esp32/libcore.a
+A lib/esp32/libespnow.a
+A lib/esp32/libnet80211.a
+A lib/esp32/libpp.a
+A lib/esp32/libmesh.a
+A lib/esp32/libphy.a
+A lib/esp32/librtc.a
+A lib/esp32/libcoexist.a

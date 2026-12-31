@@ -1,0 +1,21 @@
+INFO    - Using Ninja..
+INFO    - Zephyr version: v4.5.0
+INFO    - Using 'zephyr/gnu' toolchain variant.
+INFO    - Building initial testsuite list...
+INFO    - Built testsuite list in 0.00 seconds
+INFO    - Writing JSON report /tmp/pc/testplan.json
+INFO    - JOBS: 2
+INFO    - Adding tasks to the queue...
+INFO    - Added initial list of jobs to queue
+INFO    - 1/2 native_sim/native         station.report                                     PASSED (native 0.006s <host/gnu>)
+INFO    - 2/2 native_sim/native         station.average                                    PASSED (native 0.003s <host/gnu>)
+
+INFO    - 3 test scenarios (3 configurations) selected, 1 configurations filtered (1 by static filter, 0 at runtime).
+INFO    - 2 of 2 executed test configurations passed (100.00%), 0 built (not run), 0 failed, 0 errored, with no warnings in 23.87 seconds.
+INFO    - 3 of 3 executed test cases passed (100.00%) on 1 out of total 1784 platforms (0.06%).
+INFO    - 2 test configurations executed on platforms, 0 test configurations were only built.
+INFO    - Saving reports...
+INFO    - Writing JSON report /tmp/pc/twister.json
+INFO    - Writing xunit report /tmp/pc/twister.xml...
+INFO    - Writing xunit report /tmp/pc/twister_report.xml...
+INFO    - Run completed

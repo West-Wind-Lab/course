@@ -1,0 +1,18 @@
+*** Booting Zephyr OS build v4.5.0 ***
+can_loopback0: started
+speed 50.0 km/h
+also here: ID 101, 2 bytes
+speed 50.5 km/h
+also here: ID 101, 2 bytes
+speed 51.0 km/h
+also here: ID 101, 2 bytes
+speed 51.5 km/h
+also here: ID 101, 2 bytes
+speed 52.0 km/h
+also here: ID 101, 2 bytes
+speed 52.5 km/h
+also here: ID 101, 2 bytes
+speed 53.0 km/h
+also here: ID 101, 2 bytes
+
+Stopped at 4.000s

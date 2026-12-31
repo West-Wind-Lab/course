@@ -1,0 +1,10 @@
+/* A second group of LEDs: a second device of the same driver */
+/ {
+	panel: panel {
+		compatible = "gpio-leds";
+
+		alarm {
+			gpios = <&gpio0 5 GPIO_ACTIVE_HIGH>;
+		};
+	};
+};

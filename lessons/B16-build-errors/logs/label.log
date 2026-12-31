@@ -1,0 +1,31 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /opt/zephyrproject/field
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: nucleo_f401re, qualifiers: stm32f401xe
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /opt/zephyrproject/zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts
+-- Found devicetree overlay: ../experiments/label.overlay
+devicetree error: /aliases: undefined node label 'green_led_3'
+CMake Error at /opt/zephyrproject/zephyr/cmake/modules/dts.cmake:326 (execute_process):
+  execute_process failed command indexes:
+
+    1: "Child return code: 1"
+
+Call Stack (most recent call first):
+  /opt/zephyrproject/zephyr/cmake/modules/dts.cmake:447 (dts_edt_pickle)
+  /opt/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:119 (dts_init)
+  /opt/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:119 (cmake_language)
+  /opt/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)
+  /opt/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)
+  CMakeLists.txt:2 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+FATAL ERROR: command exited with status 1: /usr/bin/cmake -DWEST_PYTHON=/opt/venv/bin/python3 -DWEST_TOPDIR=/opt/zephyrproject -DWEST_VERSION=1.5.0 -B/opt/zephyrproject/build -GNinja '-DWEST_PYTHON_PROPERTIES="Python;3;13;5;64;;cpython-313-x86_64-linux-gnu.so;abi3;/usr/lib/python3.13;/opt/venv/lib/python3.13;/opt/venv/lib/python3.13/site-packages;/opt/venv/lib/python3.13/site-packages"' -DBOARD=nucleo_f401re -DEXTRA_DTC_OVERLAY_FILE=../experiments/label.overlay -S/opt/zephyrproject/field

@@ -1,0 +1,49 @@
+/*
+ * Lesson B18 on the ESP32-DevKitC: B14's BME280 on I2C0 (SDA on GPIO21,
+ * SCL on GPIO22), B07's LED on GPIO 2 as the status LED, a red LED with a
+ * resistor on GPIO 25 as the alarm LED, and B08's push button on GPIO 4.
+ * The board's BOOT button (GPIO 0) is a gpio-keys key too: it works as
+ * well.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+#include <zephyr/dt-bindings/input/input-event-codes.h>
+
+/ {
+	leds {
+		compatible = "gpio-leds";
+
+		ext_led: led_0 {
+			gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+			label = "External LED";
+		};
+
+		red_led: led_1 {
+			gpios = <&gpio0 25 GPIO_ACTIVE_HIGH>;
+			label = "Alarm LED";
+		};
+	};
+
+	buttons {
+		ext_button: button_1 {
+			gpios = <&gpio0 4 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>;
+			label = "External button";
+			zephyr,code = <INPUT_KEY_1>;
+		};
+	};
+
+	aliases {
+		ambient = &bme280;
+		status-led = &ext_led;
+		alarm-led = &red_led;
+		sw0 = &ext_button;
+	};
+};
+
+&i2c0 {
+	bme280: bme280@76 {
+		compatible = "bosch,bme280";
+		reg = <0x76>;
+	};
+};

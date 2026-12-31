@@ -1,0 +1,15 @@
+mainmenu "Two tasks from FreeRTOS"
+
+config APP_MOTOR_PRIORITY
+	int "The motor's priority"
+	default 3
+
+config APP_LOGGER_PRIORITY
+	int "The logger's priority"
+	default 5
+
+config APP_STACK
+	int "The stack of each thread, in bytes"
+	default 512
+
+source "Kconfig.zephyr"

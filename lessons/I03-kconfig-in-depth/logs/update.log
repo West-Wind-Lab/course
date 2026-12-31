@@ -1,0 +1,39 @@
+=== updating zephyr (zephyr):
+--- zephyr: cloning from /opt/zephyrproject/zephyr
+Cloning into '/home/you/node-workspace/zephyr'...
+Note: switching to '41d10b59730406bbab4ca9f1fbbe9e96aafb4966'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Updating files:  73% (50293/68770)Updating files:  74% (50890/68770)Updating files:  75% (51578/68770)Updating files:  76% (52266/68770)Updating files:  77% (52953/68770)Updating files:  78% (53641/68770)Updating files:  79% (54329/68770)Updating files:  80% (55016/68770)Updating files:  81% (55704/68770)Updating files:  82% (56392/68770)Updating files:  83% (57080/68770)Updating files:  84% (57767/68770)Updating files:  85% (58455/68770)Updating files:  86% (59143/68770)Updating files:  87% (59830/68770)Updating files:  88% (60518/68770)Updating files:  89% (61206/68770)Updating files:  90% (61893/68770)Updating files:  91% (62581/68770)Updating files:  92% (63269/68770)Updating files:  93% (63957/68770)Updating files:  94% (64644/68770)Updating files:  95% (65332/68770)Updating files:  96% (66020/68770)Updating files:  97% (66707/68770)Updating files:  98% (67395/68770)Updating files:  99% (68083/68770)Updating files: 100% (68770/68770)Updating files: 100% (68770/68770), done.
+HEAD is now at 41d10b597 release: Zephyr 4.5.0
+=== updating cmsis_6 (modules/hal/cmsis_6):
+--- cmsis_6: cloning from /opt/zephyrproject/modules/hal/cmsis_6
+Cloning into '/home/you/node-workspace/modules/hal/cmsis_6'...
+HEAD is now at 1c1840a Add SCTLR bitfield definition for Cortex-R (#317)
+=== updating hal_espressif (modules/hal/espressif):
+--- hal_espressif: cloning from /opt/zephyrproject/modules/hal/espressif
+Cloning into '/home/you/node-workspace/modules/hal/espressif'...
+HEAD is now at cc81db0 spi_flash: Skip `k_sleep` in `spi_flash_os_yield` unless `k_can_yield()`
+=== updating hal_stm32 (modules/hal/stm32):
+--- hal_stm32: cloning from /opt/zephyrproject/modules/hal/stm32
+Cloning into '/home/you/node-workspace/modules/hal/stm32'...
+Updating files:  41% (3481/8337)Updating files:  42% (3502/8337)Updating files:  43% (3585/8337)Updating files:  44% (3669/8337)Updating files:  45% (3752/8337)Updating files:  46% (3836/8337)Updating files:  47% (3919/8337)Updating files:  48% (4002/8337)Updating files:  49% (4086/8337)Updating files:  50% (4169/8337)Updating files:  51% (4252/8337)Updating files:  52% (4336/8337)Updating files:  53% (4419/8337)Updating files:  54% (4502/8337)Updating files:  55% (4586/8337)Updating files:  56% (4669/8337)Updating files:  57% (4753/8337)Updating files:  58% (4836/8337)Updating files:  59% (4919/8337)Updating files:  60% (5003/8337)Updating files:  61% (5086/8337)Updating files:  62% (5169/8337)Updating files:  63% (5253/8337)Updating files:  64% (5336/8337)Updating files:  65% (5420/8337)Updating files:  66% (5503/8337)Updating files:  67% (5586/8337)Updating files:  68% (5670/8337)Updating files:  69% (5753/8337)Updating files:  70% (5836/8337)Updating files:  71% (5920/8337)Updating files:  72% (6003/8337)Updating files:  73% (6087/8337)Updating files:  74% (6170/8337)Updating files:  75% (6253/8337)Updating files:  76% (6337/8337)Updating files:  77% (6420/8337)Updating files:  78% (6503/8337)Updating files:  79% (6587/8337)Updating files:  80% (6670/8337)Updating files:  81% (6753/8337)Updating files:  82% (6837/8337)Updating files:  83% (6920/8337)Updating files:  84% (7004/8337)Updating files:  84% (7086/8337)Updating files:  85% (7087/8337)Updating files:  86% (7170/8337)Updating files:  87% (7254/8337)Updating files:  88% (7337/8337)Updating files:  89% (7420/8337)Updating files:  90% (7504/8337)Updating files:  91% (7587/8337)Updating files:  92% (7671/8337)Updating files:  93% (7754/8337)Updating files:  94% (7837/8337)Updating files:  95% (7921/8337)Updating files:  96% (8004/8337)Updating files:  97% (8087/8337)Updating files:  98% (8171/8337)Updating files:  99% (8254/8337)Updating files: 100% (8337/8337)Updating files: 100% (8337/8337), done.
+HEAD is now at c955019 lib: stm32_psa_crypto_drivers: AES authenticated encryption HAL driver
+=== updating picolibc (modules/lib/picolibc):
+--- picolibc: cloning from /opt/zephyrproject/modules/lib/picolibc
+Cloning into '/home/you/node-workspace/modules/lib/picolibc'...
+HEAD is now at 0125493 tinystdio: Avoid all use of float/double types in vfprintf

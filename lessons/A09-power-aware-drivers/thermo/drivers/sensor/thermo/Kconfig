@@ -1,0 +1,11 @@
+config THERMO
+	bool "West Wind Lab thermometer"
+	default y
+	depends on DT_HAS_WESTWIND_THERMO_ENABLED
+	depends on SENSOR
+	select I2C
+
+config THERMO_EMUL
+	bool "Emulated thermometer"
+	default y
+	depends on THERMO && EMUL

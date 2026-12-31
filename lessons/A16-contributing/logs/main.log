@@ -1,0 +1,6 @@
+$ git log --format='%h %cs %s' v4.5.0..origin/main -- soc/espressif/esp32/default_appcpu.ld
+2220c6f98 2026-12-18 soc: espressif: esp32: keep the APPCPU interrupt list out of DRAM
+4ef38f7e9 2026-12-08 soc: espressif: amp: leave the APPCPU stopped on a bad image
+eb600dc13 2026-12-08 soc: espressif: define the APPCPU regions in memory.h
+7cc9e2a1e 2026-11-16 soc: esp32: keep the amp memory regions apart
+b658b1498 2026-11-16 soc: espressif: load the whole appcpu dram data section

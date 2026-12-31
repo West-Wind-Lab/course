@@ -1,0 +1,50 @@
+// Ctrl+Shift+B in VS Code: builds the program whose file is open, for the board you choose, and runs it if the
+// board is a simulated one. Terminal > Run Task... has "Flash", too. The work is done by tools/app.py: it writes
+// out the west command that it uses, and you can type the same one in the terminal.
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build and run",
+      "dependsOn": "Build",
+      "type": "process",
+      "command": "python3",
+      "args": ["tools/app.py", "run", "${input:board}", "${relativeFile}"],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "showReuseMessage": false },
+      "runOptions": { "instancePolicy": "terminateOldest" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build",
+      "type": "process",
+      "command": "python3",
+      "args": ["tools/app.py", "build", "${input:board}", "${relativeFile}"],
+      "group": "build",
+      "presentation": { "clear": true, "showReuseMessage": false },
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Flash",
+      "dependsOn": "Build",
+      "type": "process",
+      "command": "python3",
+      "args": ["tools/app.py", "flash", "${input:board}", "${relativeFile}"],
+      "presentation": { "showReuseMessage": false },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "board",
+      "type": "pickString",
+      "description": "Which board?",
+      "default": "native_sim",
+      "options": [
+        { "label": "the simulator", "value": "native_sim" },
+        { "label": "NUCLEO-F401RE", "value": "nucleo_f401re" },
+        { "label": "ESP32-DevKitC", "value": "esp32_devkitc/esp32/procpu" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+-- west build: running target debugserver
+[0/1] To exit from QEMU enter: 'CTRL+a, x'[QEMU] CPU: cortex-m3
+qemu-system-arm: warning: nic stellaris_enet.0 has no peer
+*** Booting Zephyr OS build v4.5.0 ***
+qemu-system-arm: warning: icount sleep disabled and no active timers
+round 1: 24.00 C
+round 2: 48.00 C
+round 3: 24.00 C
+qemu-system-arm: terminating on signal 15 from pid 600 (timeout)
+ninja: build stopped: interrupted by user.

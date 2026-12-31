@@ -1,0 +1,32 @@
+menuconfig NODE_PAYLOAD
+	bool "Readings as text, for the uplink"
+	help
+	  payload() writes a reading in thousandths of a degree as text,
+	  cut and not rounded, with its unit: 24250 becomes "24.25 C".
+
+if NODE_PAYLOAD
+
+config NODE_PAYLOAD_DECIMALS
+	int "Digits after the point"
+	range 0 3
+	default 2
+	help
+	  How many digits payload() keeps after the point.
+
+choice NODE_PAYLOAD_UNIT
+	prompt "Unit"
+	default NODE_PAYLOAD_CELSIUS
+
+config NODE_PAYLOAD_CELSIUS
+	bool "Celsius"
+
+config NODE_PAYLOAD_FAHRENHEIT
+	bool "Fahrenheit"
+
+endchoice
+
+module = NODE_PAYLOAD
+module-str = payload
+source "subsys/logging/Kconfig.template.log_config"
+
+endif # NODE_PAYLOAD

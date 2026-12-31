@@ -1,0 +1,22 @@
+/*
+ * Lesson B07: native_sim has an emulated LED (led0) but no button.
+ * Give it one on the emulated GPIO controller, pin 1. Nobody presses
+ * it, so the program prints "Button released" and waits.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	buttons {
+		compatible = "gpio-keys";
+
+		sim_button: button_0 {
+			gpios = <&gpio0 1 GPIO_ACTIVE_HIGH>;
+			label = "Emulated button";
+		};
+	};
+
+	aliases {
+		sw0 = &sim_button;
+	};
+};

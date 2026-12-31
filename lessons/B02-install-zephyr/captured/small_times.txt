@@ -1,0 +1,11 @@
+west_init: exit 0, 15.0 s, 140 MB received
+filter: exit 0, 0.1 s, 0 MB received
+list: exit 0, 0.1 s, 0 MB received
+west_update: exit 0, 19.8 s, 52 MB received
+build_native_sim: exit 0, 6.6 s, 0 MB received
+blinky_native_sim: exit 0, 6.5 s, 0 MB received
+build_nucleo_f401re: exit 0, 10.3 s, 0 MB received
+blinky_nucleo_f401re: exit 0, 10.3 s, 0 MB received
+build_esp32_devkitc: exit 0, 12.7 s, 0 MB received
+blinky_esp32_devkitc: exit 1, 4.8 s, 0 MB received
+done

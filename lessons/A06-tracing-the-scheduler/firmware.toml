@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/A06-tracing-the-scheduler`
+# checks. The builds with tracing are in capture.sh.
+
+[[build]]
+app = "late"
+board = "native_sim"
+
+[[build]]
+app = "late"
+board = "nucleo_f401re"
+
+[[build]]
+app = "late"
+board = "esp32_devkitc/esp32/procpu"

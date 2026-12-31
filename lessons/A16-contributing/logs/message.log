@@ -1,0 +1,15 @@
+$ git log -1 --format=%B
+soc: espressif: load the whole appcpu dram data section
+
+The APPCPU image header gives the DRAM segment size as
+_data_end - _data_start, while the loader copies from the start
+of .dram0.data. The ALIGN() before _data_start can move it past
+that start, and the copy then stops short. The last bytes of
+initialized data are never loaded. Measure the size from the
+start of the section.
+
+Assisted-by: Claude:opus-5
+Signed-off-by: Sylvio Alves <...@espressif.com>
+(cherry picked from commit b658b1498329ba7ceda9b311d33102c478df0418)
+Signed-off-by: Ada Example <ada@example.com>
+

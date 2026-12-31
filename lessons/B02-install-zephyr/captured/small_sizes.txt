@@ -1,0 +1,7 @@
+# du -sh, only the modules of the course's two boards (west config manifest.project-filter ...)
+2.2G	~/small
+706M	~/small/zephyr
+143M	~/small/zephyr/.git
+1.5G	~/small/modules
+1.3G	~/small/modules/hal/stm32
+173M	~/small/modules/hal/espressif

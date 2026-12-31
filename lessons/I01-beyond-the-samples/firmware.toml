@@ -1,0 +1,30 @@
+# Builds `python3 tools/build_lesson.py lessons/I01-beyond-the-samples`
+# checks.
+#
+# The naive payload() test, which fails on purpose, and the MCUboot build,
+# which this workspace cannot make, are NOT listed here (tools/build_lesson.py
+# must pass): capture.sh makes them, with their logs in logs/ (README.md).
+
+# the node in miniature on native_sim: the boot counter, a reading through
+# a listener and a subscriber (flash in RAM: every run is a first boot, and
+# no flash.bin is left behind)
+[[build]]
+app = "node"
+board = "native_sim"
+seconds = 3
+run_args = ["--flash_in_ram"]
+expect = ["node: boot 1", "logger: reading 1: 24.00 C",
+          "uplink: would publish node/temperature 24.00",
+          "logger: reading 2: 24.25 C"]
+
+[[build]]
+app = "node"
+board = "esp32_devkitc/esp32/procpu"
+
+# payload()'s test, on your computer
+[[build]]
+app = "node/tests/payload"
+board = "native_sim"
+name = "payload-test-native_sim"
+seconds = 1
+expect = ["SUITE PASS - 100.00% [payload]: pass = 3, fail = 0"]

@@ -1,0 +1,34 @@
+WARNING: Couldn't create 'parsetab'. [Errno 13] Permission denied: '/opt/zephyrproject/zephyr/scripts/pylib/twister/parsetab.py'
+INFO    - Using Ninja..
+INFO    - Zephyr version: v4.5.0
+INFO    - Using 'zephyr/gnu' toolchain variant.
+INFO    - Building initial testsuite list...
+INFO    - Built testsuite list in 0.00 seconds
+INFO    - Writing JSON report /tmp/twister-bug/testplan.json
+INFO    - JOBS: 2
+INFO    - Adding tasks to the queue...
+INFO    - Added initial list of jobs to queue
+ERROR   - native_sim/native         station.average.sanitizers                         FAILED: rc=1
+ERROR   - see: /tmp/twister-bug/native_sim_native/host_gnu/work/videos/33-testing/code/station/tests/average/station.average.sanitizers/handler.log
+ERROR   - see: /tmp/twister-bug/native_sim_native/host_gnu/work/videos/33-testing/code/station/tests/average/station.average.sanitizers/handler_stderr.log
+
+INFO    - 2 test scenarios (4 configurations) selected, 1 configurations filtered (1 by static filter, 0 at runtime).
+INFO    - 2 of 3 executed test configurations passed (66.67%), 0 built (not run), 1 failed, 0 errored, with no warnings in 45.30 seconds.
+INFO    - 4 of 6 executed test cases passed (66.67%), 1 blocked, 1 failed on 2 out of total 1784 platforms (0.11%).
+INFO    - 3 test configurations executed on platforms, 0 test configurations were only built.
+INFO    - Saving reports...
+INFO    - Writing JSON report /tmp/twister-bug/twister.json
+INFO    - Writing xunit report /tmp/twister-bug/twister.xml...
+INFO    - Writing xunit report /tmp/twister-bug/twister_report.xml...
+INFO    - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+INFO    - The following issues were found (showing the top 10 items):
+INFO    - 1) station.average.sanitizers on native_sim/native (host/gnu) failed (rc=1)
+INFO    - 
+INFO    - To rerun the tests, call twister using the following commandline:
+INFO    - west twister -p <PLATFORM> -s <TEST ID>, for example:
+INFO    - 
+INFO    - west twister -p native_sim/native -s station.average.sanitizers
+INFO    - or with west:
+INFO    - west build -p -b native_sim/native ../../work/videos/33-testing/code/station/tests/average -T station.average.sanitizers
+INFO    - -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+INFO    - Run completed

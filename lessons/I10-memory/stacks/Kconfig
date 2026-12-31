@@ -1,0 +1,5 @@
+config LEVELS
+	int "How many levels deep the parser's message is"
+	default 3
+
+source "Kconfig.zephyr"

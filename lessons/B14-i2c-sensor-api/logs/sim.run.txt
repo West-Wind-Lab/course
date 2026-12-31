@@ -1,0 +1,18 @@
+[00:00:00.000,000] <inf> emul: Registering 1 emulator(s) for i2c@100
+[00:00:00.000,000] <inf> i2c_emul_ctlr: Register emulator 'adt7420@48' at I2C addr 48
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: reading adt7420@48
+[00:00:00.000,000] <inf> app: temperature: val1 21, val2 0
+[00:00:00.000,000] <inf> app: temperature 21.00 C
+[00:00:00.000,000] <inf> app: no humidity on this sensor
+[00:00:00.000,000] <inf> app: no pressure on this sensor
+[00:00:01.010,000] <inf> app: temperature: val1 21, val2 250000
+[00:00:01.010,000] <inf> app: temperature 21.25 C
+[00:00:02.020,000] <inf> app: temperature: val1 21, val2 500000
+[00:00:02.020,000] <inf> app: temperature 21.50 C
+[00:00:03.030,000] <inf> app: temperature: val1 21, val2 750000
+[00:00:03.030,000] <inf> app: temperature 21.75 C
+[00:00:04.040,000] <inf> app: temperature: val1 22, val2 0
+[00:00:04.040,000] <inf> app: temperature 22.00 C
+
+Stopped at 5.000s

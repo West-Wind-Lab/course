@@ -1,0 +1,11 @@
+/* native_sim on a Linux CAN bus instead of the loopback one. */
+/ {
+	chosen {
+		zephyr,canbus = &can0;
+	};
+};
+
+&can0 {
+	host-interface = "vcan0";
+	status = "okay";
+};

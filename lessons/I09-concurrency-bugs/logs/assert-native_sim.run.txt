@@ -1,0 +1,8 @@
+*** Booting Zephyr OS build v4.5.0 ***
+ASSERTION FAIL [(0)] @ WEST_TOPDIR/zephyr/kernel/mutex.c:297
+	mutex deadlock: thread 0x8056420 waiting on mutex 0x80562e4 (owner 0x8056380)
+@ WEST_TOPDIR/zephyr/subsys/debug/zassert/zassert.c:61
+>>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+Current thread: 0x8056420 (t_show)
+Halting system
+Exiting due to fatal error

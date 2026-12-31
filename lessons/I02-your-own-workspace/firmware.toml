@@ -1,0 +1,29 @@
+# Builds `python3 tools/build_lesson.py lessons/I02-your-own-workspace`
+# checks.
+#
+# tools/build_lesson.py builds in the Docker image's own workspace, so the
+# node module is named on the command line (EXTRA_ZEPHYR_MODULES), as the
+# video's the video does. The node's own workspace (west init -l node, west
+# update), the build without module.yml (which fails on purpose) and the
+# teammate's workspace are made by capture.sh, with their logs in logs/.
+
+# the app, with payload() from the node module
+[[build]]
+app = "node/app"
+board = "native_sim"
+name = "app-native_sim"
+args = ["-DEXTRA_ZEPHYR_MODULES=/work/lessons/I02-your-own-workspace/node"]
+seconds = 1
+expect = ["node app on native_sim/native: 24.25 C"]
+
+[[build]]
+app = "node/app"
+board = "nucleo_f401re"
+name = "app-nucleo_f401re"
+args = ["-DEXTRA_ZEPHYR_MODULES=/work/lessons/I02-your-own-workspace/node"]
+
+[[build]]
+app = "node/app"
+board = "esp32_devkitc/esp32/procpu"
+name = "app-esp32"
+args = ["-DEXTRA_ZEPHYR_MODULES=/work/lessons/I02-your-own-workspace/node"]

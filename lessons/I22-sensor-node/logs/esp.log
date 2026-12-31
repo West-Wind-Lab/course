@@ -1,0 +1,6 @@
+Memory region         Used Size  Region Size  %age Used
+     mcuboot_hdr:          32 B         32 B    100.00%
+        metadata:          80 B         96 B     83.33%
+           FLASH:      607552 B    4194176 B     14.49%
+     iram0_0_seg:       62720 B       221 KB     27.71%
+     dram0_0_seg:      143584 B       192 KB     73.03%

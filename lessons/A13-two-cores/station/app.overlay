@@ -1,0 +1,7 @@
+#include "shared/link.dtsi"
+
+&link {
+	tx-region = <&to_sensor>;
+	rx-region = <&to_station>;
+	mboxes = <&bell 0>, <&bell 1>;
+};

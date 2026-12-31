@@ -1,0 +1,1090 @@
+Root                                                                                            72196 100.00%  - 
+├── (hidden)                                                                                     8029  11.12%  - 
+├── (no paths)                                                                                  12752  17.66%  - 
+│   ├── CSWTCH.476                                                                                 20   0.03%  0x0802f66c rodata
+│   ├── CSWTCH.606                                                                                  6   0.01%  0x0802f784 rodata
+│   ├── DOUBLE_POW5_INV_SPLIT2                                                                    240   0.33%  0x0802ed50 rodata
+│   ├── DOUBLE_POW5_SPLIT2                                                                        208   0.29%  0x0802ec80 rodata
+│   ├── DOUBLE_POW5_TABLE                                                                         208   0.29%  0x0802ebb0 rodata
+│   ├── POW5_INV_OFFSETS                                                                           88   0.12%  0x0802f72c rodata
+│   ├── POW5_OFFSETS                                                                               84   0.12%  0x0802f6d8 rodata
+│   ├── __adddf3                                                                                  630   0.87%  0x08020575 text
+│   ├── __aeabi_cfcmple                                                                            16   0.02%  0x08020e15 text
+│   ├── __aeabi_cfrcmple                                                                           24   0.03%  0x08020e0d text
+│   ├── __aeabi_dsub                                                                              634   0.88%  0x08020571 text
+│   ├── __aeabi_f2d                                                                                66   0.09%  0x08020831 text
+│   ├── __aeabi_f2iz                                                                               76   0.11%  0x08020e89 text
+│   ├── __aeabi_fadd                                                                              352   0.49%  0x080208ed text
+│   ├── __aeabi_fcmpeq                                                                             18   0.02%  0x08020e25 text
+│   ├── __aeabi_fcmpge                                                                             18   0.02%  0x08020e61 text
+│   ├── __aeabi_fcmpgt                                                                             18   0.02%  0x08020e75 text
+│   ├── __aeabi_fcmple                                                                             18   0.02%  0x08020e4d text
+│   ├── __aeabi_fcmplt                                                                             18   0.02%  0x08020e39 text
+│   ├── __aeabi_fdiv                                                                              310   0.43%  0x08020c65 text
+│   ├── __aeabi_fmul                                                                              360   0.50%  0x08020afd text
+│   ├── __aeabi_frsub                                                                             364   0.50%  0x080208e1 text
+│   ├── __aeabi_i2d                                                                                34   0.05%  0x0802080d text
+│   ├── __aeabi_i2f                                                                                28   0.04%  0x08020a55 text
+│   ├── __aeabi_l2d                                                                                90   0.12%  0x08020885 text
+│   ├── __aeabi_l2f                                                                               124   0.17%  0x08020a81 text
+│   ├── __aeabi_ldiv0                                                                               2   0.00%  0x08020fa5 text
+│   ├── __aeabi_memcpy8                                                                            28   0.04%  0x0802de65 text
+│   ├── __aeabi_ui2f                                                                               36   0.05%  0x08020a4d text
+│   ├── __aeabi_ul2d                                                                              106   0.15%  0x08020875 text
+│   ├── __aeabi_ul2f                                                                              140   0.19%  0x08020a71 text
+│   ├── __cmpsf2                                                                                   94   0.13%  0x08020dad text
+│   ├── __compound_literal.0                                                                       12   0.02%  0x0802ef98 rodata
+│   ├── __d_vfprintf                                                                             2388   3.31%  0x08029c39 text
+│   ├── __double_computeInvPow5                                                                   248   0.34%  0x0802ab6d text
+│   ├── __double_computePow5                                                                      232   0.32%  0x0802aa85 text
+│   ├── __dtoa_engine                                                                            1142   1.58%  0x0802a5b5 text
+│   ├── __dtox_engine                                                                             268   0.37%  0x0802e1b5 text
+│   ├── __file_str_put                                                                             16   0.02%  0x0802e2c1 text
+│   ├── __floatunsidf                                                                              30   0.04%  0x080207ed text
+│   ├── __gesf2                                                                                   110   0.15%  0x08020d9d text
+│   ├── __lesf2                                                                                   102   0.14%  0x08020da5 text
+│   ├── __log10Pow2                                                                                12   0.02%  0x0802aa2d text
+│   ├── __log10Pow5                                                                                12   0.02%  0x0802aa39 text
+│   ├── __popcountsi2                                                                              38   0.05%  0x08020fdd text
+│   ├── __pow5Factor                                                                               48   0.07%  0x0802aa55 text
+│   ├── __pow5bits                                                                                 16   0.02%  0x0802aa45 text
+│   ├── __shiftright128                                                                            62   0.09%  0x0802e177 text
+│   ├── __subsf3                                                                                  356   0.49%  0x080208e9 text
+│   ├── __udivmoddi4                                                                              700   0.97%  0x08021003 text
+│   ├── __ultoa_invert                                                                             78   0.11%  0x0802df8b text
+│   ├── __umul128                                                                                  46   0.06%  0x0802e149 text
+│   ├── div10                                                                                      40   0.06%  0x0802a58d text
+│   ├── gmtime_r                                                                                  348   0.48%  0x0802969d text
+│   ├── log_const_adc_stm32                                                                         8   0.01%  0x0802e91c log_const_area
+│   ├── log_const_cbprintf_package                                                                  8   0.01%  0x0802e924 log_const_area
+│   ├── log_const_exti_stm32                                                                        8   0.01%  0x0802e92c log_const_area
+│   ├── log_const_log                                                                               8   0.01%  0x0802e934 log_const_area
+│   ├── log_const_log_mgmt                                                                          8   0.01%  0x0802e93c log_const_area
+│   ├── log_const_mpu                                                                               8   0.01%  0x0802e944 log_const_area
+│   ├── log_const_os                                                                                8   0.01%  0x0802e94c log_const_area
+│   ├── log_const_os_heap                                                                           8   0.01%  0x0802e954 log_const_area
+│   ├── log_const_shell_uart                                                                        8   0.01%  0x0802e964 log_const_area
+│   ├── log_const_soc                                                                               8   0.01%  0x0802e96c log_const_area
+│   ├── log_const_station                                                                           8   0.01%  0x0802e974 log_const_area
+│   ├── log_const_stm32_backup_domain                                                               8   0.01%  0x0802e97c log_const_area
+│   ├── log_const_stm32_gpioport_mgr                                                                8   0.01%  0x0802e984 log_const_area
+│   ├── log_const_stm32_temp                                                                        8   0.01%  0x0802e98c log_const_area
+│   ├── log_const_stm32_vbat                                                                        8   0.01%  0x0802e994 log_const_area
+│   ├── log_const_stm32_vref                                                                        8   0.01%  0x0802e99c log_const_area
+│   ├── log_const_sys_getopt                                                                        8   0.01%  0x0802e9a4 log_const_area
+│   ├── log_const_uart_stm32                                                                        8   0.01%  0x0802e9ac log_const_area
+│   ├── log_dynamic_adc_stm32                                                                       4   0.01%  0x200001f0 log_dynamic_area
+│   ├── log_dynamic_cbprintf_package                                                                4   0.01%  0x200001f4 log_dynamic_area
+│   ├── log_dynamic_exti_stm32                                                                      4   0.01%  0x200001f8 log_dynamic_area
+│   ├── log_dynamic_log                                                                             4   0.01%  0x200001fc log_dynamic_area
+│   ├── log_dynamic_log_mgmt                                                                        4   0.01%  0x20000200 log_dynamic_area
+│   ├── log_dynamic_mpu                                                                             4   0.01%  0x20000204 log_dynamic_area
+│   ├── log_dynamic_os                                                                              4   0.01%  0x20000208 log_dynamic_area
+│   ├── log_dynamic_os_heap                                                                         4   0.01%  0x2000020c log_dynamic_area
+│   ├── log_dynamic_shell_uart                                                                      4   0.01%  0x20000214 log_dynamic_area
+│   ├── log_dynamic_soc                                                                             4   0.01%  0x20000218 log_dynamic_area
+│   ├── log_dynamic_station                                                                         4   0.01%  0x2000021c log_dynamic_area
+│   ├── log_dynamic_stm32_backup_domain                                                             4   0.01%  0x20000220 log_dynamic_area
+│   ├── log_dynamic_stm32_gpioport_mgr                                                              4   0.01%  0x20000224 log_dynamic_area
+│   ├── log_dynamic_stm32_temp                                                                      4   0.01%  0x20000228 log_dynamic_area
+│   ├── log_dynamic_stm32_vbat                                                                      4   0.01%  0x2000022c log_dynamic_area
+│   ├── log_dynamic_stm32_vref                                                                      4   0.01%  0x20000230 log_dynamic_area
+│   ├── log_dynamic_sys_getopt                                                                      4   0.01%  0x20000234 log_dynamic_area
+│   ├── log_dynamic_uart_stm32                                                                      4   0.01%  0x20000238 log_dynamic_area
+│   ├── memcmp                                                                                     32   0.04%  0x0802dec3 text
+│   ├── memmove                                                                                    50   0.07%  0x0802de81 text
+│   ├── memset                                                                                     16   0.02%  0x0802deb3 text
+│   ├── mulShiftAll64                                                                             368   0.51%  0x0802dfd9 text
+│   ├── skip_to_arg                                                                               288   0.40%  0x08029b19 text
+│   ├── snprintf                                                                                   84   0.12%  0x080297f9 text
+│   ├── strchr                                                                                     26   0.04%  0x0802dee3 text
+│   ├── strcmp                                                                                     20   0.03%  0x08020fa9 text
+│   ├── strcpy                                                                                     16   0.02%  0x08020fbd text
+│   ├── strlen                                                                                     16   0.02%  0x08020fcd text
+│   ├── strncmp                                                                                    36   0.05%  0x0802defd text
+│   ├── strncpy                                                                                    38   0.05%  0x0802df21 text
+│   ├── strnlen                                                                                    24   0.03%  0x0802df47 text
+│   ├── strstr                                                                                     44   0.06%  0x0802df5f text
+│   ├── strtol                                                                                    232   0.32%  0x0802984d text
+│   ├── strtoul                                                                                   204   0.28%  0x08029935 text
+│   └── strtoull                                                                                  280   0.39%  0x08029a01 text
+├── /                                                                                             248   0.34%  - 
+│   └── work                                                                                      248   0.34%  - 
+│       └── videos                                                                                248   0.34%  - 
+│           └── 46-footprint                                                                      248   0.34%  - 
+│               └── code                                                                          248   0.34%  - 
+│                   └── station                                                                   248   0.34%  - 
+│                       └── src                                                                   248   0.34%  - 
+│                           ├── history.c                                                          24   0.03%  - 
+│                           │   ├── history_get                                                    12   0.02%  0x080213b5 text
+│                           │   └── history_put                                                    12   0.02%  0x080213a9 text
+│                           └── main.c                                                            224   0.31%  - 
+│                               ├── _shell_last                                                    20   0.03%  0x0802ee40 rodata
+│                               ├── cmd_last                                                       44   0.06%  0x080213c1 text
+│                               ├── main                                                          156   0.22%  0x080213ed text
+│                               └── shell_cmd_last                                                  4   0.01%  0x0802ea10 shell_root_cmds_area
+├── OUTPUT_DIR                                                                                    916   1.27%  - 
+│   └── zephyr                                                                                    916   1.27%  - 
+│       ├── include                                                                                26   0.04%  - 
+│       │   └── generated                                                                          26   0.04%  - 
+│       │       └── zephyr                                                                         26   0.04%  - 
+│       │           └── syscalls                                                                   26   0.04%  - 
+│       │               ├── log_msg.h                                                              16   0.02%  - 
+│       │               │   ├── z_log_msg_simple_create_0.constprop.0                               8   0.01%  0x0802d0f7 text
+│       │               │   └── z_log_msg_simple_create_0.constprop.0                               8   0.01%  0x0802d275 text
+│       │               └── uart.h                                                                 10   0.01%  - 
+│       │                   └── uart_irq_tx_disable                                                10   0.01%  0x0802bbed text
+│       ├── isr_tables.c                                                                          888   1.23%  - 
+│       │   ├── _irq_vector_table                                                                 296   0.41%  0x08020440 rom_start
+│       │   └── _sw_isr_table                                                                     592   0.82%  0x0802e5f0 sw_isr_table
+│       └── misc                                                                                    2   0.00%  - 
+│           └── generated                                                                           2   0.00%  - 
+│               └── configs.c                                                                       2   0.00%  - 
+│                   └── _ConfigAbsSyms                                                              2   0.00%  0x0802b7d7 text
+├── WORKSPACE                                                                                     336   0.47%  - 
+│   └── modules                                                                                   336   0.47%  - 
+│       └── hal                                                                                   336   0.47%  - 
+│           └── stm32                                                                             336   0.47%  - 
+│               └── stm32cube                                                                     336   0.47%  - 
+│                   └── stm32f4xx                                                                 336   0.47%  - 
+│                       ├── drivers                                                               316   0.44%  - 
+│                       │   ├── include                                                            80   0.11%  - 
+│                       │   │   ├── stm32f4xx_ll_adc.h                                             62   0.09%  - 
+│                       │   │   │   └── LL_ADC_SetChannelSamplingTime                              62   0.09%  0x0802d221 text
+│                       │   │   └── stm32f4xx_ll_usart.h                                           18   0.02%  - 
+│                       │   │       └── LL_USART_ClearFlag_PE                                      18   0.02%  0x0802d58b text
+│                       │   └── src                                                               236   0.33%  - 
+│                       │       ├── stm32f4xx_hal_rcc.c                                            92   0.13%  - 
+│                       │       │   └── HAL_RCC_GetSysClockFreq                                    92   0.13%  0x08027f75 text
+│                       │       └── stm32f4xx_ll_utils.c                                          144   0.20%  - 
+│                       │           └── LL_SetFlashLatency                                        144   0.20%  0x08027fd1 text
+│                       └── soc                                                                    20   0.03%  - 
+│                           └── system_stm32f4xx.c                                                 20   0.03%  - 
+│                               ├── AHBPrescTable                                                  16   0.02%  0x08031770 rodata
+│                               └── SystemCoreClock                                                 4   0.01%  0x2000016c datas
+└── ZEPHYR_BASE                                                                                 49915  69.14%  - 
+    ├── arch                                                                                     3452   4.78%  - 
+    │   ├── arm                                                                                  3364   4.66%  - 
+    │   │   └── core                                                                             3364   4.66%  - 
+    │   │       ├── cortex_m                                                                     2178   3.02%  - 
+    │   │       │   ├── cpu_idle.c                                                                 38   0.05%  - 
+    │   │       │   │   ├── arch_cpu_idle                                                          26   0.04%  0x0802d117 text
+    │   │       │   │   └── z_arm_cpu_idle_init                                                    12   0.02%  0x08025d45 text
+    │   │       │   ├── exc_exit.c                                                                 28   0.04%  - 
+    │   │       │   │   └── z_arm_exc_exit                                                         28   0.04%  0x08025d51 text
+    │   │       │   ├── fault.c                                                                  1504   2.08%  - 
+    │   │       │   │   ├── bus_fault.isra.0                                                      300   0.42%  0x080255e5 text
+    │   │       │   │   ├── mem_manage_fault                                                      344   0.48%  0x08025711 text
+    │   │       │   │   ├── usage_fault.isra.0                                                    248   0.34%  0x080254ed text
+    │   │       │   │   ├── z_arm_fault                                                           588   0.81%  0x08025869 text
+    │   │       │   │   └── z_arm_fault_init                                                       24   0.03%  0x08025ab5 text
+    │   │       │   ├── irq_init.c                                                                 24   0.03%  - 
+    │   │       │   │   └── z_arm_interrupt_init                                                   24   0.03%  0x08025df9 text
+    │   │       │   ├── irq_manage.c                                                               84   0.12%  - 
+    │   │       │   │   ├── arm_irq_enable                                                         28   0.04%  0x08025c0d text
+    │   │       │   │   ├── arm_irq_priority_set                                                   48   0.07%  0x08025c29 text
+    │   │       │   │   └── z_irq_spurious                                                          8   0.01%  0x0802d0ff text
+    │   │       │   ├── isr_wrapper.c                                                              36   0.05%  - 
+    │   │       │   │   └── _isr_wrapper                                                           36   0.05%  0x08025e11 text
+    │   │       │   ├── prep_c.c                                                                   68   0.09%  - 
+    │   │       │   │   ├── relocate_vector_table                                                  28   0.04%  0x08025c59 text
+    │   │       │   │   └── z_prep_c                                                               40   0.06%  0x08025c75 text
+    │   │       │   ├── scb.c                                                                     168   0.23%  - 
+    │   │       │   │   ├── z_arm_clear_arm_mpu_config                                             68   0.09%  0x08025b41 text
+    │   │       │   │   └── z_arm_init_arch_hw_at_boot                                            100   0.14%  0x08025b85 text
+    │   │       │   ├── thread.c                                                                  184   0.25%  - 
+    │   │       │   │   ├── arch_coprocessors_disable                                               6   0.01%  0x0802d107 text
+    │   │       │   │   ├── arch_irq_unlock_outlined                                               10   0.01%  0x0802d10d text
+    │   │       │   │   ├── arch_new_thread                                                        56   0.08%  0x08025c9d text
+    │   │       │   │   ├── arch_switch_to_main_thread                                             64   0.09%  0x08025d05 text
+    │   │       │   │   └── z_check_thread_stack_fail                                              48   0.07%  0x08025cd5 text
+    │   │       │   └── thread_abort.c                                                             44   0.06%  - 
+    │   │       │       └── z_impl_k_thread_abort                                                  44   0.06%  0x08025d6d text
+    │   │       ├── fatal.c                                                                       248   0.34%  - 
+    │   │       │   ├── z_arm_fatal_error                                                         240   0.33%  0x080253b5 text
+    │   │       │   └── z_do_kernel_oops                                                            8   0.01%  0x0802d0e1 text
+    │   │       ├── mpu                                                                           860   1.19%  - 
+    │   │       │   ├── arm_core_mpu.c                                                             72   0.10%  - 
+    │   │       │   │   ├── static_regions                                                         12   0.02%  0x0802f3b0 rodata
+    │   │       │   │   ├── z_arm_configure_dynamic_mpu_regions                                    36   0.05%  0x08025e59 text
+    │   │       │   │   └── z_arm_configure_static_mpu_regions                                     24   0.03%  0x08025e41 text
+    │   │       │   ├── arm_mpu.c                                                                 724   1.00%  - 
+    │   │       │   │   ├── arm_core_mpu_configure_dynamic_mpu_regions                             56   0.08%  0x08025f81 text
+    │   │       │   │   ├── arm_core_mpu_configure_static_mpu_regions                              20   0.03%  0x08025f6d text
+    │   │       │   │   ├── arm_core_mpu_disable                                                   20   0.03%  0x08025f59 text
+    │   │       │   │   ├── arm_core_mpu_enable                                                    24   0.03%  0x08025f41 text
+    │   │       │   │   ├── mpu_configure_regions                                                 112   0.16%  0x08025ed1 text
+    │   │       │   │   ├── region_allocate_and_init                                               84   0.12%  0x08025e7d text
+    │   │       │   │   └── z_arm_mpu_init                                                        408   0.57%  0x08025fb9 text
+    │   │       │   ├── arm_mpu_regions.c                                                          32   0.04%  - 
+    │   │       │   │   ├── mpu_config                                                              8   0.01%  0x0802f3bc rodata
+    │   │       │   │   └── mpu_regions                                                            24   0.03%  0x0802f3c4 rodata
+    │   │       │   └── arm_mpu_v7_internal.h                                                      32   0.04%  - 
+    │   │       │       └── size_to_mpu_rasr_size                                                  32   0.04%  0x0802d131 text
+    │   │       ├── nmi.c                                                                          14   0.02%  - 
+    │   │       │   └── z_arm_nmi                                                                  14   0.02%  0x0802d0e9 text
+    │   │       └── tls.c                                                                          64   0.09%  - 
+    │   │           └── arch_tls_stack_setup                                                       64   0.09%  0x080254ad text
+    │   └── common                                                                                 88   0.12%  - 
+    │       ├── init.c                                                                             32   0.04%  - 
+    │       │   ├── arch_bss_zero                                                                  24   0.03%  0x08025365 text
+    │       │   ├── arch_early_memcpy                                                               4   0.01%  0x0802d0dd text
+    │       │   └── arch_early_memset                                                               4   0.01%  0x0802d0d9 text
+    │       └── xip.c                                                                              56   0.08%  - 
+    │           └── arch_data_copy                                                                 56   0.08%  0x0802537d text
+    ├── drivers                                                                                  9606  13.31%  - 
+    │   ├── adc                                                                                  2934   4.06%  - 
+    │   │   ├── adc_context.h                                                                      46   0.06%  - 
+    │   │   │   └── adc_context_on_timer_expired                                                   46   0.06%  0x0802d293 text
+    │   │   └── adc_stm32.c                                                                      2888   4.00%  - 
+    │   │       ├── __dev_dt_meta_dts_ord_12                                                        4   0.01%  0x0802f444 rodata
+    │   │       ├── __dev_dt_meta_dts_ord_13                                                        4   0.01%  0x0802f3e8 rodata
+    │   │       ├── __dev_dt_nodelabels_dts_ord_12                                                  8   0.01%  0x0802f448 rodata
+    │   │       ├── __dev_dt_nodelabels_dts_ord_13                                                  8   0.01%  0x0802f3ec rodata
+    │   │       ├── __device_dts_ord_12                                                            32   0.04%  0x0802e570 device_area
+    │   │       ├── __device_dts_ord_13                                                            32   0.04%  0x0802e550 device_area
+    │   │       ├── __devstate_dts_ord_12                                                           2   0.00%  0x200001a4 device_states
+    │   │       ├── __devstate_dts_ord_13                                                           2   0.00%  0x200001a2 device_states
+    │   │       ├── __init___device_dts_ord_12                                                      8   0.01%  0x0802e378 initlevel
+    │   │       ├── __init___device_dts_ord_13                                                      8   0.01%  0x0802e380 initlevel
+    │   │       ├── __pinctrl_dev_config__device_dts_ord_13                                         8   0.01%  0x0802f430 rodata
+    │   │       ├── __pinctrl_state_pins_0__device_dts_ord_13                                       4   0.01%  0x0802f440 rodata
+    │   │       ├── __pinctrl_states__device_dts_ord_13                                             8   0.01%  0x0802f438 rodata
+    │   │       ├── adc_context_start_sampling                                                     22   0.03%  0x0802d27d text
+    │   │       ├── adc_stm32_api_DT_N_S_soc_S_adc_40012000_S_adc_40012000                         16   0.02%  0x0802e840 device_api_area
+    │   │       ├── adc_stm32_cfg_0                                                                44   0.06%  0x0802f450 rodata
+    │   │       ├── adc_stm32_channel_setup                                                       160   0.22%  0x080268fd text
+    │   │       ├── adc_stm32_data_DT_N_S_soc_S_adc_40012000_S_adc_40012000                       168   0.23%  0x20000000 datas
+    │   │       ├── adc_stm32_init                                                                  4   0.01%  0x0802d21d text
+    │   │       ├── adc_stm32_isr_18                                                              236   0.33%  0x08026d45 text
+    │   │       ├── adc_stm32_isr_18_init                                                          22   0.03%  0x0802d25f text
+    │   │       ├── adc_stm32_read_sync                                                           368   0.51%  0x08026e31 text
+    │   │       ├── adc_stm32_ref_get                                                              80   0.11%  0x080268ad text
+    │   │       ├── adc_stm32_sampling_time_setup.isra.0                                          164   0.23%  0x08026809 text
+    │   │       ├── adc_stm32_vrefint_measure                                                     492   0.68%  0x08026b59 text
+    │   │       ├── adc_sub_stm32_cfg_DT_N_S_soc_S_adc_40012000_S_adc_40012000                     32   0.04%  0x0802f3f4 rodata
+    │   │       ├── adc_sub_stm32_init                                                            284   0.39%  0x08026fa1 text
+    │   │       ├── clk_cfg0                                                                       28   0.04%  0x0802f48c rodata
+    │   │       ├── prepare_read                                                                  444   0.61%  0x0802699d text
+    │   │       ├── stm32_adc_vref_lock                                                            20   0.03%  0x20000264 k_mutex_area
+    │   │       ├── sub_clk_cfgDT_N_S_soc_S_adc_40012000_S_adc_40012000                            28   0.04%  0x0802f414 rodata
+    │   │       ├── table_ll_resolution0                                                           16   0.02%  0x0802f47c rodata
+    │   │       ├── table_rank                                                                     64   0.09%  0x0802f4e8 rodata
+    │   │       ├── table_raw_resolution0                                                           4   0.01%  0x0803176c rodata
+    │   │       └── table_seq_len                                                                  64   0.09%  0x0802f4a8 rodata
+    │   ├── clock_control                                                                        1038   1.44%  - 
+    │   │   ├── clock_stm32_ll_common.c                                                           938   1.30%  - 
+    │   │   │   ├── __dev_dt_meta_dts_ord_9                                                         4   0.01%  0x0802f528 rodata
+    │   │   │   ├── __dev_dt_nodelabels_dts_ord_9                                                   8   0.01%  0x0802f52c rodata
+    │   │   │   ├── __device_dts_ord_9                                                             32   0.04%  0x0802e3b0 device_area
+    │   │   │   ├── __devstate_dts_ord_9                                                            2   0.00%  0x200001a6 device_states
+    │   │   │   ├── __init___device_dts_ord_9                                                       8   0.01%  0x0802e2d8 initlevel
+    │   │   │   ├── config_regulator_voltage                                                        2   0.00%  0x0802d3b7 text
+    │   │   │   ├── enabled_clock                                                                  32   0.04%  0x080271bd text
+    │   │   │   ├── stm32_clock_control_api                                                        28   0.04%  0x0802e8b4 device_api_area
+    │   │   │   ├── stm32_clock_control_configure                                                  70   0.10%  0x0802d2ed text
+    │   │   │   ├── stm32_clock_control_get_status                                                 56   0.08%  0x0802d37f text
+    │   │   │   ├── stm32_clock_control_get_subsys_rate                                           256   0.35%  0x080270bd text
+    │   │   │   ├── stm32_clock_control_init                                                      320   0.44%  0x080271dd text
+    │   │   │   ├── stm32_clock_control_off                                                        44   0.06%  0x0802d2c1 text
+    │   │   │   └── stm32_clock_control_on                                                         76   0.11%  0x0802d333 text
+    │   │   └── clock_stm32f2_f4_f7.c                                                             100   0.14%  - 
+    │   │       ├── config_enable_default_clocks                                                   32   0.04%  0x08027361 text
+    │   │       ├── config_pll_sysclock                                                            60   0.08%  0x08027325 text
+    │   │       └── get_pllsrc_frequency                                                            8   0.01%  0x0802731d text
+    │   ├── console                                                                                88   0.12%  - 
+    │   │   └── uart_console.c                                                                     88   0.12%  - 
+    │   │       ├── __init_uart_console_init                                                        8   0.01%  0x0802e358 initlevel
+    │   │       ├── console_out                                                                    40   0.06%  0x080273a9 text
+    │   │       └── uart_console_init                                                              40   0.06%  0x08027381 text
+    │   ├── interrupt_controller                                                                  502   0.70%  - 
+    │   │   ├── intc_exti_stm32.c                                                                 218   0.30%  - 
+    │   │   │   ├── __dev_dt_meta_dts_ord_63                                                        4   0.01%  0x0802f3dc rodata
+    │   │   │   ├── __dev_dt_nodelabels_dts_ord_63                                                  8   0.01%  0x0802f3e0 rodata
+    │   │   │   ├── __device_dts_ord_63                                                            32   0.04%  0x0802e4f0 device_area
+    │   │   │   ├── __devstate_dts_ord_63                                                           2   0.00%  0x200001a0 device_states
+    │   │   │   ├── __init___device_dts_ord_63                                                      8   0.01%  0x0802e2f8 initlevel
+    │   │   │   ├── stm32_exti_clear_pending                                                       60   0.08%  0x08026769 text
+    │   │   │   ├── stm32_exti_init                                                                44   0.06%  0x08026701 text
+    │   │   │   └── stm32_exti_is_pending                                                          60   0.08%  0x0802672d text
+    │   │   └── intc_gpio_stm32.c                                                                 284   0.39%  - 
+    │   │       ├── __init_stm32_exti_gpio_intc_init                                                8   0.01%  0x0802e340 initlevel
+    │   │       ├── exti_irq_table                                                                 16   0.02%  0x20000180 datas
+    │   │       ├── line_range_0.6                                                                  2   0.00%  0x0803176a rodata
+    │   │       ├── line_range_1.5                                                                  2   0.00%  0x08031768 rodata
+    │   │       ├── line_range_2.4                                                                  2   0.00%  0x08031766 rodata
+    │   │       ├── line_range_3.3                                                                  2   0.00%  0x08031764 rodata
+    │   │       ├── line_range_4.2                                                                  2   0.00%  0x08031762 rodata
+    │   │       ├── line_range_5.1                                                                  2   0.00%  0x08031760 rodata
+    │   │       ├── line_range_6.0                                                                  2   0.00%  0x0803175e rodata
+    │   │       ├── stm32_exti_gpio_intc_init                                                     146   0.20%  0x0802d18b text
+    │   │       ├── stm32_fill_irq_table                                                           24   0.03%  0x080267a5 text
+    │   │       └── stm32_intc_gpio_isr                                                            76   0.11%  0x080267bd text
+    │   ├── pinctrl                                                                                94   0.13%  - 
+    │   │   ├── common.c                                                                           38   0.05%  - 
+    │   │   │   └── pinctrl_lookup_state                                                           38   0.05%  0x0802d3b9 text
+    │   │   └── pinctrl_stm32.c                                                                    56   0.08%  - 
+    │   │       └── pinctrl_configure_pins                                                         56   0.08%  0x0802d3df text
+    │   ├── reset                                                                                 186   0.26%  - 
+    │   │   └── reset_stm32.c                                                                     186   0.26%  - 
+    │   │       ├── __dev_dt_meta_dts_ord_53                                                        4   0.01%  0x0802f534 rodata
+    │   │       ├── __dev_dt_nodelabels_dts_ord_53                                                  8   0.01%  0x0802f538 rodata
+    │   │       ├── __device_dts_ord_53                                                            32   0.04%  0x0802e3d0 device_area
+    │   │       ├── __devstate_dts_ord_53                                                           2   0.00%  0x200001a8 device_states
+    │   │       ├── __init___device_dts_ord_53                                                      8   0.01%  0x0802e2f0 initlevel
+    │   │       ├── reset_stm32_config                                                              4   0.01%  0x0802f540 rodata
+    │   │       ├── reset_stm32_driver_api                                                         16   0.02%  0x0802e850 device_api_area
+    │   │       ├── reset_stm32_line_assert                                                        28   0.04%  0x0802d437 text
+    │   │       ├── reset_stm32_line_deassert                                                      30   0.04%  0x0802d453 text
+    │   │       ├── reset_stm32_line_toggle                                                        22   0.03%  0x0802d471 text
+    │   │       └── reset_stm32_status                                                             32   0.04%  0x0802d417 text
+    │   ├── sensor                                                                               1794   2.48%  - 
+    │   │   └── st                                                                               1794   2.48%  - 
+    │   │       ├── stm32_temp                                                                    702   0.97%  - 
+    │   │       │   └── stm32_temp.c                                                              702   0.97%  - 
+    │   │       │       ├── __dev_dt_meta_dts_ord_19                                                4   0.01%  0x0802f544 rodata
+    │   │       │       ├── __dev_dt_nodelabels_dts_ord_19                                          8   0.01%  0x0802f548 rodata
+    │   │       │       ├── __device_dts_ord_19                                                    32   0.04%  0x0802e590 device_area
+    │   │       │       ├── __devstate_dts_ord_19                                                   2   0.00%  0x200001aa device_states
+    │   │       │       ├── __init___device_dts_ord_19                                              8   0.01%  0x0802e388 initlevel
+    │   │       │       ├── stm32_temp_channel_get                                                264   0.37%  0x080273d1 text
+    │   │       │       ├── stm32_temp_dev_config                                                  44   0.06%  0x0802f550 rodata
+    │   │       │       ├── stm32_temp_driver_api                                                  28   0.04%  0x0802e860 device_api_area
+    │   │       │       ├── stm32_temp_init                                                       160   0.22%  0x08027571 text
+    │   │       │       └── stm32_temp_sample_fetch                                               152   0.21%  0x080274d9 text
+    │   │       ├── stm32_vbat                                                                    574   0.80%  - 
+    │   │       │   └── stm32_vbat.c                                                              574   0.80%  - 
+    │   │       │       ├── __dev_dt_meta_dts_ord_35                                                4   0.01%  0x0802f57c rodata
+    │   │       │       ├── __dev_dt_nodelabels_dts_ord_35                                          8   0.01%  0x0802f580 rodata
+    │   │       │       ├── __device_dts_ord_35                                                    32   0.04%  0x0802e5b0 device_area
+    │   │       │       ├── __devstate_dts_ord_35                                                   2   0.00%  0x200001ac device_states
+    │   │       │       ├── __init___device_dts_ord_35                                              8   0.01%  0x0802e390 initlevel
+    │   │       │       ├── stm32_vbat_channel_get                                                100   0.14%  0x0802d487 text
+    │   │       │       ├── stm32_vbat_dev_config_35                                               12   0.02%  0x0802f588 rodata
+    │   │       │       ├── stm32_vbat_dev_data_35                                                 60   0.08%  0x20000108 datas
+    │   │       │       ├── stm32_vbat_disable_vbatsensor_channel                                  24   0.03%  0x0802762d text
+    │   │       │       ├── stm32_vbat_driver_api                                                  28   0.04%  0x0802e87c device_api_area
+    │   │       │       ├── stm32_vbat_enable_vbatsensor_channel                                   28   0.04%  0x08027611 text
+    │   │       │       ├── stm32_vbat_init                                                       172   0.24%  0x08027645 text
+    │   │       │       └── stm32_vbat_sample_fetch                                                96   0.13%  0x0802d4eb text
+    │   │       └── stm32_vref                                                                    518   0.72%  - 
+    │   │           └── stm32_vref.c                                                              518   0.72%  - 
+    │   │               ├── __dev_dt_meta_dts_ord_37                                                4   0.01%  0x0802f594 rodata
+    │   │               ├── __dev_dt_nodelabels_dts_ord_37                                          8   0.01%  0x0802f598 rodata
+    │   │               ├── __device_dts_ord_37                                                    32   0.04%  0x0802e5d0 device_area
+    │   │               ├── __devstate_dts_ord_37                                                   2   0.00%  0x200001ae device_states
+    │   │               ├── __init___device_dts_ord_37                                              8   0.01%  0x0802e398 initlevel
+    │   │               ├── stm32_vref_channel_get                                                 64   0.09%  0x0802d54b text
+    │   │               ├── stm32_vref_channel_get.part.0                                          32   0.04%  0x080276f1 text
+    │   │               ├── stm32_vref_dev_config                                                  28   0.04%  0x0802f5a0 rodata
+    │   │               ├── stm32_vref_driver_api                                                  28   0.04%  0x0802e898 device_api_area
+    │   │               ├── stm32_vref_init                                                       160   0.22%  0x080277a9 text
+    │   │               └── stm32_vref_sample_fetch                                               152   0.21%  0x08027711 text
+    │   ├── serial                                                                               2266   3.14%  - 
+    │   │   └── uart_stm32.c                                                                     2266   3.14%  - 
+    │   │       ├── __dev_dt_meta_dts_ord_67                                                        4   0.01%  0x0802f5bc rodata
+    │   │       ├── __dev_dt_meta_dts_ord_70                                                        4   0.01%  0x0802f614 rodata
+    │   │       ├── __dev_dt_nodelabels_dts_ord_67                                                  8   0.01%  0x0802f5c0 rodata
+    │   │       ├── __dev_dt_nodelabels_dts_ord_70                                                  8   0.01%  0x0802f618 rodata
+    │   │       ├── __device_dts_ord_67                                                            32   0.04%  0x0802e510 device_area
+    │   │       ├── __device_dts_ord_70                                                            32   0.04%  0x0802e530 device_area
+    │   │       ├── __devstate_dts_ord_67                                                           2   0.00%  0x200001b0 device_states
+    │   │       ├── __devstate_dts_ord_70                                                           2   0.00%  0x200001b2 device_states
+    │   │       ├── __init___device_dts_ord_67                                                      8   0.01%  0x0802e348 initlevel
+    │   │       ├── __init___device_dts_ord_70                                                      8   0.01%  0x0802e350 initlevel
+    │   │       ├── __pinctrl_dev_config__device_dts_ord_67                                         8   0.01%  0x0802f5fc rodata
+    │   │       ├── __pinctrl_dev_config__device_dts_ord_70                                         8   0.01%  0x0802f654 rodata
+    │   │       ├── __pinctrl_state_pins_0__device_dts_ord_67                                       8   0.01%  0x0802f60c rodata
+    │   │       ├── __pinctrl_state_pins_0__device_dts_ord_70                                       8   0.01%  0x0802f664 rodata
+    │   │       ├── __pinctrl_states__device_dts_ord_67                                             8   0.01%  0x0802f604 rodata
+    │   │       ├── __pinctrl_states__device_dts_ord_70                                             8   0.01%  0x0802f65c rodata
+    │   │       ├── pclken_0                                                                        8   0.01%  0x0802f64c rodata
+    │   │       ├── pclken_1                                                                        8   0.01%  0x0802f5f4 rodata
+    │   │       ├── uart_cfg_0                                                                      8   0.01%  0x20000164 datas
+    │   │       ├── uart_cfg_1                                                                      8   0.01%  0x20000150 datas
+    │   │       ├── uart_stm32_cfg_0                                                               44   0.06%  0x0802f620 rodata
+    │   │       ├── uart_stm32_cfg_1                                                               44   0.06%  0x0802f5c8 rodata
+    │   │       ├── uart_stm32_config_get                                                         142   0.20%  0x0802d75f text
+    │   │       ├── uart_stm32_configure                                                          228   0.32%  0x08027bed text
+    │   │       ├── uart_stm32_data_0                                                              12   0.02%  0x20000158 datas
+    │   │       ├── uart_stm32_data_1                                                              12   0.02%  0x20000144 datas
+    │   │       ├── uart_stm32_driver_api                                                          76   0.11%  0x0802e8d0 device_api_area
+    │   │       ├── uart_stm32_err_check                                                           94   0.13%  0x0802d59d text
+    │   │       ├── uart_stm32_fifo_fill                                                           72   0.10%  0x0802d82f text
+    │   │       ├── uart_stm32_fifo_read                                                           66   0.09%  0x0802d7ed text
+    │   │       ├── uart_stm32_init                                                               240   0.33%  0x08027afd text
+    │   │       ├── uart_stm32_irq_callback_set                                                    24   0.03%  0x0802d6c3 text
+    │   │       ├── uart_stm32_irq_config_func_0                                                   22   0.03%  0x0802d6e7 text
+    │   │       ├── uart_stm32_irq_config_func_1                                                   22   0.03%  0x0802d6fd text
+    │   │       ├── uart_stm32_irq_err_disable                                                     88   0.12%  0x080278a1 text
+    │   │       ├── uart_stm32_irq_err_enable                                                      88   0.12%  0x08027849 text
+    │   │       ├── uart_stm32_irq_is_pending                                                      36   0.05%  0x0802d69f text
+    │   │       ├── uart_stm32_irq_rx_disable                                                      30   0.04%  0x0802d675 text
+    │   │       ├── uart_stm32_irq_rx_enable                                                       30   0.04%  0x0802d657 text
+    │   │       ├── uart_stm32_irq_rx_ready                                                        12   0.02%  0x0802d693 text
+    │   │       ├── uart_stm32_irq_tx_complete                                                     12   0.02%  0x0802d64b text
+    │   │       ├── uart_stm32_irq_tx_disable                                                      30   0.04%  0x0802d619 text
+    │   │       ├── uart_stm32_irq_tx_enable                                                       30   0.04%  0x0802d5fb text
+    │   │       ├── uart_stm32_irq_tx_ready                                                        20   0.03%  0x0802d637 text
+    │   │       ├── uart_stm32_isr                                                                 12   0.02%  0x0802d6db text
+    │   │       ├── uart_stm32_parameters_set                                                     292   0.40%  0x080279d9 text
+    │   │       ├── uart_stm32_poll_in                                                             34   0.05%  0x0802d713 text
+    │   │       ├── uart_stm32_poll_out                                                            42   0.06%  0x0802d735 text
+    │   │       └── uart_stm32_set_baudrate                                                       224   0.31%  0x080278f9 text
+    │   └── timer                                                                                 704   0.98%  - 
+    │       ├── cortex_m_systick.c                                                                280   0.39%  - 
+    │       │   ├── __init_sys_clock_driver_init                                                    8   0.01%  0x0802e360 initlevel
+    │       │   ├── elapsed                                                                        72   0.10%  0x08027cd1 text
+    │       │   ├── sys_clock_driver_init                                                         112   0.16%  0x08027e2d text
+    │       │   ├── sys_clock_isr                                                                  68   0.09%  0x08027f31 text
+    │       │   └── timer_driver_cycle_get                                                         20   0.03%  0x08027d19 text
+    │       └── system_timer_generic.h                                                            424   0.59%  - 
+    │           ├── sys_clock_cycle_get_32                                                          8   0.01%  0x0802d87b text
+    │           ├── sys_clock_elapsed                                                              36   0.05%  0x08027f0d text
+    │           ├── sys_clock_set_timeout                                                           4   0.01%  0x0802d877 text
+    │           ├── timer_core_announce_from                                                      112   0.16%  0x08027e9d text
+    │           ├── timer_core_arm                                                                216   0.30%  0x08027d2d text
+    │           ├── timer_core_armed_deadline                                                       8   0.01%  0x200000a8 datas
+    │           └── timer_core_cycle_get                                                           40   0.06%  0x08027e05 text
+    ├── include                                                                                   508   0.70%  - 
+    │   └── zephyr                                                                                508   0.70%  - 
+    │       ├── kernel.h                                                                           20   0.03%  - 
+    │       │   └── k_event_test                                                                   20   0.03%  0x0802be1f text
+    │       ├── linker                                                                             84   0.12%  - 
+    │       │   └── utils.h                                                                        84   0.12%  - 
+    │       │       └── linker_is_in_rodata                                                        84   0.12%  0x080215a5 text
+    │       ├── logging                                                                           124   0.17%  - 
+    │       │   ├── log_internal.h                                                                  6   0.01%  - 
+    │       │   │   └── z_log_notify_drop                                                           6   0.01%  0x0802b96d text
+    │       │   ├── log_msg.h                                                                      64   0.09%  - 
+    │       │   │   ├── log_msg_generic_get_wlen                                                   32   0.04%  0x0802b903 text
+    │       │   │   └── log_msg_generic_get_wlen                                                   32   0.04%  0x0802bbcd text
+    │       │   └── log_output.h                                                                   54   0.07%  - 
+    │       │       ├── log_output_flush                                                           26   0.04%  0x0802bae9 text
+    │       │       └── log_output_write                                                           28   0.04%  0x0802bacd text
+    │       ├── shell                                                                              36   0.05%  - 
+    │       │   └── shell.h                                                                        36   0.05%  - 
+    │       │       └── shell_help_is_structured                                                   36   0.05%  0x0802ccfb text
+    │       └── sys                                                                               244   0.34%  - 
+    │           ├── atomic_builtin.h                                                               86   0.12%  - 
+    │           │   ├── atomic_and                                                                 30   0.04%  0x0802bde1 text
+    │           │   ├── atomic_inc                                                                 26   0.04%  0x0802b927 text
+    │           │   └── atomic_or                                                                  30   0.04%  0x0802bdc3 text
+    │           ├── cbprintf.h                                                                     46   0.06%  - 
+    │           │   └── z_cbprintf_cpy                                                             46   0.06%  0x0802b9c1 text
+    │           ├── dlist.h                                                                        16   0.02%  - 
+    │           │   └── sys_dlist_remove                                                           16   0.02%  0x0802dadd text
+    │           └── timeutil.h                                                                     96   0.13%  - 
+    │               └── timespec_add                                                               96   0.13%  0x0802b2b7 text
+    ├── kernel                                                                                   7368  10.21%  - 
+    │   ├── busy_wait.c                                                                            28   0.04%  - 
+    │   │   └── z_impl_k_busy_wait                                                                 28   0.04%  0x0802d883 text
+    │   ├── device.c                                                                              100   0.14%  - 
+    │   │   ├── do_device_init                                                                     50   0.07%  0x0802d89f text
+    │   │   ├── z_device_get_all_static                                                            20   0.03%  0x08028061 text
+    │   │   ├── z_impl_device_init                                                                 18   0.02%  0x0802d8d1 text
+    │   │   └── z_impl_device_is_ready                                                             12   0.02%  0x0802d8e3 text
+    │   ├── events.c                                                                              290   0.40%  - 
+    │   │   ├── event_walk_op                                                                      62   0.09%  0x0802de09 text
+    │   │   ├── k_event_post_internal                                                              72   0.10%  0x08029649 text
+    │   │   ├── k_event_wait_internal                                                             126   0.17%  0x0802dd8b text
+    │   │   ├── z_impl_k_event_clear                                                                8   0.01%  0x0802de57 text
+    │   │   ├── z_impl_k_event_init                                                                10   0.01%  0x0802de47 text
+    │   │   ├── z_impl_k_event_post                                                                 6   0.01%  0x0802de51 text
+    │   │   └── z_impl_k_event_wait                                                                 6   0.01%  0x0802de5f text
+    │   ├── fatal.c                                                                               332   0.46%  - 
+    │   │   ├── arch_system_halt                                                                   12   0.02%  0x0802d8ef text
+    │   │   ├── k_sys_fatal_error_handler                                                          44   0.06%  0x08028075 text
+    │   │   └── z_fatal_error                                                                     276   0.38%  0x080280a1 text
+    │   ├── idle.c                                                                                 18   0.02%  - 
+    │   │   └── idle                                                                               18   0.02%  0x0802d9b3 text
+    │   ├── include                                                                                54   0.07%  - 
+    │   │   ├── kernel_offsets.h                                                                    2   0.00%  - 
+    │   │   │   └── _OffsetAbsSyms                                                                  2   0.00%  0x0802ac65 text
+    │   │   └── kswap.h                                                                            52   0.07%  - 
+    │   │       └── z_swap_irqlock                                                                 52   0.07%  0x080289f9 text
+    │   ├── init.c                                                                                624   0.86%  - 
+    │   │   ├── bg_thread_main                                                                    200   0.28%  0x080281e5 text
+    │   │   ├── levels.0                                                                           24   0.03%  0x0802f680 rodata
+    │   │   ├── z_cstart                                                                          232   0.32%  0x08028325 text
+    │   │   ├── z_init_cpu                                                                        120   0.17%  0x080282ad text
+    │   │   └── z_sys_init_run_level                                                               48   0.07%  0x080281b5 text
+    │   ├── kheap.c                                                                               256   0.35%  - 
+    │   │   ├── __init_statics_init_pre                                                             8   0.01%  0x0802e2e8 initlevel
+    │   │   ├── k_heap_alloc                                                                       28   0.04%  0x08028431 text
+    │   │   ├── k_heap_free                                                                        48   0.07%  0x0802d983 text
+    │   │   ├── k_heap_init                                                                        16   0.02%  0x0802d973 text
+    │   │   ├── statics_init                                                                       36   0.05%  0x0802840d text
+    │   │   └── z_heap_alloc_helper                                                               120   0.17%  0x0802d8fb text
+    │   ├── mempool.c                                                                              32   0.04%  - 
+    │   │   ├── _system_heap                                                                       20   0.03%  0x2000023c k_heap_area
+    │   │   └── k_thread_system_pool_assign                                                        12   0.02%  0x08029691 text
+    │   ├── mutex.c                                                                               682   0.94%  - 
+    │   │   ├── adjust_owner_prio.isra.0                                                           16   0.02%  0x0802d9c5 text
+    │   │   ├── z_impl_k_mutex_init                                                                30   0.04%  0x0802d9d5 text
+    │   │   ├── z_impl_k_mutex_lock                                                               328   0.45%  0x0802844d text
+    │   │   └── z_impl_k_mutex_unlock                                                             308   0.43%  0x08028595 text
+    │   ├── sched.c                                                                              1562   2.16%  - 
+    │   │   ├── add_to_waitq_locked                                                                76   0.11%  0x0802db03 text
+    │   │   ├── move_current_to_end_of_prio_q                                                     108   0.15%  0x08028a2d text
+    │   │   ├── ready_thread                                                                      128   0.18%  0x08028a99 text
+    │   │   ├── reschedule                                                                         32   0.04%  0x08028cb1 text
+    │   │   ├── reschedule_locked                                                                  12   0.02%  0x08028cd1 text
+    │   │   ├── unready_thread                                                                     84   0.12%  0x08028b19 text
+    │   │   ├── z_pend_curr                                                                        92   0.13%  0x08028da1 text
+    │   │   ├── z_ready_thread                                                                     22   0.03%  0x0802daed text
+    │   │   ├── z_sched_lock_reschedule                                                            68   0.09%  0x08028cdd text
+    │   │   ├── z_sched_wake_thread_locked                                                         46   0.06%  0x0802db4f text
+    │   │   ├── z_sched_yield                                                                     128   0.18%  0x08028d21 text
+    │   │   ├── z_thread_halt                                                                     324   0.45%  0x08028b6d text
+    │   │   ├── z_thread_prio_set                                                                 208   0.29%  0x08028dfd text
+    │   │   ├── z_thread_suspend_current                                                           72   0.10%  0x08028ecd text
+    │   │   ├── z_thread_timeout                                                                   34   0.05%  0x0802db7d text
+    │   │   ├── z_unpend1_no_timeout                                                               48   0.07%  0x0802db9f text
+    │   │   └── z_unpend_all                                                                       80   0.11%  0x0802dbcf text
+    │   ├── scheduler.c                                                                           184   0.25%  - 
+    │   │   ├── k_sched_lock                                                                       32   0.04%  0x08028fc9 text
+    │   │   ├── k_sched_unlock                                                                     28   0.04%  0x08028fe9 text
+    │   │   ├── z_impl_k_sched_current_thread_query                                                12   0.02%  0x08029005 text
+    │   │   ├── z_sched_init                                                                       16   0.02%  0x08028fb9 text
+    │   │   └── z_sched_waitq_walk                                                                 96   0.13%  0x0802dc1f text
+    │   ├── sem.c                                                                                 188   0.26%  - 
+    │   │   ├── z_impl_k_sem_give                                                                 100   0.14%  0x080286c9 text
+    │   │   ├── z_impl_k_sem_init                                                                  24   0.03%  0x0802d9f3 text
+    │   │   └── z_impl_k_sem_take                                                                  64   0.09%  0x0802872d text
+    │   ├── sleep.c                                                                               164   0.23%  - 
+    │   │   └── z_impl_k_sleep_ticks                                                              164   0.23%  0x08028f15 text
+    │   ├── sys                                                                                    52   0.07%  - 
+    │   │   └── thread_entry.c                                                                     52   0.07%  - 
+    │   │       └── z_thread_entry                                                                 52   0.07%  0x08025331 text
+    │   ├── thread.c                                                                              926   1.28%  - 
+    │   │   ├── k_can_yield                                                                        48   0.07%  0x080289c9 text
+    │   │   ├── k_is_in_isr                                                                        12   0.02%  0x0802da0b text
+    │   │   ├── k_thread_name_get                                                                   4   0.01%  0x0802da17 text
+    │   │   ├── k_thread_state_str                                                                124   0.17%  0x08028799 text
+    │   │   ├── state_string.0                                                                     64   0.09%  0x0802f698 rodata
+    │   │   ├── z_dummy_thread_init                                                                44   0.06%  0x08028919 text
+    │   │   ├── z_impl_k_thread_create                                                             76   0.11%  0x0802897d text
+    │   │   ├── z_impl_k_thread_name_set                                                           44   0.06%  0x0802876d text
+    │   │   ├── z_impl_k_thread_resume                                                             44   0.06%  0x0802da43 text
+    │   │   ├── z_impl_k_thread_stack_space_get                                                    16   0.02%  0x0802da33 text
+    │   │   ├── z_impl_k_thread_suspend                                                            56   0.08%  0x08028945 text
+    │   │   ├── z_impl_k_wakeup                                                                    56   0.08%  0x0802da6f text
+    │   │   ├── z_impl_k_yield                                                                      4   0.01%  0x0802dad9 text
+    │   │   ├── z_setup_new_thread                                                                260   0.36%  0x08028815 text
+    │   │   ├── z_stack_space_get                                                                  24   0.03%  0x0802da1b text
+    │   │   └── z_thread_abort                                                                     50   0.07%  0x0802daa7 text
+    │   ├── thread_monitor.c                                                                      152   0.21%  - 
+    │   │   ├── k_thread_foreach                                                                   44   0.06%  0x08029189 text
+    │   │   ├── k_thread_foreach_unlocked                                                          56   0.08%  0x080291b5 text
+    │   │   └── z_thread_monitor_exit                                                              52   0.07%  0x08029155 text
+    │   ├── timeout                                                                                24   0.03%  - 
+    │   │   └── list.h                                                                             24   0.03%  - 
+    │   │       ├── timeout_list                                                                    8   0.01%  0x20000174 datas
+    │   │       └── z_timeout_q_first                                                              16   0.02%  0x080291ed text
+    │   ├── timeout.c                                                                             948   1.31%  - 
+    │   │   ├── announcing_cpu                                                                      4   0.01%  0x2000017c datas
+    │   │   ├── elapsed                                                                            16   0.02%  0x080291fd text
+    │   │   ├── next_timeout                                                                       68   0.09%  0x0802dc8d text
+    │   │   ├── sys_clock_announce_locked                                                         220   0.30%  0x080293cd text
+    │   │   ├── sys_clock_tick_get                                                                 40   0.06%  0x080294a9 text
+    │   │   ├── sys_clock_tick_get_32                                                               8   0.01%  0x0802dcd1 text
+    │   │   ├── sys_timepoint_calc                                                                 74   0.10%  0x0802dcdd text
+    │   │   ├── sys_timepoint_timeout                                                              66   0.09%  0x0802dd27 text
+    │   │   ├── z_add_timeout                                                                     288   0.40%  0x0802920d text
+    │   │   ├── z_impl_k_uptime_ticks                                                               4   0.01%  0x0802dcd9 text
+    │   │   ├── z_timeout_inflight_superseded                                                      36   0.05%  0x080293a9 text
+    │   │   └── z_try_abort_timeout                                                               124   0.17%  0x0802932d text
+    │   ├── timer.c                                                                               410   0.57%  - 
+    │   │   ├── k_timer_init                                                                       34   0.05%  0x0802dd69 text
+    │   │   ├── z_impl_k_timer_start                                                               68   0.09%  0x080295b5 text
+    │   │   ├── z_impl_k_timer_stop                                                                80   0.11%  0x080295f9 text
+    │   │   └── z_timer_expiration_handler                                                        228   0.32%  0x080294d1 text
+    │   └── timeslicing.c                                                                         342   0.47%  - 
+    │       ├── slice_reset                                                                       100   0.14%  0x08029085 text
+    │       ├── slice_ticks                                                                         4   0.01%  0x20000170 datas
+    │       ├── slice_timeout                                                                      52   0.07%  0x08029051 text
+    │       ├── z_time_slice                                                                      108   0.15%  0x080290e9 text
+    │       ├── z_time_slice_reset                                                                 14   0.02%  0x0802dc7f text
+    │       └── z_time_slice_size                                                                  64   0.09%  0x08029011 text
+    ├── lib                                                                                      5250   7.27%  - 
+    │   ├── heap                                                                                  880   1.22%  - 
+    │   │   ├── heap.c                                                                            870   1.21%  - 
+    │   │   │   ├── alloc_chunk                                                                   112   0.16%  0x0802ad13 text
+    │   │   │   ├── free_list_add                                                                  78   0.11%  0x0802ac71 text
+    │   │   │   ├── free_list_remove                                                               26   0.04%  0x0802acf9 text
+    │   │   │   ├── free_list_remove_bidx                                                          58   0.08%  0x0802acbf text
+    │   │   │   ├── merge_chunks                                                                   46   0.06%  0x0802ad83 text
+    │   │   │   ├── split_chunks                                                                   56   0.08%  0x0802adb1 text
+    │   │   │   ├── sys_heap_alloc                                                                 90   0.12%  0x0802ade9 text
+    │   │   │   ├── sys_heap_free                                                                 268   0.37%  0x08021489 text
+    │   │   │   ├── sys_heap_init                                                                 130   0.18%  0x0802ae49 text
+    │   │   │   └── sys_heap_noalign_alloc                                                          6   0.01%  0x0802ae43 text
+    │   │   └── heap.h                                                                             10   0.01%  - 
+    │   │       └── chunk_size                                                                     10   0.01%  0x0802ac67 text
+    │   ├── libc                                                                                  222   0.31%  - 
+    │   │   ├── common                                                                             88   0.12%  - 
+    │   │   │   └── source                                                                         88   0.12%  - 
+    │   │   │       └── stdlib                                                                     88   0.12%  - 
+    │   │   │           └── malloc.c                                                               88   0.12%  - 
+    │   │   │               ├── __init_malloc_prepare                                               8   0.01%  0x0802e370 initlevel
+    │   │   │               └── malloc_prepare                                                     80   0.11%  0x080261b1 text
+    │   │   └── picolibc                                                                          134   0.19%  - 
+    │   │       ├── cbprintf.c                                                                     68   0.09%  - 
+    │   │       │   ├── cbputc                                                                     12   0.02%  0x0802d151 text
+    │   │       │   └── cbvprintf                                                                  56   0.08%  0x08026151 text
+    │   │       └── stdio.c                                                                        66   0.09%  - 
+    │   │           ├── __stdout                                                                   16   0.02%  0x200000f8 datas
+    │   │           ├── __stdout_hook_install                                                      24   0.03%  0x08026199 text
+    │   │           ├── picolibc_put                                                               10   0.01%  0x0802d15d text
+    │   │           └── z_impl_zephyr_fputc                                                        16   0.02%  0x08026189 text
+    │   ├── os                                                                                   3316   4.59%  - 
+    │   │   ├── boot_banner.c                                                                      24   0.03%  - 
+    │   │   │   ├── __init_boot_banner                                                              8   0.01%  0x0802e3a8 initlevel
+    │   │   │   └── boot_banner                                                                    16   0.02%  0x08021595 text
+    │   │   ├── cbprintf_packaged.c                                                              1812   2.51%  - 
+    │   │   │   ├── cbpprintf_external                                                             98   0.14%  0x0802b21b text
+    │   │   │   ├── cbprintf_package_convert                                                      808   1.12%  0x080215f9 text
+    │   │   │   ├── cbvprintf_package                                                             848   1.17%  0x0802aecb text
+    │   │   │   └── is_ptr                                                                         58   0.08%  0x0802b27d text
+    │   │   ├── clock.c                                                                           248   0.34%  - 
+    │   │   │   ├── sys_clock_gettime                                                             108   0.15%  0x08021941 text
+    │   │   │   ├── z_impl_sys_clock_getrtoffset                                                   32   0.04%  0x08021921 text
+    │   │   │   └── z_impl_sys_clock_settime                                                      108   0.15%  0x080219ad text
+    │   │   ├── mpsc_pbuf.c                                                                      1184   1.64%  - 
+    │   │   │   ├── add_skip_item                                                                  58   0.08%  0x0802b3b3 text
+    │   │   │   ├── drop_item_locked                                                              250   0.35%  0x0802b3ed text
+    │   │   │   ├── free_space                                                                     38   0.05%  0x0802b337 text
+    │   │   │   ├── get_usage                                                                      34   0.05%  0x0802b35d text
+    │   │   │   ├── idx_inc                                                                        28   0.04%  0x0802b37f text
+    │   │   │   ├── max_utilization_update                                                         26   0.04%  0x0802b51d text
+    │   │   │   ├── mpsc_pbuf_alloc                                                               234   0.32%  0x0802b579 text
+    │   │   │   ├── mpsc_pbuf_claim                                                               168   0.23%  0x0802b699 text
+    │   │   │   ├── mpsc_pbuf_commit                                                               54   0.07%  0x0802b663 text
+    │   │   │   ├── mpsc_pbuf_free                                                                110   0.15%  0x0802b741 text
+    │   │   │   ├── mpsc_pbuf_init                                                                 66   0.09%  0x0802b537 text
+    │   │   │   ├── mpsc_pbuf_is_pending                                                           40   0.06%  0x0802b7af text
+    │   │   │   ├── post_drop_action                                                               54   0.07%  0x0802b4e7 text
+    │   │   │   └── rd_idx_inc                                                                     24   0.03%  0x0802b39b text
+    │   │   └── printk.c                                                                           48   0.07%  - 
+    │   │       ├── __printk_hook_install                                                          12   0.02%  0x08021a19 text
+    │   │       ├── _char_out                                                                       4   0.01%  0x200000b0 datas
+    │   │       ├── arch_printk_char_out                                                            4   0.01%  0x0802b317 text
+    │   │       ├── printk                                                                         26   0.04%  0x0802b31d text
+    │   │       └── printk_panic                                                                    2   0.00%  0x0802b31b text
+    │   └── utils                                                                                 832   1.15%  - 
+    │       ├── getopt                                                                            412   0.57%  - 
+    │       │   ├── getopt.c                                                                      316   0.44%  - 
+    │       │   │   ├── sys_getopt                                                                244   0.34%  0x08021c0d text
+    │       │   │   └── sys_getopt_init                                                            72   0.10%  0x08021bc5 text
+    │       │   └── getopt_common.c                                                                96   0.13%  - 
+    │       │       ├── m_getopt_common_state                                                      24   0.03%  0x200000b4 datas
+    │       │       ├── sys_getopt_opterr                                                           4   0.01%  0x200000d0 datas
+    │       │       ├── sys_getopt_optind                                                           4   0.01%  0x200000cc datas
+    │       │       ├── sys_getopt_state_get                                                        8   0.01%  0x08021d39 text
+    │       │       └── z_getopt_global_state_update                                               56   0.08%  0x08021d01 text
+    │       ├── last_section_id.c                                                                   4   0.01%  - 
+    │       │   └── last_id                                                                         4   0.01%  0x08031a08 .last_section
+    │       └── timeutil.c                                                                        416   0.58%  - 
+    │           ├── timespec_normalize                                                            144   0.20%  0x08021b35 text
+    │           ├── timeutil_timegm                                                                32   0.04%  0x08021b15 text
+    │           └── timeutil_timegm64                                                             240   0.33%  0x08021a25 text
+    ├── soc                                                                                       954   1.32%  - 
+    │   └── st                                                                                    954   1.32%  - 
+    │       └── stm32                                                                             954   1.32%  - 
+    │           ├── common                                                                        906   1.25%  - 
+    │           │   ├── gpioport_mgr.c                                                            862   1.19%  - 
+    │           │   │   ├── __device_dummy_21_gpio_40020400                                        32   0.04%  0x0802e4b0 device_area
+    │           │   │   ├── __device_dummy_28_gpio_40020000                                        32   0.04%  0x0802e4d0 device_area
+    │           │   │   ├── __device_dummy_29_gpio_40020800                                        32   0.04%  0x0802e490 device_area
+    │           │   │   ├── __device_dummy_95_gpio_40020c00                                        32   0.04%  0x0802e470 device_area
+    │           │   │   ├── __device_dummy_96_gpio_40021000                                        32   0.04%  0x0802e450 device_area
+    │           │   │   ├── __device_dummy_97_gpio_40021400                                        32   0.04%  0x0802e430 device_area
+    │           │   │   ├── __device_dummy_98_gpio_40021800                                        32   0.04%  0x0802e410 device_area
+    │           │   │   ├── __device_dummy_99_gpio_40021c00                                        32   0.04%  0x0802e3f0 device_area
+    │           │   │   ├── __devstate_dummy_21_gpio_40020400                                       2   0.00%  0x2000019c device_states
+    │           │   │   ├── __devstate_dummy_28_gpio_40020000                                       2   0.00%  0x2000019e device_states
+    │           │   │   ├── __devstate_dummy_29_gpio_40020800                                       2   0.00%  0x2000019a device_states
+    │           │   │   ├── __devstate_dummy_95_gpio_40020c00                                       2   0.00%  0x20000198 device_states
+    │           │   │   ├── __devstate_dummy_96_gpio_40021000                                       2   0.00%  0x20000196 device_states
+    │           │   │   ├── __devstate_dummy_97_gpio_40021400                                       2   0.00%  0x20000194 device_states
+    │           │   │   ├── __devstate_dummy_98_gpio_40021800                                       2   0.00%  0x20000192 device_states
+    │           │   │   ├── __devstate_dummy_99_gpio_40021c00                                       2   0.00%  0x20000190 device_states
+    │           │   │   ├── __init___device_dummy_21_gpio_40020400                                  8   0.01%  0x0802e330 initlevel
+    │           │   │   ├── __init___device_dummy_28_gpio_40020000                                  8   0.01%  0x0802e338 initlevel
+    │           │   │   ├── __init___device_dummy_29_gpio_40020800                                  8   0.01%  0x0802e328 initlevel
+    │           │   │   ├── __init___device_dummy_95_gpio_40020c00                                  8   0.01%  0x0802e320 initlevel
+    │           │   │   ├── __init___device_dummy_96_gpio_40021000                                  8   0.01%  0x0802e318 initlevel
+    │           │   │   ├── __init___device_dummy_97_gpio_40021400                                  8   0.01%  0x0802e310 initlevel
+    │           │   │   ├── __init___device_dummy_98_gpio_40021800                                  8   0.01%  0x0802e308 initlevel
+    │           │   │   ├── __init___device_dummy_99_gpio_40021c00                                  8   0.01%  0x0802e300 initlevel
+    │           │   │   ├── gpio_ports                                                             32   0.04%  0x0802eed4 rodata
+    │           │   │   ├── gpio_stm32_cfg_a                                                       16   0.02%  0x0802eec4 rodata
+    │           │   │   ├── gpio_stm32_cfg_b                                                       16   0.02%  0x0802eeb4 rodata
+    │           │   │   ├── gpio_stm32_cfg_c                                                       16   0.02%  0x0802eea4 rodata
+    │           │   │   ├── gpio_stm32_cfg_d                                                       16   0.02%  0x0802ee94 rodata
+    │           │   │   ├── gpio_stm32_cfg_e                                                       16   0.02%  0x0802ee84 rodata
+    │           │   │   ├── gpio_stm32_cfg_f                                                       16   0.02%  0x0802ee74 rodata
+    │           │   │   ├── gpio_stm32_cfg_g                                                       16   0.02%  0x0802ee64 rodata
+    │           │   │   ├── gpio_stm32_cfg_h                                                       16   0.02%  0x0802ee54 rodata
+    │           │   │   ├── stm32_gpioport_configure_pin                                          298   0.41%  0x0802b7d9 text
+    │           │   │   ├── stm32_gpioport_get                                                     36   0.05%  0x08021d85 text
+    │           │   │   └── stm32_gpioport_init                                                    32   0.04%  0x08021d65 text
+    │           │   └── soc_config.c                                                               44   0.06%  - 
+    │           │       ├── __init_st_stm32_common_config                                           8   0.01%  0x0802e2e0 initlevel
+    │           │       └── st_stm32_common_config                                                 36   0.05%  0x08021d41 text
+    │           └── stm32f4x                                                                       48   0.07%  - 
+    │               └── soc.c                                                                      48   0.07%  - 
+    │                   └── soc_early_init_hook                                                    48   0.07%  0x08021da9 text
+    └── subsys                                                                                  22777  31.55%  - 
+        ├── logging                                                                              3831   5.31%  - 
+        │   ├── log_core.c                                                                       1524   2.11%  - 
+        │   │   ├── __init_enable_logger                                                            8   0.01%  0x0802e368 initlevel
+        │   │   ├── activate_foreach_backend                                                       96   0.13%  0x08021dd9 text
+        │   │   ├── default_lf_get_timestamp                                                       16   0.02%  0x0802b941 text
+        │   │   ├── dropped_notify                                                                 48   0.07%  0x08021fe1 text
+        │   │   ├── dummy_timestamp                                                                 4   0.01%  0x0802b923 text
+        │   │   ├── enable_logger                                                                  88   0.12%  0x08021e39 text
+        │   │   ├── log_buffer                                                                     56   0.08%  0x200001b4 log_mpsc_pbuf_area
+        │   │   ├── log_core_init                                                                  84   0.12%  0x08022031 text
+        │   │   ├── log_msg_ptr                                                                     4   0.01%  0x200001ec log_msg_ptr_area
+        │   │   ├── log_process_thread_func                                                       160   0.22%  0x080221f9 text
+        │   │   ├── log_process_thread_sem                                                         16   0.02%  0x20000278 k_sem_area
+        │   │   ├── log_process_thread_timer_expiry_fn                                             12   0.02%  0x08021e91 text
+        │   │   ├── log_set_timestamp_func                                                         32   0.04%  0x08021f31 text
+        │   │   ├── mpsc_config                                                                    20   0.03%  0x0802eef4 rodata
+        │   │   ├── timestamp_func                                                                  4   0.01%  0x200000d4 datas
+        │   │   ├── z_impl_log_panic                                                               68   0.09%  0x080221b5 text
+        │   │   ├── z_impl_log_process                                                            248   0.34%  0x080220bd text
+        │   │   ├── z_log_dropped                                                                  68   0.09%  0x08021f7d text
+        │   │   ├── z_log_dropped_read_and_clear                                                   32   0.04%  0x08021fc1 text
+        │   │   ├── z_log_get_tag                                                                   4   0.01%  0x0802b973 text
+        │   │   ├── z_log_init                                                                    148   0.20%  0x08021e9d text
+        │   │   ├── z_log_msg_alloc                                                                16   0.02%  0x08022085 text
+        │   │   ├── z_log_msg_commit                                                               36   0.05%  0x08022309 text
+        │   │   ├── z_log_msg_free                                                                 16   0.02%  0x080220a1 text
+        │   │   ├── z_log_msg_init                                                                 32   0.04%  0x08022011 text
+        │   │   ├── z_log_msg_local_claim                                                          12   0.02%  0x08022095 text
+        │   │   ├── z_log_msg_pending                                                              12   0.02%  0x080220b1 text
+        │   │   ├── z_log_msg_post_finalize                                                       112   0.16%  0x08022299 text
+        │   │   ├── z_log_notify_backend_enabled                                                   44   0.06%  0x08021f51 text
+        │   │   └── z_log_vprintk                                                                  28   0.04%  0x0802b951 text
+        │   ├── log_mgmt.c                                                                        490   0.68%  - 
+        │   │   ├── backend_filter_set                                                             48   0.07%  0x08022445 text
+        │   │   ├── filter_set                                                                    204   0.28%  0x08022379 text
+        │   │   ├── log_backend_disable                                                            24   0.03%  0x0802b9a9 text
+        │   │   ├── log_backend_enable                                                             34   0.05%  0x0802b987 text
+        │   │   ├── log_filter_get                                                                 88   0.12%  0x08022475 text
+        │   │   ├── log_source_name_get                                                            28   0.04%  0x0802232d text
+        │   │   ├── z_impl_log_filter_set                                                          16   0.02%  0x0802b977 text
+        │   │   └── z_log_runtime_filters_init                                                     48   0.07%  0x08022349 text
+        │   ├── log_msg.c                                                                         690   0.96%  - 
+        │   │   ├── log_msg_get_source_id                                                          24   0.03%  0x08022689 text
+        │   │   ├── z_impl_z_log_msg_simple_create_0                                               18   0.02%  0x0802ba8f text
+        │   │   ├── z_impl_z_log_msg_simple_create_1                                               20   0.03%  0x0802baa1 text
+        │   │   ├── z_impl_z_log_msg_simple_create_2                                               24   0.03%  0x0802bab5 text
+        │   │   ├── z_impl_z_log_msg_static_create                                                264   0.37%  0x080224cd text
+        │   │   ├── z_log_msg_finalize                                                             50   0.07%  0x0802b9ef text
+        │   │   ├── z_log_msg_runtime_vcreate                                                     180   0.25%  0x080225d5 text
+        │   │   └── z_log_msg_simple_create                                                       110   0.15%  0x0802ba21 text
+        │   └── log_output.c                                                                     1127   1.56%  - 
+        │       ├── colors                                                                         20   0.03%  0x0802ef08 rodata
+        │       ├── cr_out_func                                                                    28   0.04%  0x0802bb39 text
+        │       ├── func_on_lut                                                                     5   0.01%  0x0803174d rodata
+        │       ├── log_output_dropped_process                                                     88   0.12%  0x08022971 text
+        │       ├── log_output_msg_process                                                        108   0.15%  0x0802bb55 text
+        │       ├── log_output_process                                                            656   0.91%  0x080226e1 text
+        │       ├── log_output_timestamp_freq_set                                                  44   0.06%  0x080229c9 text
+        │       ├── newline_print                                                                  28   0.04%  0x080226c5 text
+        │       ├── out_func                                                                       54   0.07%  0x0802bb03 text
+        │       ├── postfix.0                                                                      28   0.04%  0x08031725 rodata
+        │       ├── prefix.1                                                                       12   0.02%  0x08031741 rodata
+        │       ├── print_formatted                                                                36   0.05%  0x080226a1 text
+        │       └── severity                                                                       20   0.03%  0x0802ef1c rodata
+        ├── mem_mgmt                                                                               12   0.02%  - 
+        │   └── mem_attr.c                                                                         12   0.02%  - 
+        │       └── mem_attr_get_regions                                                           12   0.02%  0x080229f5 text
+        ├── portability                                                                          1316   1.82%  - 
+        │   └── posix                                                                            1316   1.82%  - 
+        │       └── c_lib_ext                                                                    1316   1.82%  - 
+        │           ├── fnmatch.c                                                                1272   1.76%  - 
+        │           │   ├── fnmatch                                                                20   0.03%  0x0802d177 text
+        │           │   ├── fnmatchx                                                             1236   1.71%  0x08026201 text
+        │           │   └── foldcase                                                               16   0.02%  0x0802d167 text
+        │           └── getopt_shim.c                                                              44   0.06%  - 
+        │               └── z_getopt_global_state_update_shim                                      44   0.06%  0x080266d5 text
+        └── shell                                                                               17618  24.40%  - 
+            ├── backends                                                                         1160   1.61%  - 
+            │   └── shell_uart.c                                                                 1160   1.61%  - 
+            │       ├── __init_enable_shell_uart                                                    8   0.01%  0x0802e3a0 initlevel
+            │       ├── enable                                                                     18   0.02%  0x0802bbf7 text
+            │       ├── enable_shell_uart                                                          48   0.07%  0x080235d1 text
+            │       ├── init                                                                       76   0.11%  0x08023601 text
+            │       ├── log_const_shell_shell_uart                                                  8   0.01%  0x0802e95c log_const_area
+            │       ├── log_dynamic_shell_shell_uart                                                4   0.01%  0x20000210 log_dynamic_area
+            │       ├── read_uart                                                                 144   0.20%  0x0802bc09 text
+            │       ├── shell_transport_uart                                                        8   0.01%  0x200000f0 datas
+            │       ├── shell_uart                                                                 48   0.07%  0x0802e9c4 shell_area
+            │       ├── shell_uart_backend                                                         16   0.02%  0x0802e9b4 log_backend_area
+            │       ├── shell_uart_fprintf                                                         20   0.03%  0x0802f04c rodata
+            │       ├── shell_uart_fprintf_shell_fprintf_ctx                                        8   0.01%  0x200000d8 datas
+            │       ├── shell_uart_history                                                         16   0.02%  0x200000e0 datas
+            │       ├── shell_uart_history_heap                                                    20   0.03%  0x20000250 k_heap_area
+            │       ├── shell_uart_log_backend                                                     24   0.03%  0x0802f060 rodata
+            │       ├── shell_uart_log_output                                                      20   0.03%  0x0802f08c rodata
+            │       ├── shell_uart_mpsc_buffer_config                                              20   0.03%  0x0802f078 rodata
+            │       ├── shell_uart_transport_api                                                   24   0.03%  0x0802f0a0 rodata
+            │       ├── uart_callback                                                             380   0.53%  0x0802364d text
+            │       ├── uninit                                                                     32   0.04%  0x0802bc99 text
+            │       └── write_uart                                                                218   0.30%  0x0802bcb9 text
+            ├── modules                                                                          3804   5.27%  - 
+            │   ├── date_service.c                                                                624   0.86%  - 
+            │   │   ├── _shell_date                                                                20   0.03%  0x0802efa4 rodata
+            │   │   ├── cmd_date_get                                                               72   0.10%  0x08023121 text
+            │   │   ├── cmd_date_set                                                              308   0.43%  0x08022fed text
+            │   │   ├── get_h_m_s                                                                 156   0.22%  0x08022f51 text
+            │   │   ├── shell_cmd_date                                                              4   0.01%  0x0802e9f8 shell_root_cmds_area
+            │   │   ├── shell_sub_date                                                             60   0.08%  0x0802efbc rodata
+            │   │   └── sub_date                                                                    4   0.01%  0x0802efb8 rodata
+            │   ├── device_service.c                                                              508   0.70%  - 
+            │   │   ├── _shell_device                                                              20   0.03%  0x0802ef44 rodata
+            │   │   ├── cmd_device_init                                                           108   0.15%  0x08022df5 text
+            │   │   ├── cmd_device_list                                                           240   0.33%  0x08022e61 text
+            │   │   ├── device_name_get_non_ready                                                  32   0.04%  0x08022dd5 text
+            │   │   ├── device_name_lookup                                                         32   0.04%  0x08022db5 text
+            │   │   ├── dsub_device_name_lookup                                                     4   0.01%  0x0802eb28 shell_dynamic_subcmds_area
+            │   │   ├── dsub_device_name_non_ready                                                  4   0.01%  0x0802eb2c shell_dynamic_subcmds_area
+            │   │   ├── shell_cmd_device                                                            4   0.01%  0x0802e9fc shell_root_cmds_area
+            │   │   ├── shell_sub_device                                                           60   0.08%  0x0802ef5c rodata
+            │   │   └── sub_device                                                                  4   0.01%  0x0802ef58 rodata
+            │   ├── devmem_service.c                                                             1216   1.68%  - 
+            │   │   ├── _shell_devmem                                                              20   0.03%  0x0802eff8 rodata
+            │   │   ├── bypass_cb                                                                 264   0.37%  0x080233fd text
+            │   │   ├── cmd_devmem                                                                200   0.28%  0x08023169 text
+            │   │   ├── cmd_dump                                                                  384   0.53%  0x08023231 text
+            │   │   ├── cmd_load                                                                  204   0.28%  0x08023505 text
+            │   │   ├── set_bypass.isra.0                                                          76   0.11%  0x080233b1 text
+            │   │   ├── shell_cmd_devmem                                                            4   0.01%  0x0802ea00 shell_root_cmds_area
+            │   │   ├── shell_sub_devmem                                                           60   0.08%  0x0802f010 rodata
+            │   │   └── sub_devmem                                                                  4   0.01%  0x0802f00c rodata
+            │   └── kernel_service                                                               1456   2.02%  - 
+            │       ├── cycles.c                                                                   48   0.07%  - 
+            │       │   ├── cmd_kernel_cycles                                                      28   0.04%  0x08022a01 text
+            │       │   └── shell_subcmds_kernel_cycles                                            20   0.03%  0x0802ea38 shell_subcmds_area
+            │       ├── kernel_shell.c                                                             44   0.06%  - 
+            │       │   ├── _shell_kernel                                                          20   0.03%  0x0802ef30 rodata
+            │       │   ├── kernel_cmds                                                            20   0.03%  0x0802ea24 shell_subcmds_area
+            │       │   └── shell_cmd_kernel                                                        4   0.01%  0x0802ea0c shell_root_cmds_area
+            │       ├── sleep.c                                                                    84   0.12%  - 
+            │       │   ├── cmd_kernel_sleep                                                       64   0.09%  0x08022a1d text
+            │       │   └── shell_subcmds_kernel_sleep                                             20   0.03%  0x0802ea4c shell_subcmds_area
+            │       ├── thread                                                                    984   1.36%  - 
+            │       │   ├── kill.c                                                                124   0.17%  - 
+            │       │   │   ├── cmd_kernel_thread_kill                                            104   0.14%  0x08022d4d text
+            │       │   │   └── shell_subcmds_thread_kill                                          20   0.03%  0x0802eab0 shell_subcmds_area
+            │       │   ├── list.c                                                                296   0.41%  - 
+            │       │   │   ├── cmd_kernel_thread_list                                             68   0.09%  0x08022a95 text
+            │       │   │   ├── shell_subcmds_thread_list                                          20   0.03%  0x0802eac4 shell_subcmds_area
+            │       │   │   └── shell_tdata_dump                                                  208   0.29%  0x08022ad9 text
+            │       │   ├── resume.c                                                              124   0.17%  - 
+            │       │   │   ├── cmd_kernel_thread_resume                                          104   0.14%  0x08022ce5 text
+            │       │   │   └── shell_subcmds_thread_resume                                        20   0.03%  0x0802ead8 shell_subcmds_area
+            │       │   ├── stacks.c                                                              232   0.32%  - 
+            │       │   │   ├── cmd_kernel_thread_stacks                                          112   0.16%  0x08022ba9 text
+            │       │   │   ├── shell_stack_dump                                                  100   0.14%  0x08022c19 text
+            │       │   │   └── shell_subcmds_thread_stacks                                        20   0.03%  0x0802eaec shell_subcmds_area
+            │       │   ├── suspend.c                                                             124   0.17%  - 
+            │       │   │   ├── cmd_kernel_thread_suspend                                         104   0.14%  0x08022c7d text
+            │       │   │   └── shell_subcmds_thread_suspend                                       20   0.03%  0x0802eb00 shell_subcmds_area
+            │       │   └── thread.c                                                               84   0.12%  - 
+            │       │       ├── shell_subcmds_kernel_thread                                        20   0.03%  0x0802ea60 shell_subcmds_area
+            │       │       ├── sub_kernel_thread                                                  20   0.03%  0x0802ea9c shell_subcmds_area
+            │       │       ├── thread_valid_cb                                                    12   0.02%  0x0802bbc1 text
+            │       │       └── z_thread_is_valid                                                  32   0.04%  0x08022a75 text
+            │       ├── uptime.c                                                                  252   0.35%  - 
+            │       │   ├── cmd_kernel_uptime                                                     232   0.32%  0x080212c1 text
+            │       │   └── shell_subcmds_kernel_uptime                                            20   0.03%  0x0802ea74 shell_subcmds_area
+            │       └── version.c                                                                  44   0.06%  - 
+            │           ├── cmd_kernel_version                                                     24   0.03%  0x08022a5d text
+            │           └── shell_subcmds_kernel_version                                           20   0.03%  0x0802ea88 shell_subcmds_area
+            ├── shell.c                                                                          4494   6.22%  - 
+            │   ├── _shell_help                                                                    20   0.03%  0x0802f0b8 rodata
+            │   ├── cmd_buffer_clear                                                               22   0.03%  0x0802bd93 text
+            │   ├── cmd_help                                                                       76   0.11%  0x080244ed text
+            │   ├── cond_print_prompt                                                              76   0.11%  0x08023c2d text
+            │   ├── execute                                                                       704   0.98%  0x080238c1 text
+            │   ├── history_handle                                                                156   0.22%  0x0802beab text
+            │   ├── instance_uninit                                                                52   0.07%  0x0802be33 text
+            │   ├── is_completion_candidate                                                        20   0.03%  0x0802be0b text
+            │   ├── kill_handler                                                                   44   0.06%  0x08023889 text
+            │   ├── shell_cmd_help                                                                  4   0.01%  0x0802ea04 shell_root_cmds_area
+            │   ├── shell_fprintf_impl                                                             30   0.04%  0x0802c0f5 text
+            │   ├── shell_get_return_value                                                         16   0.02%  0x0802c185 text
+            │   ├── shell_help                                                                     36   0.05%  0x0802c161 text
+            │   ├── shell_init                                                                    252   0.35%  0x08024539 text
+            │   ├── shell_internal_help_print                                                      32   0.04%  0x080237c9 text
+            │   ├── shell_log_process                                                             172   0.24%  0x08023b81 text
+            │   ├── shell_process                                                                  50   0.07%  0x0802c059 text
+            │   ├── shell_prompt_change                                                            78   0.11%  0x0802c113 text
+            │   ├── shell_set_bypass                                                               22   0.03%  0x0802c195 text
+            │   ├── shell_signal_handle                                                            44   0.06%  0x0802bf65 text
+            │   ├── shell_start                                                                   106   0.15%  0x0802c08b text
+            │   ├── shell_thread                                                                  108   0.15%  0x08024481 text
+            │   ├── state_collect                                                                2056   2.85%  0x08023c79 text
+            │   ├── tab_item_print                                                                136   0.19%  0x080237e9 text
+            │   ├── transport_evt_handler                                                          20   0.03%  0x0802c045 text
+            │   └── z_shell_print                                                                 162   0.22%  0x0802bfa3 text
+            ├── shell_cmds.c                                                                     1861   2.58%  - 
+            │   ├── _shell_clear                                                                   20   0.03%  0x0802f138 rodata
+            │   ├── _shell_history                                                                 20   0.03%  0x0802f110 rodata
+            │   ├── _shell_rem                                                                     20   0.03%  0x0802f14c rodata
+            │   ├── _shell_resize                                                                  20   0.03%  0x0802f0fc rodata
+            │   ├── _shell_retval                                                                  20   0.03%  0x0802f0e8 rodata
+            │   ├── _shell_shell                                                                   20   0.03%  0x0802f124 rodata
+            │   ├── cmd_backends                                                                   76   0.11%  0x08024f59 text
+            │   ├── cmd_backspace_mode_backspace                                                   34   0.05%  0x0802ce65 text
+            │   ├── cmd_backspace_mode_delete                                                      34   0.05%  0x0802ceed text
+            │   ├── cmd_clear                                                                      52   0.07%  0x0802506d text
+            │   ├── cmd_colors_off                                                                 34   0.05%  0x0802ce87 text
+            │   ├── cmd_colors_on                                                                  34   0.05%  0x0802cf0f text
+            │   ├── cmd_comment                                                                     4   0.01%  0x0802ce11 text
+            │   ├── cmd_echo                                                                       88   0.12%  0x08025015 text
+            │   ├── cmd_echo_off                                                                   34   0.05%  0x0802cecb text
+            │   ├── cmd_echo_on                                                                    34   0.05%  0x0802ce43 text
+            │   ├── cmd_get_retval                                                                 28   0.04%  0x08024ff9 text
+            │   ├── cmd_get_terminal_size.0                                                         5   0.01%  0x08031759 rodata
+            │   ├── cmd_history                                                                    68   0.09%  0x08024fb5 text
+            │   ├── cmd_prompt_off                                                                 16   0.02%  0x08024fa5 text
+            │   ├── cmd_prompt_on                                                                  12   0.02%  0x0802ce37 text
+            │   ├── cmd_resize                                                                    428   0.59%  0x080250a1 text
+            │   ├── cmd_resize_default                                                             44   0.06%  0x08024f15 text
+            │   ├── cmd_shell_stats_reset                                                           8   0.01%  0x0802ce15 text
+            │   ├── cmd_shell_stats_show                                                           24   0.03%  0x08024f41 text
+            │   ├── cmd_vt100_off                                                                  34   0.05%  0x0802cea9 text
+            │   ├── cmd_vt100_on                                                                   34   0.05%  0x0802cf31 text
+            │   ├── m_sub_backspace_mode                                                            4   0.01%  0x0802f230 rodata
+            │   ├── m_sub_colors                                                                    4   0.01%  0x0802f370 rodata
+            │   ├── m_sub_echo                                                                      4   0.01%  0x0802f2b0 rodata
+            │   ├── m_sub_prompt                                                                    4   0.01%  0x0802f2f0 rodata
+            │   ├── m_sub_resize                                                                    4   0.01%  0x0802f160 rodata
+            │   ├── m_sub_shell                                                                     4   0.01%  0x0802f18c rodata
+            │   ├── m_sub_shell_stats                                                               4   0.01%  0x0802f270 rodata
+            │   ├── m_sub_vt100                                                                     4   0.01%  0x0802f330 rodata
+            │   ├── shell_cmd_clear                                                                 4   0.01%  0x0802e9f4 shell_root_cmds_area
+            │   ├── shell_cmd_history                                                               4   0.01%  0x0802ea08 shell_root_cmds_area
+            │   ├── shell_cmd_rem                                                                   4   0.01%  0x0802ea14 shell_root_cmds_area
+            │   ├── shell_cmd_resize                                                                4   0.01%  0x0802ea18 shell_root_cmds_area
+            │   ├── shell_cmd_retval                                                                4   0.01%  0x0802ea1c shell_root_cmds_area
+            │   ├── shell_cmd_shell                                                                 4   0.01%  0x0802ea20 shell_root_cmds_area
+            │   ├── shell_m_sub_backspace_mode                                                     60   0.08%  0x0802f234 rodata
+            │   ├── shell_m_sub_colors                                                             60   0.08%  0x0802f374 rodata
+            │   ├── shell_m_sub_echo                                                               60   0.08%  0x0802f2b4 rodata
+            │   ├── shell_m_sub_prompt                                                             60   0.08%  0x0802f2f4 rodata
+            │   ├── shell_m_sub_resize                                                             40   0.06%  0x0802f164 rodata
+            │   ├── shell_m_sub_shell                                                             160   0.22%  0x0802f190 rodata
+            │   ├── shell_m_sub_shell_stats                                                        60   0.08%  0x0802f274 rodata
+            │   └── shell_m_sub_vt100                                                              60   0.08%  0x0802f334 rodata
+            ├── shell_fprintf.c                                                                   168   0.23%  - 
+            │   ├── out_func                                                                       60   0.08%  0x0802c1c3 text
+            │   ├── z_shell_cbpprintf_fmt                                                          44   0.06%  0x0802465d text
+            │   ├── z_shell_fprintf_buffer_flush                                                   24   0.03%  0x0802c1ab text
+            │   └── z_shell_fprintf_fmt                                                            40   0.06%  0x08024635 text
+            ├── shell_help.c                                                                      627   0.87%  - 
+            │   ├── cmd_sep.0                                                                       4   0.01%  0x08031752 rodata
+            │   ├── formatted_structured_help_print                                                68   0.09%  0x08024d81 text
+            │   ├── formatted_text_print.part.0                                                   216   0.30%  0x0802cd39 text
+            │   ├── tabulator.2                                                                     3   0.00%  0x08031756 rodata
+            │   ├── z_shell_help_cmd_print                                                         96   0.13%  0x08024e8d text
+            │   ├── z_shell_help_request                                                           40   0.06%  0x08024eed text
+            │   └── z_shell_help_subcmd_print                                                     200   0.28%  0x08024dc5 text
+            ├── shell_history.c                                                                   252   0.35%  - 
+            │   ├── z_shell_history_get                                                            86   0.12%  0x0802cf59 text
+            │   ├── z_shell_history_mode_exit                                                       6   0.01%  0x0802cf53 text
+            │   ├── z_shell_history_purge                                                          42   0.06%  0x0802d025 text
+            │   └── z_shell_history_put                                                           118   0.16%  0x0802cfaf text
+            ├── shell_log_backend.c                                                               846   1.17%  - 
+            │   ├── dropped                                                                        56   0.08%  0x0802cb65 text
+            │   ├── log_backend_shell_api                                                          28   0.04%  0x0802f0cc rodata
+            │   ├── panic                                                                         116   0.16%  0x0802cc27 text
+            │   ├── process                                                                       412   0.57%  0x08024bd9 text
+            │   ├── process_msg_from_buffer                                                        52   0.07%  0x0802cb9d text
+            │   ├── z_shell_log_backend_disable                                                    18   0.02%  0x0802cc15 text
+            │   ├── z_shell_log_backend_enable                                                     48   0.07%  0x0802cbe5 text
+            │   ├── z_shell_log_backend_output_func                                                20   0.03%  0x0802cbd1 text
+            │   └── z_shell_log_backend_process                                                    96   0.13%  0x0802cc9b text
+            ├── shell_ops.c                                                                      2054   2.85%  - 
+            │   ├── data_insert                                                                   116   0.16%  0x0802ca45 text
+            │   ├── full_line_cmd.isra.0                                                           36   0.05%  0x0802c6e9 text
+            │   ├── reprint_from_cursor                                                           220   0.30%  0x08024a59 text
+            │   ├── z_shell_backend_rx_buffer_flush                                                42   0.06%  0x0802cb21 text
+            │   ├── z_shell_cbpprintf                                                              70   0.10%  0x0802c999 text
+            │   ├── z_shell_cmd_line_erase                                                         56   0.08%  0x0802c8d7 text
+            │   ├── z_shell_cursor_in_empty_line                                                   46   0.06%  0x0802c70d text
+            │   ├── z_shell_fprintf                                                                26   0.04%  0x0802ca2b text
+            │   ├── z_shell_op_char_backspace                                                      38   0.05%  0x0802cafb text
+            │   ├── z_shell_op_char_delete                                                         62   0.09%  0x0802cabd text
+            │   ├── z_shell_op_char_insert                                                        112   0.16%  0x08024b35 text
+            │   ├── z_shell_op_completion_insert                                                    4   0.01%  0x0802cab9 text
+            │   ├── z_shell_op_cond_next_line                                                      30   0.04%  0x0802c73b text
+            │   ├── z_shell_op_cursor_end_move                                                     18   0.02%  0x0802c881 text
+            │   ├── z_shell_op_cursor_home_move                                                    14   0.02%  0x0802c873 text
+            │   ├── z_shell_op_cursor_horiz_move                                                   44   0.06%  0x08024861 text
+            │   ├── z_shell_op_cursor_move                                                         82   0.11%  0x0802c7a3 text
+            │   ├── z_shell_op_cursor_position_synchronize                                         74   0.10%  0x0802c759 text
+            │   ├── z_shell_op_cursor_vert_move                                                    44   0.06%  0x08024835 text
+            │   ├── z_shell_op_cursor_word_move                                                   126   0.17%  0x0802c7f5 text
+            │   ├── z_shell_op_delete_from_cursor                                                  28   0.04%  0x0802c8bb text
+            │   ├── z_shell_op_left_arrow                                                          18   0.02%  0x0802c893 text
+            │   ├── z_shell_op_right_arrow                                                         22   0.03%  0x0802c8a5 text
+            │   ├── z_shell_op_word_remove                                                        216   0.30%  0x08024981 text
+            │   ├── z_shell_print_cmd                                                             120   0.17%  0x0802488d text
+            │   ├── z_shell_print_prompt_and_cmd                                                   52   0.07%  0x08024ba5 text
+            │   ├── z_shell_print_stream                                                            4   0.01%  0x0802c995 text
+            │   ├── z_shell_vfprintf                                                               76   0.11%  0x0802c9df text
+            │   ├── z_shell_vt100_color_set                                                        64   0.09%  0x08024905 text
+            │   ├── z_shell_vt100_colors_restore                                                   60   0.08%  0x08024945 text
+            │   └── z_shell_write                                                                 134   0.19%  0x0802c90f text
+            ├── shell_ops.h                                                                       330   0.46%  - 
+            │   ├── z_clear_eos                                                                    24   0.03%  0x08023871 text
+            │   ├── z_clear_eos                                                                    24   0.03%  0x08024811 text
+            │   ├── z_cursor_next_line_move.isra.0                                                 12   0.02%  0x080238b5 text
+            │   ├── z_cursor_next_line_move.isra.0                                                 12   0.02%  0x08024829 text
+            │   ├── z_cursor_next_line_move.isra.0                                                 12   0.02%  0x08024d75 text
+            │   ├── z_flag_cmd_ctx_set.isra.0                                                      22   0.03%  0x0802be7f text
+            │   ├── z_flag_history_exit_set.isra.0                                                 22   0.03%  0x0802be95 text
+            │   ├── z_flag_insert_mode_set.isra.0                                                  30   0.04%  0x0802bf47 text
+            │   ├── z_shell_lock.isra.0                                                            16   0.02%  0x0802be6f text
+            │   ├── z_shell_raw_fprintf                                                            26   0.04%  0x0802bda9 text
+            │   ├── z_shell_raw_fprintf                                                            26   0.04%  0x0802c6cf text
+            │   ├── z_shell_raw_fprintf                                                            26   0.04%  0x0802cb4b text
+            │   ├── z_shell_raw_fprintf                                                            26   0.04%  0x0802cd1f text
+            │   ├── z_shell_raw_fprintf                                                            26   0.04%  0x0802ce1d text
+            │   ├── z_shell_trylock.constprop.0.isra.0                                             18   0.02%  0x0802bf91 text
+            │   └── z_shell_unlock.isra.0                                                           8   0.01%  0x0802be67 text
+            ├── shell_utils.c                                                                    1632   2.26%  - 
+            │   ├── shell_device_get_binding_all                                                  136   0.19%  0x0802c647 text
+            │   ├── shell_device_internal                                                         144   0.20%  0x0802c20b text
+            │   ├── shell_device_lookup_all                                                         8   0.01%  0x0802c637 text
+            │   ├── shell_device_lookup_non_ready                                                   8   0.01%  0x0802c63f text
+            │   ├── shell_hexdump_line                                                            184   0.25%  0x08024759 text
+            │   ├── shell_strtoul                                                                  80   0.11%  0x08024709 text
+            │   ├── z_column_span_with_buffer_offsets_get                                          30   0.04%  0x0802c29b text
+            │   ├── z_row_span_with_buffer_offsets_get                                             22   0.03%  0x0802c2b9 text
+            │   ├── z_shell_cmd_get                                                               128   0.18%  0x08024689 text
+            │   ├── z_shell_cmd_trim                                                              118   0.16%  0x0802c5c1 text
+            │   ├── z_shell_expand_alias                                                            6   0.01%  0x0802c4ff text
+            │   ├── z_shell_find_cmd                                                               86   0.12%  0x0802c4a9 text
+            │   ├── z_shell_get_last_command                                                       92   0.13%  0x0802c505 text
+            │   ├── z_shell_make_argv                                                             352   0.49%  0x0802c2fb text
+            │   ├── z_shell_multiline_data_calc                                                    44   0.06%  0x0802c2cf text
+            │   ├── z_shell_pattern_remove                                                         78   0.11%  0x0802c45b text
+            │   ├── z_shell_spaces_trim                                                            96   0.13%  0x0802c561 text
+            │   └── z_shell_subcmd_end_marker                                                      20   0.03%  0x0802eb14 shell_subcmds_area
+            ├── shell_utils.h                                                                      24   0.03%  - 
+            │   ├── z_shell_strlen                                                                 12   0.02%  0x0802bdff text
+            │   └── z_shell_strlen                                                                 12   0.02%  0x0802c1ff text
+            └── shell_wildcard.c                                                                  366   0.51%  - 
+                ├── z_shell_has_wildcard                                                           40   0.06%  0x0802d04f text
+                ├── z_shell_wildcard_finalize                                                      32   0.04%  0x0802d0b9 text
+                ├── z_shell_wildcard_prepare                                                       66   0.09%  0x0802d077 text
+                └── z_shell_wildcard_process                                                      228   0.32%  0x0802524d text

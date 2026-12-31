@@ -1,0 +1,105 @@
+~/my_app$ ls build
+CMakeCache.txt
+CMakeFiles
+Kconfig
+app
+build.ninja
+build_info.yml
+cmake_install.cmake
+compile_commands.json
+modules
+sysbuild_modules.txt
+zephyr
+zephyr_modules.txt
+zephyr_settings.txt
+~/my_app$ ls -A build/zephyr
+.cmake.dotconfig.checksum
+.config
+.config-trace.json
+.config-trace.pickle
+CMakeFiles
+arch
+boards
+cmake
+cmake_install.cmake
+drivers
+dts_bindings_used.txt
+edt.pickle
+edt.pickle.cmake
+include
+isr_tables.c
+isr_tables_swi.ld
+isr_tables_vt.ld
+kconfig
+kernel
+lib
+libzephyr.a
+linker.cmd
+linker.cmd.dep
+linker_zephyr_pre0.cmd
+linker_zephyr_pre0.cmd.dep
+misc
+runners.yaml
+snippets_generated.cmake
+soc
+subsys
+syscall_weakdefs_llext.c
+zephyr.bin
+zephyr.dts
+zephyr.dts.d
+zephyr.dts.pre
+zephyr.elf
+zephyr.hex
+zephyr.map
+zephyr.stat
+zephyr_final.map
+zephyr_pre0.elf
+zephyr_pre0.map
+~/my_app$ ls -l build/zephyr/zephyr.elf build/zephyr/zephyr.bin build/zephyr/zephyr.hex build/zephyr/zephyr.map
+-rwxr-xr-x 1 1000 1000  23340 Dec 17 11:20 build/zephyr/zephyr.bin
+-rwxr-xr-x 1 1000 1000 520740 Dec 17 11:20 build/zephyr/zephyr.elf
+-rw-r--r-- 1 1000 1000  65742 Dec 17 11:20 build/zephyr/zephyr.hex
+-rw-r--r-- 1 1000 1000 355102 Dec 17 11:20 build/zephyr/zephyr.map
+~/my_app$ ls build/zephyr/include/generated/zephyr | head -20
+autoconf.h
+devicetree_generated.h
+driver-validation.h
+heap_constants.h
+kobj-types-enum.h
+offsets.h
+otype-to-size.h
+otype-to-str.h
+syscall_dispatch.c
+syscall_exports_llext.c
+syscall_list.h
+syscalls
+version.h
+~/my_app$ find build -type f | wc -l
+433
+~/my_app$ du -sh build
+16M	build
+~/my_app$ grep -n 'CONFIG_GPIO=\|CONFIG_FPU=\|CONFIG_BT is\|CONFIG_BOARD_TARGET' build/zephyr/.config
+56:# CONFIG_BT is not set
+57:CONFIG_FPU=y
+58:CONFIG_GPIO=y
+296:CONFIG_BOARD_TARGET="nucleo_f401re/stm32f401xe"
+~/my_app$ grep -n 'CONFIG_GPIO \|CONFIG_FPU \|CONFIG_BOARD_TARGET' build/zephyr/include/generated/zephyr/autoconf.h
+45:#define CONFIG_FPU 1
+46:#define CONFIG_GPIO 1
+113:#define CONFIG_BOARD_TARGET "nucleo_f401re/stm32f401xe"
+~/my_app$ grep -n 'led0 =\|gpios = < &gpioa 0x5' build/zephyr/zephyr.dts
+23:		led0 = &green_led_2;       /* in zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts:55 */
+25:		pwm-led0 = &green_pwm_led; /* in zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts:57 */
+1282:			gpios = < &gpioa 0x5 0x0 >; /* in zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts:31 */
+~/my_app$ grep -n 'define DT_N_ALIAS_led0 \|led_2_P_gpios_IDX_0_VAL_pin ' build/zephyr/include/generated/zephyr/devicetree_generated.h
+8426:#define DT_N_ALIAS_led0            DT_N_S_leds_S_led_2
+8449:#define DT_N_S_leds_S_led_2_P_gpios_IDX_0_VAL_pin 5
+~/my_app$ grep -n '^BOARD:\|^CMAKE_BUILD_TYPE\|^CONF_FILE:\|^DTC_OVERLAY_FILE:' build/CMakeCache.txt
+27:BOARD:STRING=nucleo_f401re
+96:CMAKE_BUILD_TYPE:STRING=
+318:CONF_FILE:STRING=/home/user/my_app/prj.conf;/home/user/my_app/boards/nucleo_f401re.conf
+328:DTC_OVERLAY_FILE:STRING=
+~/my_app$ wc -l build/build.ninja
+5685 build/build.ninja
+~/my_app$ grep -n ' main$' build/zephyr/zephyr.map
+2029:                0x08000458                main

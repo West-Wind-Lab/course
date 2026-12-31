@@ -1,0 +1,10 @@
+*** Booting Zephyr OS build v4.5.0 ***
+ 21 ms  network is up
+ 42 ms  clock is set
+ 42 ms  uplink: both ready
+ 63 ms  uplink: sends 1
+ 84 ms  uplink: sends 2
+105 ms  main: stop
+105 ms  uplink: stops
+
+Stopped at 2.000s

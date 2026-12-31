@@ -1,0 +1,10 @@
+West Wind Lab course code
+Copyright the West Wind Lab authors
+
+This repository includes sample code from the Zephyr Project
+(https://github.com/zephyrproject-rtos/zephyr), licensed under the Apache
+License 2.0. Files copied from Zephyr keep their original copyright and
+SPDX headers; files changed for a lesson say so in the lesson's README.
+
+Zephyr is a trademark of the Linux Foundation. This project is not
+affiliated with or endorsed by the Zephyr Project or the Linux Foundation.

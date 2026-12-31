@@ -1,0 +1,22 @@
+# Commands run on the real build folders made in the Zephyr image (2026-12-17),
+# with the build folder named build/ as in a default west build.
+# native_sim, prj.conf + debug.conf:
+$ grep THREAD_ANALYZER build/zephyr/.config
+(exit status 1)
+$ grep "CONFIG_LOG=\|CONFIG_LOG_DEFAULT_LEVEL=" build/zephyr/.config
+CONFIG_LOG=y
+CONFIG_LOG_DEFAULT_LEVEL=4
+$ grep -E "CONFIG_(LOG|LOG_DEFAULT_LEVEL|GPIO) " build/zephyr/include/generated/zephyr/autoconf.h
+#define CONFIG_LOG 1
+#define CONFIG_LOG_DEFAULT_LEVEL 4
+$ grep "CONFIG_GPIO is not set" build/zephyr/.config
+# CONFIG_GPIO is not set
+$ wc -l build/zephyr/.config
+1223 build/zephyr/.config
+$ wc -l build/zephyr/kconfig/sources.txt
+5148 build/zephyr/kconfig/sources.txt
+# nucleo_f401re, prj.conf + debug.conf:
+$ grep THREAD_ANALYZER= build/zephyr/.config
+CONFIG_THREAD_ANALYZER=y
+$ wc -l build/zephyr/.config
+1475 build/zephyr/.config

@@ -1,0 +1,18 @@
+# Lesson B12: k_work_reschedule() or k_work_schedule()
+# (experiments/schedule.conf) for each edge of a bouncing contact.
+#
+# SPDX-License-Identifier: Apache-2.0
+
+choice BOUNCE_CALL
+	prompt "What each edge calls"
+	default BOUNCE_RESCHEDULE
+
+config BOUNCE_RESCHEDULE
+	bool "k_work_reschedule(): move the deadline"
+
+config BOUNCE_SCHEDULE
+	bool "k_work_schedule(): keep the first deadline"
+
+endchoice
+
+source "Kconfig.zephyr"

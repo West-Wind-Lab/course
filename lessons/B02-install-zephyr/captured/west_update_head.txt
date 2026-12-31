@@ -1,0 +1,60 @@
+=== updating acpica (modules/lib/acpica):
+--- acpica: initializing
+Initialized empty Git repository in /home/user/zephyrproject/modules/lib/acpica/.git/
+--- acpica: fetching, need revision 8d24867bc9c9d81c81eeac59391cda59333affd4
+remote: Enumerating objects: 144870, done.
+remote: Counting objects: 100% (1064/1064), done.
+remote: Compressing objects: 100% (179/179), done.
+Receiving objects:  99% (144543/144870), 149.56 MiB | 14.70 MiB/sremote: Total 144870 (delta 935), reused 885 (delta 885), pack-reused 143806 (from 2)
+Receiving objects: 100% (144870/144870), 158.58 MiB | 15.81 MiB/s, done.
+Resolving deltas: 100% (103004/103004), done.
+From https://github.com/zephyrproject-rtos/acpica
+ * [new branch]          master      -> refs/west/master
+ * [new branch]          zephyr      -> refs/west/zephyr
+ * [new branch]          zephyr-v3.5 -> refs/west/zephyr-v3.5
+HEAD is now at 8d24867bc Merge pull request #5 from dcpleung/kernel/mm_z_phys_map_unmap_rename
+HEAD is now at 8d24867bc Merge pull request #5 from dcpleung/kernel/mm_z_phys_map_unmap_rename
+=== updating cmsis (modules/hal/cmsis):
+--- cmsis: initializing
+Initialized empty Git repository in /home/user/zephyrproject/modules/hal/cmsis/.git/
+--- cmsis: fetching, need revision 512cc7e895e8491696b61f7ba8066b4a182569b8
+remote: Enumerating objects: 1413, done.
+remote: Counting objects: 100% (225/225), done.
+remote: Compressing objects: 100% (118/118), done.
+Receiving objects:  92% (1300/1413)remote: Total 1413 (delta 139), reused 108 (delta 107), pack-reused 1188 (from 2)
+Receiving objects: 100% (1413/1413), 3.16 MiB | 17.05 MiB/s, done.
+Resolving deltas: 100% (1017/1017), done.
+From https://github.com/zephyrproject-rtos/cmsis
+ * [new branch]      master     -> refs/west/master
+HEAD is now at 512cc7e cmsis: pac_armv81.h missing
+HEAD is now at 512cc7e cmsis: pac_armv81.h missing
+=== updating cmsis-dsp (modules/lib/cmsis-dsp):
+--- cmsis-dsp: initializing
+Initialized empty Git repository in /home/user/zephyrproject/modules/lib/cmsis-dsp/.git/
+--- cmsis-dsp: fetching, need revision 45d23287f5b41be49612281a5e7c802c6a415388
+remote: Enumerating objects: 29928, done.
+remote: Counting objects: 100% (2405/2405), done.
+remote: Compressing objects: 100% (602/602), done.
+Receiving objects:  99% (29629/29928), 80.95 MiB | 13.58 MiB/sremote: Total 29928 (delta 2004), reused 1803 (delta 1803), pack-reused 27523 (from 2)
+Receiving objects: 100% (29928/29928), 84.41 MiB | 14.56 MiB/s, done.
+Resolving deltas: 100% (19276/19276), done.
+From https://github.com/zephyrproject-rtos/cmsis-dsp
+ * [new branch]        main       -> refs/west/main
+ * [new branch]        zephyr     -> refs/west/zephyr
+ * [new branch]        zephyr-3.6 -> refs/west/zephyr-3.6
+ * [new branch]        zephyr-4.0 -> refs/west/zephyr-4.0
+ * [new branch]        zephyr-4.4 -> refs/west/zephyr-4.4
+ * [new branch]        zephyr-4.5 -> refs/west/zephyr-4.5
+HEAD is now at 45d23287 zephyr: resync integration files with the zephyr tree
+HEAD is now at 45d23287 zephyr: resync integration files with the zephyr tree
+=== updating cmsis-nn (modules/lib/cmsis-nn):
+--- cmsis-nn: initializing
+Initialized empty Git repository in /home/user/zephyrproject/modules/lib/cmsis-nn/.git/
+--- cmsis-nn: fetching, need revision 73591f72850bfebe95c6f30f6e75a773abb711cd
+remote: Enumerating objects: 14152, done.
+remote: Counting objects: 100% (3093/3093), done.
+remote: Compressing objects: 100% (1089/1089), done.
+Receiving objects:  99% (14011/14152), 2.64 MiB | 5.24 MiB/sremote: Total 14152 (delta 2210), reused 2004 (delta 2004), pack-reused 11059 (from 2)
+Receiving objects: 100% (14152/14152), 9.68 MiB | 11.71 MiB/s, done.
+Resolving deltas: 100% (8653/8653), done.
+From https://github.com/zephyrproject-rtos/cmsis-nn

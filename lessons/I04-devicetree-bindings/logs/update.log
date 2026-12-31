@@ -1,0 +1,38 @@
+=== updating zephyr (zephyr):
+--- zephyr: cloning from /opt/zephyrproject/zephyr
+Cloning into '/home/you/node-workspace/zephyr'...
+Note: switching to '41d10b59730406bbab4ca9f1fbbe9e96aafb4966'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Updating files:  74% (51117/68770)Updating files:  75% (51578/68770)Updating files:  76% (52266/68770)Updating files:  77% (52953/68770)Updating files:  78% (53641/68770)Updating files:  79% (54329/68770)Updating files:  80% (55016/68770)Updating files:  81% (55704/68770)Updating files:  82% (56392/68770)Updating files:  83% (57080/68770)Updating files:  84% (57767/68770)Updating files:  85% (58455/68770)Updating files:  86% (59143/68770)Updating files:  87% (59830/68770)Updating files:  88% (60518/68770)Updating files:  89% (61206/68770)Updating files:  90% (61893/68770)Updating files:  91% (62581/68770)Updating files:  92% (63269/68770)Updating files:  93% (63957/68770)Updating files:  94% (64644/68770)Updating files:  95% (65332/68770)Updating files:  96% (66020/68770)Updating files:  97% (66707/68770)Updating files:  98% (67395/68770)Updating files:  99% (68083/68770)Updating files: 100% (68770/68770)Updating files: 100% (68770/68770), done.
+HEAD is now at 41d10b597 release: Zephyr 4.5.0
+=== updating cmsis_6 (modules/hal/cmsis_6):
+--- cmsis_6: cloning from /opt/zephyrproject/modules/hal/cmsis_6
+Cloning into '/home/you/node-workspace/modules/hal/cmsis_6'...
+HEAD is now at 1c1840a Add SCTLR bitfield definition for Cortex-R (#317)
+=== updating hal_espressif (modules/hal/espressif):
+--- hal_espressif: cloning from /opt/zephyrproject/modules/hal/espressif
+Cloning into '/home/you/node-workspace/modules/hal/espressif'...
+HEAD is now at cc81db0 spi_flash: Skip `k_sleep` in `spi_flash_os_yield` unless `k_can_yield()`
+=== updating hal_stm32 (modules/hal/stm32):
+--- hal_stm32: cloning from /opt/zephyrproject/modules/hal/stm32
+Cloning into '/home/you/node-workspace/modules/hal/stm32'...
+HEAD is now at c955019 lib: stm32_psa_crypto_drivers: AES authenticated encryption HAL driver
+=== updating picolibc (modules/lib/picolibc):
+--- picolibc: cloning from /opt/zephyrproject/modules/lib/picolibc
+Cloning into '/home/you/node-workspace/modules/lib/picolibc'...
+HEAD is now at 0125493 tinystdio: Avoid all use of float/double types in vfprintf

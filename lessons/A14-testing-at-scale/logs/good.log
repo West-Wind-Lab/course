@@ -1,0 +1,34 @@
+INFO    - Using Ninja..
+INFO    - Zephyr version: v4.5.0
+INFO    - Using 'zephyr/gnu' toolchain variant.
+INFO    - Building initial testsuite list...
+INFO    - Built testsuite list in 0.00 seconds
+INFO    - Writing JSON report /tmp/good/testplan.json
+
+Device testing on:
+
+| Platform                        | ID         | Serial device   |
+|---------------------------------|------------|-----------------|
+| esp32_devkitc/esp32/procpu/qemu | emulated-1 |                 |
+
+INFO    - JOBS: 2
+INFO    - Adding tasks to the queue...
+INFO    - Added initial list of jobs to queue
+INFO    - 1/2 esp32_devkitc/esp32/procpu/qemu station.report                               PASSED (device: emulated-1, 0.951s <zephyr/gnu>)
+INFO    - 2/2 esp32_devkitc/esp32/procpu/qemu station.average                              PASSED (device: emulated-1, 0.931s <zephyr/gnu>)
+
+INFO    - 3 test scenarios (3 configurations) selected, 1 configurations filtered (1 by static filter, 0 at runtime).
+INFO    - 2 of 2 executed test configurations passed (100.00%), 0 built (not run), 0 failed, 0 errored, with no warnings in 47.38 seconds.
+INFO    - 3 of 3 executed test cases passed (100.00%) on 1 out of total 1784 platforms (0.06%).
+INFO    - 2 test configurations executed on platforms, 0 test configurations were only built.
+
+Hardware distribution summary:
+
+| Board                           | ID         |   Counter |   Failures |
+|---------------------------------|------------|-----------|------------|
+| esp32_devkitc/esp32/procpu/qemu | emulated-1 |         2 |          0 |
+INFO    - Saving reports...
+INFO    - Writing JSON report /tmp/good/twister.json
+INFO    - Writing xunit report /tmp/good/twister.xml...
+INFO    - Writing xunit report /tmp/good/twister_report.xml...
+INFO    - Run completed

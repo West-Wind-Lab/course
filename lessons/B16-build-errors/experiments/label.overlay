@@ -1,0 +1,6 @@
+/* A second name for the Nucleo's green LED, under a label it does not have. */
+/ {
+	aliases {
+		led1 = &green_led_3;
+	};
+};

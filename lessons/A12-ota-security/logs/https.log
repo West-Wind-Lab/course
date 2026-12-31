@@ -1,0 +1,10 @@
+WARNING: Using a test - not safe - entropy source
+*** Booting Zephyr OS build v4.5.0 ***
+1%
+25%
+51%
+75%
+100%
+the new version is in slot 1
+
+Stopped at 8.000s

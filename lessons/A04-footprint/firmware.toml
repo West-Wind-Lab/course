@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/A04-footprint` checks. The
+# steps of the diet, and the build that must not fit, are in capture.sh.
+
+[[build]]
+app = "station"
+board = "nucleo_f401re"
+
+[[build]]
+app = "station"
+board = "mps2/an385"
+
+[[build]]
+app = "station"
+board = "esp32_devkitc/esp32/procpu"

@@ -1,0 +1,5 @@
+-r /home/user/zephyrproject/zephyr/scripts/requirements.txt
+-r /home/user/zephyrproject/modules/hal/espressif/zephyr/requirements.txt
+-r /home/user/zephyrproject/modules/hal/realtek/ameba/scripts/requirements.txt
+-r /home/user/zephyrproject/bootloader/mcuboot/zephyr/requirements.txt
+-r /home/user/zephyrproject/modules/lib/nanopb/extra/requirements.txt

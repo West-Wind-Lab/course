@@ -1,0 +1,8 @@
+[00:00:00.000,000] <inf> emul: Registering 1 emulator(s) for i2c@100
+[00:00:00.000,000] <inf> i2c_emul_ctlr: Register emulator 'thermo@48' at I2C addr 48
+*** Booting Zephyr OS build v4.5.0 ***
+21.500 C
+0.500 C
+250.500 C
+
+Stopped at 3.000s

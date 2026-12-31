@@ -1,0 +1,17 @@
+*** Booting Zephyr OS build v4.5.0 ***
+clumsy: all done
+house: wind -1, bell 0, visits 1
+
+ringer: ding
+house: wind -1, bell 1, visits 2
+
+ringer: ding
+house: wind -1, bell 2, visits 3
+
+fan: 50 percent
+cooler: 50 gives 0
+fan: 900 percent
+cooler: 900 gives 0
+house: wind -1, bell 2, visits 4
+
+house: still here

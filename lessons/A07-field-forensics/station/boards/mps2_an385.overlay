@@ -1,0 +1,35 @@
+/* The emulated board has no flash: simulate one in a piece of RAM that
+ * survives a restart. */
+/ {
+	diary: memory@21f00000 {
+		compatible = "zephyr,memory-region", "mmio-sram";
+		reg = <0x21f00000 0x20000>;
+		zephyr,memory-region = "DIARY";
+	};
+
+	sim_flash_controller: sim_flash_controller {
+		compatible = "zephyr,sim-flash";
+		#address-cells = <1>;
+		#size-cells = <1>;
+		erase-value = <0xff>;
+		memory-region = <&diary>;
+
+		flash_sim0: flash_sim@0 {
+			compatible = "soc-nv-flash";
+			reg = <0x0 0x20000>;
+			erase-block-size = <4096>;
+			write-block-size = <4>;
+
+			partitions {
+				compatible = "fixed-partitions";
+				#address-cells = <1>;
+				#size-cells = <1>;
+
+				coredump_partition: partition@0 {
+					label = "coredump-partition";
+					reg = <0x0 0x20000>;
+				};
+			};
+		};
+	};
+};

@@ -1,0 +1,42 @@
+/* native_sim has no PWM controller and no knob: a fake PWM controller
+ * drives a pretend LED, and the emulated ADC (adc0, in the board file)
+ * reads a pretend knob on its channel 0.
+ */
+#include <zephyr/dt-bindings/pwm/pwm.h>
+
+/ {
+	aliases {
+		pwm-led0 = &lamp;
+	};
+
+	fake_pwm: pwm {
+		compatible = "zephyr,fake-pwm";
+		frequency = <1000000>;
+		#pwm-cells = <2>;
+	};
+
+	pwmleds {
+		compatible = "pwm-leds";
+		lamp: lamp {
+			pwms = <&fake_pwm 0 PWM_MSEC(1)>;
+		};
+	};
+
+	zephyr,user {
+		io-channels = <&adc0 0>;
+	};
+};
+
+&adc0 {
+	ref-internal-mv = <3300>;
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	channel@0 {
+		reg = <0>;
+		zephyr,gain = "ADC_GAIN_1";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+		zephyr,resolution = <12>;
+	};
+};

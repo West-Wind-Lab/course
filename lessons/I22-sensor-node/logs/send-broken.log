@@ -1,0 +1,8 @@
+⠋ Connecting to /dev/pts/0... OK
+/tmp/broken/node/zephyr/zephyr.signed.bin ━━━━━━━━━━━━━━ 100.0% • 168.9/168.9   • 2.0 kB/s • 0:00:00
+                                                                  kB
+⠙ Waiting for image states... OK
+⠸ Marking uploaded image for test upgrade... OK
+⠋ Waiting for response to ResetWrite... OK
+Upgrade complete.
+The device may take a few minutes to boot the new image.

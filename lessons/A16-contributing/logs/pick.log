@@ -1,0 +1,5 @@
+$ git cherry-pick -x -s b658b1498329
+[appcpu-data 30f55778e] soc: espressif: load the whole appcpu dram data section
+ Author: Sylvio Alves <...@espressif.com>
+ Date: Mon Nov 9 11:09:00 2026 -0300
+ 2 files changed, 2 insertions(+), 2 deletions(-)

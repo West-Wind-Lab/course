@@ -1,0 +1,22 @@
+# Every build `python3 tools/build_lesson.py lessons/B02-install-zephyr` runs.
+# `expect` lines are checked on native_sim: the video shows them, so they must
+# be what Zephyr prints.
+
+# the video: hello world on native_sim, the default 32-bit target.
+[[build]]
+app = "hello_world"
+board = "native_sim"
+expect = ["*** Booting Zephyr OS build v4.5.0 ***", "Hello World! native_sim/native"]
+
+# The 64-bit variant, for hosts without 32-bit support (named in the
+# description and in captures/build64.txt).
+[[build]]
+app = "hello_world"
+board = "native_sim/native/64"
+expect = ["*** Booting Zephyr OS build v4.5.0 ***", "Hello World! native_sim/native/64"]
+
+# the video, the Mac corner: hello world for QEMU's emulated Cortex-M3 board.
+# firmware.py does not run QEMU; captures/runqemu2.txt has its real output.
+[[build]]
+app = "hello_world"
+board = "qemu_cortex_m3"

@@ -1,0 +1,9 @@
+WARNING: Using a test - not safe - entropy source
+*** Booting Zephyr OS build v4.5.0 ***
+my address is 192.0.2.62
+sent
+not sent: -111
+sent
+sent
+
+Stopped at 38.000s

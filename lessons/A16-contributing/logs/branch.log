@@ -1,0 +1,1 @@
+$ git log --format='%h %cs %s' v4.5.0..origin/v4.5-branch -- soc/espressif/esp32/default_appcpu.ld

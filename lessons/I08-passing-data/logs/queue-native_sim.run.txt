@@ -1,0 +1,14 @@
+*** Booting Zephyr OS build v4.5.0 ***
+  0 ms  sent  1: 24.1 C, 0 waiting
+ 26 ms  sent  2: 24.2 C, 1 waiting
+ 52 ms  sent  3: 24.3 C, 3 waiting
+ 70 ms  no room for 8
+ 78 ms  sent  4: 24.4 C, 3 waiting
+ 90 ms  no room for 10
+104 ms  sent  5: 24.5 C, 3 waiting
+130 ms  sent  6: 24.6 C, 2 waiting
+156 ms  sent  7: 24.7 C, 1 waiting
+182 ms  sent  9: 24.9 C, 0 waiting
+lost 2 of 10
+
+Stopped at 2.000s

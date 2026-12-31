@@ -1,0 +1,1 @@
+/opt/zephyrproject/zephyr/include/zephyr/devicetree.h:197:36: error: 'DT_N_NODELABEL_storage_partition_PARTITION_ID' undeclared (first use in this function)

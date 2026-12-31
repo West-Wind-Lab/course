@@ -1,0 +1,9 @@
+@@ -13,7 +13,7 @@
+ };
+ 
+ struct thermo_data {
+-	int16_t raw;
++	uint16_t raw;
+ };
+ 
+ static int thermo_sample_fetch(const struct device *dev, enum sensor_channel chan)

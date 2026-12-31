@@ -1,0 +1,9 @@
+# Lesson B09: a log level for the module "sensor" (src/sensor.c), as
+# CONFIG_SENSOR_LOG_LEVEL. The template adds the choice
+# CONFIG_SENSOR_LOG_LEVEL_OFF / _ERR / _WRN / _INF / _DBG / _DEFAULT;
+# prj.conf picks DBG.
+module = SENSOR
+module-str = sensor
+source "subsys/logging/Kconfig.template.log_config"
+
+source "Kconfig.zephyr"

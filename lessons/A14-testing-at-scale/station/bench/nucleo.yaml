@@ -1,0 +1,10 @@
+# A real Nucleo on the bench; the id is an example. "west twister
+# --generate-hardware-map FILE" finds the boards and writes most of this.
+- connected: true
+  platform: nucleo_f401re
+  serial: /dev/ttyACM0
+  id: 066BFF515049657187212124
+  product: STM32 STLink
+  runner: openocd
+  fixtures:
+    - gpio_loopback

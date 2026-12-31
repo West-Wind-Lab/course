@@ -1,0 +1,10 @@
+--- /work/videos/17-step-through/code/average/src/main.c	2026-12-22 16:46:49.071764490 +0000
++++ /home/you/average/src/main.c	2026-12-22 17:47:07.349659810 +0000
+@@ -13,6 +13,7 @@
+ 
+ static int32_t average(struct meter *m)
+ {
++	m->sum = 0;
+ 	for (int i = 0; i < COUNT; i++) {
+ 		m->sum += m->readings[i];
+ 	}

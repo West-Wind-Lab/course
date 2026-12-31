@@ -1,0 +1,15 @@
+uart connected to pseudotty: /dev/pts/4
+peer_tty connected to the serial port: /dev/pts/2
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: sent "ping 1"
+[00:00:00.000,000] <inf> app: sent "ping 2"
+[00:00:00.000,000] <inf> app: sent "ping 3"
+[00:00:00.000,000] <inf> app: sent "ping 4"
+[00:00:00.000,000] <inf> app: sent "ping 5"
+[00:00:00.020,000] <inf> app: got "pong 1"
+[00:00:00.020,000] <inf> app: got "pong 2"
+[00:00:00.020,000] <inf> app: got "pong 3"
+[00:00:00.020,000] <inf> app: got "pong 4"
+[00:00:00.020,000] <inf> app: got "pong 5"
+
+Stopped at 1.500s

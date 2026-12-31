@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/I11-gdb` checks. The crash
+# itself and the core dump run in capture.sh, on QEMU.
+
+[[build]]
+app = "crash"
+board = "mps2/an385"
+
+[[build]]
+app = "crash"
+board = "nucleo_f401re"
+
+[[build]]
+app = "crash"
+board = "esp32_devkitc/esp32/procpu"

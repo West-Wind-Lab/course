@@ -1,0 +1,35 @@
+*** Booting Zephyr OS build v4.5.0 ***
+E: ***** MPU FAULT *****
+E:   Data Access Violation
+E:   MMFAR Address: 0x20000868
+E: r0/a1:  0x00008ad2  r1/a2:  0x00000000  r2/a3:  0xffffffff
+E: r3/a4:  0x20000868 r12/ip:  0x0000104b r14/lr:  0x00001063
+E:  xpsr:  0x01000000
+E: Faulting instruction address (r15/pc): 0x000008ac
+E: >>> ZEPHYR FATAL ERROR 19: Unknown error on CPU 0
+E: Current thread: 0x20000b40 (clumsy)
+house: clumsy has to go
+house: wind 42, bell 0, visits 1
+
+E: thread 0x20000b40 (0) does not have permission on k_sem 0x20000938
+E: permission bitmap
+E: 00 00                   |..      
+E: syscall z_vrfy_k_sem_give failed check: access denied
+E: r0/a1:  0x00000000  r1/a2:  0x00000000  r2/a3:  0x00000000
+E: r3/a4:  0x00000000 r12/ip:  0x00000000 r14/lr:  0x00000000
+E:  xpsr:  0x00000000
+E: Faulting instruction address (r15/pc): 0x00000000
+E: >>> ZEPHYR FATAL ERROR 3: Kernel oops on CPU 0
+E: Current thread: 0x20000b40 (ringer)
+house: ringer has to go
+house: wind 42, bell 0, visits 2
+
+ringer: ding
+house: wind 42, bell 1, visits 3
+
+fan: 50 percent
+cooler: 50 gives 0
+cooler: 900 gives -22
+house: wind 42, bell 1, visits 4
+
+house: still here

@@ -1,0 +1,7 @@
+*** Booting Zephyr OS build v4.5.0 ***
+node app on native_sim/native, a reading every 100 ms
+uplink: 24.25 C
+uplink: 24.31 C
+uplink: -0.50 C
+
+Stopped at 1.000s

@@ -1,0 +1,26 @@
+# Builds every lesson's programs in the image of docker/ (tools/build_lesson.py)
+# on each push: what you get here is what a viewer gets.
+# While the repository is private a push starts nothing (its minutes are counted):
+# Actions > build lessons > Run workflow starts it by hand.
+# Not yet run on GitHub: check the first run (the image needs about 9 GB).
+name: build lessons
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    if: ${{ github.event_name == 'workflow_dispatch' || !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the image
+        run: docker build -t westwind docker
+      - name: Build and check every lesson
+        run: |
+          for lesson in lessons/*/; do
+            [ -f "$lesson/firmware.toml" ] || continue
+            docker run --rm -v .:/work westwind python3 tools/build_lesson.py "$lesson" || exit 1
+          done

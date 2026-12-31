@@ -1,0 +1,8 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Waiting for keys on native_sim/native
+key 11 pressed at 534 ms
+key 11 released at 936 ms
+key 11 pressed at 1539 ms
+key 11 released at 1941 ms
+
+Stopped at 3.000s

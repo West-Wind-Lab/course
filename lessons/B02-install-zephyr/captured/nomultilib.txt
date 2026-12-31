@@ -1,0 +1,58 @@
+-- west build: making build dir /home/user/zephyrproject/zephyr/build pristine
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /home/user/zephyrproject/zephyr/samples/hello_world
+-- CMake version: 4.2.3
+-- Found Python3: /home/user/zephyrproject/.venv/bin/python3 (found suitable version "3.14.4", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /home/user/.cache/zephyr
+-- Zephyr version: 4.5.0 (/home/user/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- ZEPHYR_TOOLCHAIN_VARIANT not set, trying to locate Zephyr SDK
+-- Found host-tools: zephyr 1.0.1 (/home/user/zephyr-sdk-1.0.1)
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /home/user/zephyr-sdk-1.0.1/hosttools/sysroots/x86_64-pokysdk-linux/usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6")
+-- Found BOARD.dts: /home/user/zephyrproject/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/user/zephyrproject/zephyr/build/zephyr/zephyr.dts
+-- Generated pickled edt: /home/user/zephyrproject/zephyr/build/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/user/zephyrproject/zephyr/build/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/user/zephyrproject/zephyr/Kconfig
+Loaded configuration '/home/user/zephyrproject/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/user/zephyrproject/zephyr/samples/hello_world/prj.conf'
+Configuration saved to '/home/user/zephyrproject/zephyr/build/zephyr/.config'
+Kconfig header saved to '/home/user/zephyrproject/zephyr/build/zephyr/include/generated/zephyr/autoconf.h'
+-- Found Ccache: /usr/bin/ccache (found suitable version "4.12.3", minimum required is "4.12")
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.46")
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is unknown
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+-- Using ccache: /usr/bin/ccache
+-- Found gen_kobject_list: /home/user/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (3.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/user/zephyrproject/zephyr/build
+-- west build: building application
+[1/98] Preparing syscall dependency handling
+
+[2/98] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (/home/user/zephyrproject/zephyr), build: v4.5.0
+[3/98] Generating misc/generated/syscalls_subdirs.trigger
+[4/98] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/98] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[6/98] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[7/98] Generating include/generated/zephyr/driver-validation.h
+[8/98] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[9/98] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+FAILED: [code=1] zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+/usr/bin/ccache /usr/bin/gcc -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/user/zephyrproject/zephyr/kernel/include -I/home/user/zephyrproject/zephyr/arch/common/include -I/home/user/zephyrproject/zephyr/include -I/home/user/zephyrproject/zephyr/build/zephyr/include/generated -I/home/user/zephyrproject/zephyr/soc/native/inf_clock -I/home/user/zephyrproject/zephyr/boards/native/native_sim -I/home/user/zephyrproject/zephyr/scripts/native_simulator/common/src/include -I/home/user/zephyrproject/zephyr/scripts/native_simulator/native/src/include -Wshadow -fno-strict-aliasing -Os -imacros /home/user/zephyrproject/zephyr/build/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/user/zephyrproject/zephyr/samples/hello_world=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/user/zephyrproject/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/user/zephyrproject=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c17 -fno-lto -MD -MT zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj -MF zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj.d -o zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj -c /home/user/zephyrproject/zephyr/lib/heap/heap_constants.c
+In file included from /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h:11,
+                 from /home/user/zephyrproject/zephyr/include/zephyr/types.h:11,
+                 from /home/user/zephyrproject/zephyr/include/zephyr/sys/util.h:28,
+                 from /home/user/zephyrproject/zephyr/lib/heap/heap_constants.c:32:
+/usr/include/stdint.h:26:10: fatal error: bits/libc-header-start.h: No such file or directory
+   26 | #include <bits/libc-header-start.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+ninja: build stopped: subcommand failed.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /home/user/zephyrproject/zephyr/build

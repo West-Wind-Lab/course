@@ -1,0 +1,7 @@
+average (sample=0x8bcc <samples+32>, sample@entry=0x8bac <samples>, count=0, count@entry=4) at station/src/main.c:17
+17		return sum / count;
+== where
+#0  average (sample=0x8bcc <samples+32>, sample@entry=0x8bac <samples>, count=0, count@entry=4) at station/src/main.c:17
+#1  0x0000038a in main () at station/src/main.c:30
+== count
+$1 = 0

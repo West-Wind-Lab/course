@@ -1,0 +1,2 @@
+always: station 87 + sensor 250 = 337 uA, 247 days
+pm: station 87 + sensor 30 = 117 uA, 714 days

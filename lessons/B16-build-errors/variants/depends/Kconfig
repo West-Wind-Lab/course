@@ -1,0 +1,22 @@
+# Lesson B16: the field app's options, then Zephyr's (the last line).
+
+config FIELD_BUFFER_KB
+	int "Size of the buffer, in KB"
+	default 4
+	help
+	  A buffer the program clears at start. experiments/big_buffer.conf
+	  asks for more RAM than the Nucleo's chip has.
+
+config FIELD_BLINK
+	bool "Blink the LED"
+	default y
+
+# No "depends on FIELD_BLINK" here: main.c reads it inside IS_ENABLED(),
+# which the compiler still compiles, so it must always exist. (capture.sh
+# adds the dependency to show the error it causes.)
+config FIELD_BLINK_MS
+	depends on FIELD_BLINK
+	int "Half a blink, in milliseconds"
+	default 500
+
+source "Kconfig.zephyr"

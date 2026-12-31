@@ -1,0 +1,87 @@
+~/my_app$ ls boards
+esp32_devkitc.conf
+nucleo_f401re.conf
+~/my_app$ west build -p -b esp32_devkitc/esp32/procpu --cmake-only | grep -i 'merged configuration'
+Loading Zephyr default modules (Zephyr base).
+-- Espressif HAL path: /opt/zephyrproject/modules/hal/espressif
+Merged configuration '/home/user/my_app/prj.conf'
+~/my_app$ ls boards
+esp32_devkitc_procpu.conf
+nucleo_f401re.conf
+~/my_app$ west build -p -b esp32_devkitc/esp32/procpu --cmake-only | grep -i 'merged configuration'
+Loading Zephyr default modules (Zephyr base).
+-- Espressif HAL path: /opt/zephyrproject/modules/hal/espressif
+Merged configuration '/home/user/my_app/prj.conf'
+Merged configuration '/home/user/my_app/boards/esp32_devkitc_procpu.conf'
+~/my_app$ ls boards
+esp32_devkitc_esp32_procpu.conf
+nucleo_f401re.conf
+~/my_app$ west build -p -b esp32_devkitc/esp32/procpu --cmake-only | grep -i 'merged configuration'
+Loading Zephyr default modules (Zephyr base).
+-- Espressif HAL path: /opt/zephyrproject/modules/hal/espressif
+Merged configuration '/home/user/my_app/prj.conf'
+Merged configuration '/home/user/my_app/boards/esp32_devkitc_esp32_procpu.conf'
+# native_sim, both spellings at once:
+~/my_app$ ls boards
+native_sim.conf
+native_sim_native.conf
+nucleo_f401re.conf
+~/my_app$ west build -p -b native_sim --cmake-only 2>&1 | grep -A3 'CMake Error'
+CMake Error at /opt/zephyrproject/zephyr/cmake/modules/extensions.cmake:3805 (message):
+  Conflicting file names discovered.  Cannot use both native_sim_native.conf
+  and native_sim.conf.  Please choose one naming style,
+  native_sim_native.conf is recommended.
+~/my_app$ west build -p -b native_sim --cmake-only | grep -i 'merged configuration'
+Loading Zephyr default modules (Zephyr base).
+CMake Warning at /opt/zephyrproject/zephyr/CMakeLists.txt:2358 (message):
+  __ASSERT() statements are globally ENABLED
+
+
+Merged configuration '/home/user/my_app/prj.conf'
+Merged configuration '/home/user/my_app/boards/native_sim.conf'
+# native_sim_native.conf alone:
+~/my_app$ west build -p -b native_sim --cmake-only | grep -i 'merged configuration'
+Loading Zephyr default modules (Zephyr base).
+CMake Warning at /opt/zephyrproject/zephyr/CMakeLists.txt:2358 (message):
+  __ASSERT() statements are globally ENABLED
+
+
+Merged configuration '/home/user/my_app/prj.conf'
+Merged configuration '/home/user/my_app/boards/native_sim_native.conf'
+# the Nucleo, full name instead of the short one:
+~/my_app$ ls boards
+nucleo_f401re_stm32f401xe.conf
+~/my_app$ west build -p -b nucleo_f401re --cmake-only | grep -i 'merged configuration'
+Loading Zephyr default modules (Zephyr base).
+Merged configuration '/home/user/my_app/prj.conf'
+Merged configuration '/home/user/my_app/boards/nucleo_f401re_stm32f401xe.conf'
+# app.overlay together with a board overlay:
+~/my_app$ ls . boards
+.:
+CMakeLists.txt
+app.overlay
+boards
+build
+prj.conf
+src
+
+boards:
+nucleo_f401re.conf
+~/my_app$ west build -p -b native_sim --cmake-only | grep -i 'overlay'
+Loading Zephyr default modules (Zephyr base).
+-- Found devicetree overlay: /home/user/my_app/app.overlay
+~/my_app$ ls . boards
+.:
+CMakeLists.txt
+app.overlay
+boards
+build
+prj.conf
+src
+
+boards:
+native_sim.overlay
+nucleo_f401re.conf
+~/my_app$ west build -p -b native_sim --cmake-only | grep -i 'overlay'
+Loading Zephyr default modules (Zephyr base).
+-- Found devicetree overlay: /home/user/my_app/boards/native_sim.overlay

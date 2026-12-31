@@ -1,0 +1,32 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /home/user/zephyrproject/zephyr/samples/hello_world
+-- CMake version: 4.2.3
+-- Found Python3: /home/user/zephyrproject/.venv/bin/python3 (found suitable version "3.14.4", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /home/user/.cache/zephyr
+-- Zephyr version: 4.5.0 (/home/user/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- ZEPHYR_TOOLCHAIN_VARIANT not set, trying to locate Zephyr SDK
+CMake Error at /home/user/zephyrproject/zephyr/cmake/modules/FindZephyr-sdk.cmake:165 (find_package):
+  Could not find a package configuration file provided by "Zephyr-sdk"
+  (requested version 1.0) with any of the following names:
+
+    Zephyr-sdkConfig.cmake
+    zephyr-sdk-config.cmake
+
+  Add the installation prefix of "Zephyr-sdk" to CMAKE_PREFIX_PATH or set
+  "Zephyr-sdk_DIR" to a directory containing one of the above files.  If
+  "Zephyr-sdk" provides a separate development package or SDK, be sure it has
+  been installed.
+Call Stack (most recent call first):
+  /home/user/zephyrproject/zephyr/cmake/modules/FindHostTools.cmake:46 (find_package)
+  /home/user/zephyrproject/zephyr/cmake/modules/dts.cmake:9 (find_package)
+  /home/user/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:115 (include)
+  /home/user/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)
+  /home/user/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)
+  CMakeLists.txt:5 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+FATAL ERROR: command exited with status 1: /usr/bin/cmake -DWEST_PYTHON=/home/user/zephyrproject/.venv/bin/python3 -DWEST_TOPDIR=/home/user/zephyrproject -DWEST_VERSION=1.5.0 -B/home/user/zephyrproject/zephyr/build -GNinja '-DWEST_PYTHON_PROPERTIES="Python;3;14;4;64;;cpython-314-x86_64-linux-gnu.so;abi3;/usr/lib/python3.14;/home/user/zephyrproject/.venv/lib/python3.14;/home/user/zephyrproject/.venv/lib/python3.14/site-packages;/home/user/zephyrproject/.venv/lib/python3.14/site-packages"' -DBOARD=native_sim -S/home/user/zephyrproject/zephyr/samples/hello_world

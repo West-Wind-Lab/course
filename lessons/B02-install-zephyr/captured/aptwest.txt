@@ -1,0 +1,54 @@
+/usr/bin/west
+West version: v1.5.0
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/west/commands.py", line 565, in __call__
+    mod = _commands_module_from_file(self.py_file)
+  File "/usr/lib/python3/dist-packages/west/commands.py", line 718, in _commands_module_from_file
+    spec.loader.exec_module(mod)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/home/user/zephyrproject/zephyr/scripts/west_commands/build.py", line 19, in <module>
+    from build_helpers import (
+    ...<6 lines>...
+    )
+  File "/home/user/zephyrproject/zephyr/scripts/west_commands/build_helpers.py", line 125, in <module>
+    from domains import Domains  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/zephyrproject/zephyr/scripts/pylib/build_helpers/domains.py", line 15, in <module>
+    import jsonschema
+ModuleNotFoundError: No module named 'jsonschema'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/west/app/main.py", line 584, in run_command
+    self.run_extension(args.command, argv)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/west/app/main.py", line 708, in run_extension
+    self.cmd = self.extensions[name].factory()
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/west/commands.py", line 567, in __call__
+    raise ExtensionCommandError(
+        hint=f'could not import {self.py_file}') from ie
+west.commands.ExtensionCommandError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/bin/west", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/usr/lib/python3/dist-packages/west/app/main.py", line 1199, in main
+    app.run(argv or sys.argv[1:])
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/west/app/main.py", line 278, in run
+    self.run_command(argv, early_args)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/west/app/main.py", line 628, in run_command
+    self.handle_extension_command_error(ece)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/lib/python3/dist-packages/west/app/main.py", line 454, in handle_extension_command_error
+    self.cmd.err(msg, fatal=True)
+    ^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'err'

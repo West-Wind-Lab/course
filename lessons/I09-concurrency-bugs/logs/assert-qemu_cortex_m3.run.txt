@@ -1,0 +1,15 @@
+-- west build: running target run
+[0/1] To exit from QEMU enter: 'CTRL+a, x'[QEMU] CPU: cortex-m3
+qemu-system-arm: warning: nic stellaris_enet.0 has no peer
+*** Booting Zephyr OS build v4.5.0 ***
+ASSERTION FAIL [(0)] @ WEST_TOPDIR/zephyr/kernel/mutex.c:297
+	mutex deadlock: thread 0x20000120 waiting on mutex 0x20000040 (owner 0x20000068)
+r0/a1:  0x00000004  r1/a2:  0x00000129  r2/a3:  0x90000000
+r3/a4:  0x00000004 r12/ip:  0x20000120 r14/lr:  0x00000357
+ xpsr:  0x21000000
+Faulting instruction address (r15/pc): 0x00002bd2
+>>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+Current thread: 0x20000120 (t_show)
+Halting system
+qemu-system-arm: terminating on signal 15 from pid 6120 (timeout)
+ninja: build stopped: interrupted by user.

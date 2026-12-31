@@ -1,0 +1,10 @@
+diff --git a/zephyr/module.yml b/zephyr/module.yml
+index b2a4520..d2b3371 100644
+--- a/zephyr/module.yml
++++ b/zephyr/module.yml
+@@ -2,5 +2,3 @@ name: node
+ build:
+   cmake: .
+   kconfig: Kconfig
+-  settings:
+-    dts_root: .

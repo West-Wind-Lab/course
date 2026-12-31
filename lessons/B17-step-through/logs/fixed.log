@@ -1,0 +1,12 @@
+[1/7] Building C object CMakeFiles/app.dir/src/main.c.obj
+[2/7] Linking C static library app/libapp.a
+[3/7] Linking C executable zephyr/zephyr_pre0.elf
+[4/7] Generating linker.cmd
+[5/7] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[6/7] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[7/7] Linking C executable zephyr/zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       14836 B       256 KB      5.66%
+             RAM:        4200 B        64 KB      6.41%
+        IDT_LIST:           0 B        32 KB      0.00%
+Generating files from /home/you/build-qemu/zephyr/zephyr.elf for board: qemu_cortex_m3/ti_lm3s6965

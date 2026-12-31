@@ -1,0 +1,3 @@
+tests:
+  station.thermo:
+    platform_allow: native_sim

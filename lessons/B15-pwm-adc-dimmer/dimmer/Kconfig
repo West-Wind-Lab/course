@@ -1,0 +1,40 @@
+mainmenu "Dimmer"
+
+config DIMMER_FADE
+	bool "Fade the LED up instead of following the knob"
+	help
+	  The LED alone: its pulse goes up in steps from dark to full,
+	  then starts again. The knob is not read.
+
+# No "depends on DIMMER_FADE" for these two: main.c calls fade() inside
+# IS_ENABLED(), which the compiler still reads, so they must always exist.
+config DIMMER_FADE_STEPS
+	int "Steps from dark to full brightness (the fade)"
+	default 50
+
+config DIMMER_FADE_STEP_MS
+	int "Time between two steps of the fade, in milliseconds"
+	default 20
+
+config DIMMER_FULL_MV
+	int "Knob voltage for full brightness, in millivolts"
+	default 3300
+
+config DIMMER_INTERVAL_MS
+	int "Time between two readings of the knob, in milliseconds"
+	default 100
+
+config KNOB_STAND_IN
+	bool "Turn the emulated knob (native_sim)"
+	default y
+	depends on ADC_EMUL && !DIMMER_FADE
+
+if KNOB_STAND_IN
+
+config KNOB_STAND_IN_STEP_MV
+	int "How far the stand-in turns the knob each second, in millivolts"
+	default 825
+
+endif
+
+source "Kconfig.zephyr"

@@ -1,0 +1,28 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Running TESTSUITE payload
+===================================================================
+START - test_below_zero
+
+    Assertion failed at WEST_TOPDIR/node/tests/payload/src/main.c:16: payload_test_below_zero: text not equal to "-0.50"
+
+ FAIL - test_below_zero in 0.000 seconds
+===================================================================
+START - test_cut_not_rounded
+ PASS - test_cut_not_rounded in 0.000 seconds
+===================================================================
+START - test_whole_degrees
+ PASS - test_whole_degrees in 0.000 seconds
+===================================================================
+TESTSUITE payload failed.
+
+------ TESTSUITE SUMMARY START ------
+
+SUITE FAIL -  66.67% [payload]: pass = 2, fail = 1, skip = 0, total = 3 duration = 0.000 seconds
+ - FAIL - [payload.test_below_zero] duration = 0.000 seconds
+ - PASS - [payload.test_cut_not_rounded] duration = 0.000 seconds
+ - PASS - [payload.test_whole_degrees] duration = 0.000 seconds
+
+------ TESTSUITE SUMMARY END ------
+
+===================================================================
+PROJECT EXECUTION FAILED

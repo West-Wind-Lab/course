@@ -1,0 +1,4 @@
+27:BOARD:STRING=nucleo_f401re
+318:CONF_FILE:STRING=/home/user/my_app/prj.conf;/home/user/my_app/boards/nucleo_f401re.conf
+328:DTC_OVERLAY_FILE:STRING=
+534:CMAKE_GENERATOR:INTERNAL=Ninja

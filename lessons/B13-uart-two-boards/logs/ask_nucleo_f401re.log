@@ -1,0 +1,211 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /opt/zephyrproject/talk
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: nucleo_f401re, qualifiers: stm32f401xe
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /opt/zephyrproject/zephyr/boards/st/nucleo_f401re/nucleo_f401re.dts
+-- Found devicetree overlay: /opt/zephyrproject/talk/boards/nucleo_f401re.overlay
+-- Generated zephyr.dts: /opt/zephyrproject/build/zephyr/zephyr.dts
+-- Generated pickled edt: /opt/zephyrproject/build/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /opt/zephyrproject/build/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /opt/zephyrproject/talk/Kconfig
+Loaded configuration '/opt/zephyrproject/zephyr/boards/st/nucleo_f401re/nucleo_f401re_defconfig'
+Merged configuration '/opt/zephyrproject/talk/prj.conf'
+Merged configuration '/opt/zephyrproject/talk/../experiments/ask.conf'
+Merged configuration '/opt/zephyrproject/talk/../experiments/irq.conf'
+Configuration saved to '/opt/zephyrproject/build/zephyr/.config'
+Kconfig header saved to '/opt/zephyrproject/build/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found GnuLd: /opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd (found version "2.43.1")
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc
+-- Found gen_kobject_list: /opt/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (3.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /opt/zephyrproject/build
+-- west build: building application
+[1/167] Preparing syscall dependency handling
+
+[2/167] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr), build: v4.5.0
+[3/167] Generating misc/generated/syscalls_subdirs.trigger
+[4/167] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/167] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[6/167] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[7/167] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[8/167] Generating include/generated/zephyr/driver-validation.h
+[9/167] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[10/167] Generating ../../include/generated/zephyr/heap_constants.h
+[11/167] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+[12/167] Generating include/generated/zephyr/offsets.h
+[13/167] Building C object CMakeFiles/app.dir/src/line_irq.c.obj
+[14/167] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[15/167] Building C object CMakeFiles/app.dir/src/main.c.obj
+[16/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[17/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/boot_banner.c.obj
+[18/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[19/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[20/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[21/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[22/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[23/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[24/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj
+[25/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[26/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+[27/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+[28/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj
+[29/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+[30/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+[31/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+[32/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+[33/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+[34/167] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+[35/167] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+[36/167] Building C object zephyr/CMakeFiles/zephyr.dir/soc/st/stm32/common/stm32cube_hal.c.obj
+[37/167] Building C object zephyr/CMakeFiles/zephyr.dir/soc/st/stm32/common/soc_config.c.obj
+[38/167] Building C object zephyr/CMakeFiles/zephyr.dir/soc/st/stm32/common/stm32_backup_domain.c.obj
+[39/167] Building C object zephyr/CMakeFiles/zephyr.dir/soc/st/stm32/stm32f4x/soc.c.obj
+[40/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_core.c.obj
+[41/167] Building C object zephyr/CMakeFiles/zephyr.dir/soc/st/stm32/common/gpioport_mgr.c.obj
+[42/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_mgmt.c.obj
+[43/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_cache.c.obj
+[44/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_msg.c.obj
+[45/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/backends/log_backend_uart.c.obj
+[46/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+[47/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/logging/log_output.c.obj
+[48/167] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/mem_mgmt/mem_attr.c.obj
+[49/167] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/sem.c.obj
+[50/167] Generating linker_zephyr_pre0.cmd
+[51/167] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[52/167] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+[53/167] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/thread_entry.c.obj
+[54/167] Linking C static library zephyr/arch/common/libisr_tables.a
+[55/167] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/xip.c.obj
+[56/167] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/instr_mem.c.obj
+[57/167] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
+[58/167] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+[59/167] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+[60/167] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+[61/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
+[62/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+[63/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+[64/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+[65/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
+[66/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/svc.S.obj
+[67/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+[68/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+[69/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+[70/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+[71/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+[72/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+[73/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+[74/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+[75/167] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+[76/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+[77/167] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+[78/167] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_core_mpu.c.obj
+[79/167] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu.c.obj
+[80/167] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu_regions.c.obj
+[81/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+[82/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+[83/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+[84/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+[85/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+[86/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+[87/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+[88/167] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+[89/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/calloc.c.obj
+[90/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[91/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/reallocarray.c.obj
+[92/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[93/167] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/errno/errno.c.obj
+[94/167] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/fnmatch.c.obj
+[95/167] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getentropy.c.obj
+[96/167] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getopt_shim.c.obj
+[97/167] Building C object zephyr/drivers/interrupt_controller/CMakeFiles/drivers__interrupt_controller.dir/intc_gpio_stm32.c.obj
+[98/167] Building C object zephyr/drivers/interrupt_controller/CMakeFiles/drivers__interrupt_controller.dir/intc_exti_stm32.c.obj
+[99/167] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_stm32_ll_common.c.obj
+[100/167] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[101/167] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_stm32f2_f4_f7.c.obj
+[102/167] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_stm32.c.obj
+[103/167] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+[104/167] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[105/167] Building C object zephyr/drivers/reset/CMakeFiles/drivers__reset.dir/reset_stm32.c.obj
+[106/167] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/cortex_m_systick.c.obj
+[107/167] Building C object modules/hal_stm32/stm32cube/CMakeFiles/..__modules__hal__stm32__stm32cube.dir/stm32f4xx/soc/system_stm32f4xx.c.obj
+[108/167] Building C object modules/hal_stm32/stm32cube/CMakeFiles/..__modules__hal__stm32__stm32cube.dir/stm32f4xx/drivers/src/stm32f4xx_hal.c.obj
+[109/167] Building C object modules/hal_stm32/stm32cube/CMakeFiles/..__modules__hal__stm32__stm32cube.dir/stm32f4xx/drivers/src/stm32f4xx_hal_rcc.c.obj
+[110/167] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_stm32.c.obj
+[111/167] Building C object modules/hal_stm32/stm32cube/CMakeFiles/..__modules__hal__stm32__stm32cube.dir/stm32f4xx/drivers/src/stm32f4xx_hal_rcc_ex.c.obj
+[112/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+[113/167] Building C object modules/hal_stm32/stm32cube/CMakeFiles/..__modules__hal__stm32__stm32cube.dir/stm32f4xx/drivers/src/stm32f4xx_ll_rcc.c.obj
+[114/167] Building C object modules/hal_stm32/stm32cube/CMakeFiles/..__modules__hal__stm32__stm32cube.dir/stm32f4xx/drivers/src/stm32f4xx_ll_utils.c.obj
+[115/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+[116/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+[117/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+[118/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+[119/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+[120/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+[121/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+[122/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+[123/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+[124/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+[125/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+[126/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+[127/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+[128/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+[129/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+[130/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+[131/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+[132/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+[133/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+[134/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sleep.c.obj
+[135/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+[136/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+[137/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/scheduler.c.obj
+[138/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+[139/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+[140/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+[141/167] Linking C static library app/libapp.a
+[142/167] Linking C static library zephyr/libzephyr.a
+[143/167] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+[144/167] Linking C static library zephyr/arch/common/libarch__common.a
+[145/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+[146/167] Linking C static library zephyr/arch/arch/arm/core/libarch__arm__core.a
+[147/167] Linking C static library zephyr/arch/arch/arm/core/mpu/libarch__arm__core__mpu.a
+[148/167] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+[149/167] Linking C static library zephyr/arch/arch/arm/core/cortex_m/libarch__arm__core__cortex_m.a
+[150/167] Linking C static library zephyr/lib/libc/picolibc/liblib__libc__picolibc.a
+[151/167] Linking C static library zephyr/lib/libc/common/liblib__libc__common.a
+[152/167] Linking C static library zephyr/subsys/portability/posix/c_lib_ext/libsubsys__portability__posix__c_lib_ext.a
+[153/167] Linking C static library zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a
+[154/167] Linking C static library zephyr/drivers/clock_control/libdrivers__clock_control.a
+[155/167] Linking C static library zephyr/drivers/pinctrl/libdrivers__pinctrl.a
+[156/167] Linking C static library zephyr/drivers/console/libdrivers__console.a
+[157/167] Linking C static library zephyr/drivers/reset/libdrivers__reset.a
+[158/167] Linking C static library zephyr/drivers/timer/libdrivers__timer.a
+[159/167] Linking C static library zephyr/drivers/serial/libdrivers__serial.a
+[160/167] Linking C static library modules/hal_stm32/stm32cube/lib..__modules__hal__stm32__stm32cube.a
+[161/167] Linking C static library zephyr/kernel/libkernel.a
+[162/167] Linking C executable zephyr/zephyr_pre0.elf
+[163/167] Generating linker.cmd
+[164/167] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[165/167] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
+[166/167] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[167/167] Linking C executable zephyr/zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:       24336 B       512 KB      4.64%
+             RAM:        4736 B        96 KB      4.82%
+           SRAM0:           0 B        96 KB      0.00%
+        IDT_LIST:           0 B        32 KB      0.00%
+Generating files from /opt/zephyrproject/build/zephyr/zephyr.elf for board: nucleo_f401re/stm32f401xe

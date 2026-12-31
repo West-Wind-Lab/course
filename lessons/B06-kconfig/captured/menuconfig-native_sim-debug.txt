@@ -1,0 +1,291 @@
+TITLE Zephyr Kernel Configuration
+==== menu: top
+(Top)
+'    Devicetree Info  ----'
+'    Modules  --->'
+'    Board Options  --->'
+'    Hardware Configuration  --->'
+'    Native (POSIX) Architecture Options  --->'
+'    General Architecture Options  --->'
+'    DSP Options  ----'
+'    Floating Point Options  --->'
+'    Cache Options  --->'
+'    General Kernel Options  --->'
+'    Device Options  --->'
+'    Initialization Priorities  --->'
+'    Virtual Memory Support  --->'
+'    Platform Hooks  ----'
+'    Device Drivers  --->'
+'[ ] Require complete C library'
+'[ ] Requires floating point support in printf'
+"[*] Don't require that time_t be at least 64-bits"
+'    C Library  --->'
+'    C++ Language Support  --->'
+'    Additional libraries  --->'
+'    Subsystems and OS Services  --->'
+'    Build and Link Features  --->'
+'    Boot Options  --->'
+'    Compatibility  --->'
+==== menu: Subsystems and OS Services
+(Top) -> Subsystems and OS Services
+'    Authentication  --->'
+'[ ] Binary Descriptors  ----'
+'[ ] Bluetooth  ----'
+'    Controller Area Network (CAN) bus subsystem  ----'
+'[ ] Console subsystem/support routines  ----'
+'[ ] CPU Frequency Scaling Subsystem  ----'
+'[ ] Cyclic redundancy check (CRC) Support  ----'
+'[ ] Debug Access Port support [EXPERIMENTAL]  ----'
+'    System Monitoring Options  ----'
+'    Debugging Options  --->'
+'[ ] MIPI STPv2 decoder'
+'[ ] Coresight Trace Deformatter'
+'[ ] Disk Interface  ----'
+'[ ] DSP subsystem  ----'
+'[ ] Emulation drivers  ----'
+'[ ] Character framebuffer for dot matrix displays  ----'
+'    File Systems  --->'
+'[ ] GNSS RTK client [EXPERIMENTAL]  ----'
+'[ ] Input  ----'
+'[ ] Compiler Instrumentation Support'
+'    Inter Processor Communication  --->'
+'[ ] JSON Web Token generation  ----'
+'    Key-Value Storage Systems  --->'
+'[ ] Linkable loadable extensions  ----'
+'[ ] Linkable loadable Extension Development Kit (EDK)  ----'
+'    Logging  --->'
+'[ ] Memory Attributes management library'
+'    Device Management  --->'
+'[ ] Modbus support  ----'
+'[ ] Modem modules  ----'
+'[ ] Multimedia Pipeline framework [EXPERIMENTAL]  ----'
+'    Networking  --->'
+'[ ] Non Volatile Memory (NVMEM)  ----'
+'    Power Management  --->'
+'    Platform Management Communications Infrastructure (PMCI)  --->'
+'    Portability  --->'
+'[ ] Precision timing infrastructure'
+'[ ] Profiling tools  ----'
+'    Random Number Generators  --->'
+'[ ] RTIO  ----'
+'    SD  --->'
+'[ ] Secure storage subsystem  ----'
+'[ ] Settings  ----'
+'[ ] Shell  ----'
+'[ ] Statistics support'
+'    Storage  --->'
+'[ ] Task-level software watchdog  ----'
+'    Testing  --->'
+'    Coverage  --->'
+'[ ] Timing Functions'
+'[ ] Tracing Support'
+'[ ] USB Device Support [DEPRECATED]  ----'
+'[ ] New USB device stack  ----'
+'[ ] USB host stack [EXPERIMENTAL]  ----'
+'[ ] USB-C Stack Support  ----'
+'[ ] Video subsystem  ----'
+'[ ] ZBus support  ----'
+"[ ] Make tristate Kconfig options and an 'm' selection available"
+==== menu: Logging
+(Top) -> Subsystems and OS Services -> Logging
+'[*] Logging'
+'(0)     Log Core Initialization Priority'
+'        Mode (Synchronous)  --->'
+'[ ]     Frontend'
+'[ ]     Frontend optimized API'
+'[ ]     Include Custom Log Header [EXPERIMENTAL]'
+'[ ]     Multi-domain logger'
+'        Logging levels filtering  --->'
+'        Processing  --->'
+'        Output Formatting  --->'
+'        Backends  --->'
+'        Misc  --->'
+'[*]     Rate-limited logging macros'
+'(5000)      Default rate limit interval (milliseconds)'
+'-*- Formatter helper'
+==== info LOG (visible=None)
+node_str: '[*] <LOG>'
+path: (Top)
+Name: LOG
+Prompt: Logging
+Type: bool
+Value: y
+
+Help:
+
+  Global switch for the logger, when turned off log calls will not be
+  compiled in.
+
+Default:
+  - n
+
+Symbols currently n-selecting this symbol (no effect):
+  - BT_STM32_IPM_FW_INFO_CHECK
+  - INTC_ESP32_DECISIONS_LOG
+  - NET_BUF_LOG
+  - NET_BUF_SIMPLE_LOG
+  - BT_DEBUG_MONITOR_UART
+  - BT_DEBUG_MONITOR_RTT
+  - THREAD_ANALYZER_USE_LOG
+  - DEBUG_COREDUMP_BACKEND_LOGGING
+  - DEBUG_COREDUMP_BACKEND_LOGGING_UDP
+  - NET_LOG
+  - TEST_LOGGING_DEFAULTS
+
+Kconfig definitions, with parent deps. propagated to 'depends on'
+=================================================================
+
+At soc/nxp/imxrt/imxrt5xx/Kconfig.defconfig:96
+Included via /opt/zephyrproject/zephyr/Kconfig:8 -> Kconfig.zephyr:33 -> /work/build/b06/b/Kconfig/soc/Kconfig.defconfig:60 -> soc/nxp/imxrt/Kconfig.defconfig:8
+Menu path: (Top)
+
+  config LOG
+  	bool
+  	default n
+  	depends on SOC_MIMXRT595S_F1(=n) && SOC_FAMILY_NXP_IMXRT(=n)
+
+At subsys/logging/Kconfig:6
+Included via /opt/zephyrproject/zephyr/Kconfig:8 -> Kconfig.zephyr:52 -> subsys/Kconfig:32
+Menu path: (Top) -> Subsystems and OS Services -> Logging
+
+  config LOG
+  	bool "Logging"
+  	select PRINTK(=y) if USERSPACE(=n)
+  	help
+  	  Global switch for the logger, when turned off log calls will not be
+  	  compiled in.
+==== info LOG (visible=True)
+node_str: '[*] Logging'
+path: (Top) -> Subsystems and OS Services -> Logging
+Name: LOG
+Prompt: Logging
+Type: bool
+Value: y
+
+Help:
+
+  Global switch for the logger, when turned off log calls will not be
+  compiled in.
+
+Default:
+  - n
+
+Symbols currently n-selecting this symbol (no effect):
+  - BT_STM32_IPM_FW_INFO_CHECK
+  - INTC_ESP32_DECISIONS_LOG
+  - NET_BUF_LOG
+  - NET_BUF_SIMPLE_LOG
+  - BT_DEBUG_MONITOR_UART
+  - BT_DEBUG_MONITOR_RTT
+  - THREAD_ANALYZER_USE_LOG
+  - DEBUG_COREDUMP_BACKEND_LOGGING
+  - DEBUG_COREDUMP_BACKEND_LOGGING_UDP
+  - NET_LOG
+  - TEST_LOGGING_DEFAULTS
+
+Kconfig definitions, with parent deps. propagated to 'depends on'
+=================================================================
+
+At soc/nxp/imxrt/imxrt5xx/Kconfig.defconfig:96
+Included via /opt/zephyrproject/zephyr/Kconfig:8 -> Kconfig.zephyr:33 -> /work/build/b06/b/Kconfig/soc/Kconfig.defconfig:60 -> soc/nxp/imxrt/Kconfig.defconfig:8
+Menu path: (Top)
+
+  config LOG
+  	bool
+  	default n
+  	depends on SOC_MIMXRT595S_F1(=n) && SOC_FAMILY_NXP_IMXRT(=n)
+
+At subsys/logging/Kconfig:6
+Included via /opt/zephyrproject/zephyr/Kconfig:8 -> Kconfig.zephyr:52 -> subsys/Kconfig:32
+Menu path: (Top) -> Subsystems and OS Services -> Logging
+
+  config LOG
+  	bool "Logging"
+  	select PRINTK(=y) if USERSPACE(=n)
+  	help
+  	  Global switch for the logger, when turned off log calls will not be
+  	  compiled in.
+==== info LOG_DEFAULT_LEVEL (visible=True)
+node_str: '(4) Default log level'
+path: (Top) -> Subsystems and OS Services -> Logging -> Logging -> Logging levels filtering
+Name: LOG_DEFAULT_LEVEL
+Prompt: Default log level
+Type: int
+Value: 4
+
+Help:
+
+  Sets log level for modules which don't specify it explicitly. When
+  set to 0 it means log will not be activated for those modules.
+  Levels are:
+
+  - 0 OFF, do not write by default
+  - 1 ERROR, default to only write LOG_LEVEL_ERR
+  - 2 WARNING, default to write LOG_LEVEL_WRN
+  - 3 INFO, default to write LOG_LEVEL_INFO
+  - 4 DEBUG, default to write LOG_LEVEL_DBG
+
+Direct dependencies (=y):
+     LOG(=y)
+
+Default:
+  - 3
+
+Kconfig definition, with parent deps. propagated to 'depends on'
+================================================================
+
+At subsys/logging/Kconfig.filtering:37
+Included via /opt/zephyrproject/zephyr/Kconfig:8 -> Kconfig.zephyr:52 -> subsys/Kconfig:32 -> subsys/logging/Kconfig:22
+Menu path: (Top) -> Subsystems and OS Services -> Logging -> Logging -> Logging levels filtering
+
+  config LOG_DEFAULT_LEVEL
+  	int "Default log level"
+  	range 0 4
+  	default 3
+  	depends on LOG(=y)
+  	help
+  	  Sets log level for modules which don't specify it explicitly. When
+  	  set to 0 it means log will not be activated for those modules.
+  	  Levels are:
+	  
+  	  - 0 OFF, do not write by default
+  	  - 1 ERROR, default to only write LOG_LEVEL_ERR
+  	  - 2 WARNING, default to write LOG_LEVEL_WRN
+  	  - 3 INFO, default to write LOG_LEVEL_INFO
+  	  - 4 DEBUG, default to write LOG_LEVEL_DBG
+==== info THREAD_ANALYZER (visible=0)
+node_str: '- - Thread analyzer (NEW)  ----'
+path: (Top) -> Subsystems and OS Services -> System Monitoring Options
+Name: THREAD_ANALYZER
+Prompt: Thread analyzer
+Type: bool
+Value: n
+
+Help:
+
+  Enable thread analyzer functionality and all the required modules.
+  This module may be used to debug thread configuration issues, e.g.
+  stack size configuration to find stack overflow or to find stacks
+  which may be optimized.
+
+Direct dependencies (=n):
+     !ARCH_POSIX(=y)  (=n)
+
+Kconfig definition, with parent deps. propagated to 'depends on'
+================================================================
+
+At subsys/debug/thread_analyzer/Kconfig:6
+Included via /opt/zephyrproject/zephyr/Kconfig:8 -> Kconfig.zephyr:52 -> subsys/Kconfig:18 -> subsys/debug/Kconfig:9
+Menu path: (Top) -> Subsystems and OS Services -> System Monitoring Options
+
+  menuconfig THREAD_ANALYZER
+  	bool "Thread analyzer"
+  	select INIT_STACKS(=n)
+  	select THREAD_MONITOR(=n)
+  	select THREAD_STACK_INFO(=n)
+  	depends on !ARCH_POSIX(=y)
+  	help
+  	  Enable thread analyzer functionality and all the required modules.
+  	  This module may be used to debug thread configuration issues, e.g.
+  	  stack size configuration to find stack overflow or to find stacks
+  	  which may be optimized.

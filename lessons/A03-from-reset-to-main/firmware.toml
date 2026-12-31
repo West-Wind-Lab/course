@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/A03-from-reset-to-main`
+# checks. The debugger's session is in capture.sh.
+
+[[build]]
+app = "boot"
+board = "mps2/an385"
+
+[[build]]
+app = "boot"
+board = "nucleo_f401re"
+
+[[build]]
+app = "boot"
+board = "esp32_devkitc/esp32/procpu"

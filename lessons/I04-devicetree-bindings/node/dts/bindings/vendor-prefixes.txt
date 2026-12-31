@@ -1,0 +1,3 @@
+# Vendor prefixes of the node module's bindings (the format of Zephyr's
+# dts/bindings/vendor-prefixes.txt: prefix, a tab, the vendor).
+westwind	West Wind Lab

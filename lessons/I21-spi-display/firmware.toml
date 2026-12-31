@@ -1,0 +1,29 @@
+# Builds `python3 tools/build_lesson.py lessons/I21-spi-display` checks: both
+# programs for the simulator's window, the Nucleo with the Adafruit shield,
+# and the ESP32 with an ILI9341. The pictures are made by capture.sh.
+
+[[build]]
+app = "square"
+board = "native_sim/native/64"
+
+[[build]]
+app = "square"
+board = "nucleo_f401re"
+args = ["-DSHIELD=adafruit_2_8_tft_touch_v2"]
+
+[[build]]
+app = "square"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "screen"
+board = "native_sim/native/64"
+
+[[build]]
+app = "screen"
+board = "nucleo_f401re"
+args = ["-DSHIELD=adafruit_2_8_tft_touch_v2"]
+
+[[build]]
+app = "screen"
+board = "esp32_devkitc/esp32/procpu"

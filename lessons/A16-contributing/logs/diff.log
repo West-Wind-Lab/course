@@ -1,0 +1,14 @@
+$ git show --format= HEAD -- soc/espressif/esp32/default_appcpu.ld
+diff --git a/soc/espressif/esp32/default_appcpu.ld b/soc/espressif/esp32/default_appcpu.ld
+index 06b9a0cf2..99820db40 100644
+--- a/soc/espressif/esp32/default_appcpu.ld
++++ b/soc/espressif/esp32/default_appcpu.ld
+@@ -111,7 +111,7 @@ SECTIONS
+      */
+     LONG(ADDR(.dram0.data))
+     LONG(LOADADDR(.dram0.data))
+-    LONG(_data_end - _data_start)
++    LONG(_data_end - ADDR(.dram0.data))
+   } > metadata
+ 
+   #include <zephyr/linker/rel-sections.ld>

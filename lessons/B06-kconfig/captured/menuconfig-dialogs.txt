@@ -1,0 +1,21 @@
+==== main help lines
+[Space/Enter] Toggle/enter  [ESC] Leave menu           [S] Save
+[O] Load                    [?] Symbol info            [/] Jump to symbol
+[F] Toggle show-help mode   [C] Toggle show-name mode  [A] Toggle show-all mode
+[Q] Quit (prompts for save) [D] Save minimal config (advanced)
+==== info help lines
+[ESC/q] Return to menu      [/] Jump to symbol
+==== input dialog title (_change_node)
+Default log level (int)
+==== input dialog info (_range_info)
+Range: 0-4
+==== error for 7 (_check_valid's message)
+7 is outside the range 0-4
+==== quit dialog (_quit_dialog)
+ Save configuration?
+(Y)es  (N)o  (C)ancel
+==== jump-to frame title (menuconfig.py line 2348)
+Jump to symbol/choice/menu/comment
+==== info page title (_draw_info_dialog)
+Symbol information
+2531:             "Comment") + " information"

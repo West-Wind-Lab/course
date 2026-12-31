@@ -1,0 +1,163 @@
+-- west build: running target ram_report
+[0/1] cd /opt/zephyrproject/build && /opt/venv/bin/python3 /opt/zephyrproject/zephyr/scripts/footprint/size_report -k /opt/zephyrproject/build/zephyr/zephyr.elf -z /opt/zephyrproject/zephyr -o /opt/zephyrproject/build --workspace=/opt/zephyrproject -d 99 --json ram.json ram
+Path                                                                                             Size       %  Address    Section    
+==========================================================================================================================================
+Root                                                                                             9237 100.00%  - 
+├── (hidden)                                                                                        2   0.02%  - 
+├── (no paths)                                                                                      0   0.00%  - 
+├── WORKSPACE                                                                                    2468  26.72%  - 
+│   ├── modules                                                                                     4   0.04%  - 
+│   │   └── hal                                                                                     4   0.04%  - 
+│   │       └── stm32                                                                               4   0.04%  - 
+│   │           └── stm32cube                                                                       4   0.04%  - 
+│   │               └── stm32f4xx                                                                   4   0.04%  - 
+│   │                   └── soc                                                                     4   0.04%  - 
+│   │                       └── system_stm32f4xx.c                                                  4   0.04%  - 
+│   │                           └── SystemCoreClock                                                 4   0.04%  0x20000040 datas
+│   └── two_threads                                                                              2464  26.68%  - 
+│       └── src                                                                                  2464  26.68%  - 
+│           └── main.c                                                                           2464  26.68%  - 
+│               ├── _k_thread_obj_blink                                                           144   1.56%  0x20000160 bss
+│               ├── _k_thread_obj_sensor                                                          144   1.56%  0x200000d0 bss
+│               ├── _k_thread_stack_blink                                                        1088  11.78%  0x20000ec0 noinit
+│               └── _k_thread_stack_sensor                                                       1088  11.78%  0x20000a80 noinit
+└── ZEPHYR_BASE                                                                                  6767  73.26%  - 
+    ├── arch                                                                                       17   0.18%  - 
+    │   └── arm                                                                                    17   0.18%  - 
+    │       └── core                                                                               17   0.18%  - 
+    │           ├── mpu                                                                            13   0.14%  - 
+    │           │   ├── arm_core_mpu.c                                                             12   0.13%  - 
+    │           │   │   └── dynamic_regions.0                                                      12   0.13%  0x20000968 bss
+    │           │   └── arm_mpu.c                                                                   1   0.01%  - 
+    │           │       └── static_regions_num                                                      1   0.01%  0x20000a4e bss
+    │           └── tls.c                                                                           4   0.04%  - 
+    │               └── z_arm_tls_ptr                                                               4   0.04%  0x20000964 bss
+    ├── drivers                                                                                   223   2.41%  - 
+    │   ├── clock_control                                                                           2   0.02%  - 
+    │   │   └── clock_stm32_ll_common.c                                                             2   0.02%  - 
+    │   │       └── __devstate_dts_ord_9                                                            2   0.02%  0x20000076 device_states
+    │   ├── interrupt_controller                                                                  146   1.58%  - 
+    │   │   ├── intc_exti_stm32.c                                                                   2   0.02%  - 
+    │   │   │   └── __devstate_dts_ord_63                                                           2   0.02%  0x20000074 device_states
+    │   │   └── intc_gpio_stm32.c                                                                 144   1.56%  - 
+    │   │       ├── exti_irq_table                                                                 16   0.17%  0x20000054 datas
+    │   │       └── intc_gpio_data                                                                128   1.39%  0x20000984 bss
+    │   ├── reset                                                                                   2   0.02%  - 
+    │   │   └── reset_stm32.c                                                                       2   0.02%  - 
+    │   │       └── __devstate_dts_ord_53                                                           2   0.02%  0x20000078 device_states
+    │   ├── serial                                                                                 28   0.30%  - 
+    │   │   └── uart_stm32.c                                                                       28   0.30%  - 
+    │   │       ├── __devstate_dts_ord_67                                                           2   0.02%  0x2000007a device_states
+    │   │       ├── __devstate_dts_ord_70                                                           2   0.02%  0x2000007c device_states
+    │   │       ├── uart_cfg_0                                                                      8   0.09%  0x20000038 datas
+    │   │       ├── uart_cfg_1                                                                      8   0.09%  0x2000002c datas
+    │   │       ├── uart_stm32_data_0                                                               4   0.04%  0x20000034 datas
+    │   │       └── uart_stm32_data_1                                                               4   0.04%  0x20000028 datas
+    │   └── timer                                                                                  45   0.49%  - 
+    │       ├── cortex_m_systick.c                                                                 16   0.17%  - 
+    │       │   ├── cycle_count                                                                     4   0.04%  0x20000a0c bss
+    │       │   ├── last_load                                                                       4   0.04%  0x20000a14 bss
+    │       │   ├── min_delay                                                                       4   0.04%  0x20000a10 bss
+    │       │   └── overflow_cyc                                                                    4   0.04%  0x20000a08 bss
+    │       └── system_timer_generic.h                                                             29   0.31%  - 
+    │           ├── timer_core_armed_deadline                                                       8   0.09%  0x20000000 datas
+    │           ├── timer_core_catchup                                                              1   0.01%  0x20000a4f bss
+    │           ├── timer_core_last_cycle                                                           8   0.09%  0x200006c8 bss
+    │           ├── timer_core_last_elapsed                                                         4   0.04%  0x20000a04 bss
+    │           └── timer_core_last_tick                                                            8   0.09%  0x200006c0 bss
+    ├── kernel                                                                                   4121  44.61%  - 
+    │   ├── init.c                                                                               3905  42.28%  - 
+    │   │   ├── _kernel                                                                            32   0.35%  0x20000a18 bss
+    │   │   ├── z_idle_stacks                                                                     384   4.16%  0x20001e80 noinit
+    │   │   ├── z_idle_threads                                                                    144   1.56%  0x200006d0 bss
+    │   │   ├── z_interrupt_stacks                                                               2112  22.86%  0x20001640 noinit
+    │   │   ├── z_main_stack                                                                     1088  11.78%  0x20002000 noinit
+    │   │   ├── z_main_thread                                                                     144   1.56%  0x20000760 bss
+    │   │   └── z_sys_post_kernel                                                                   1   0.01%  0x20000a50 bss
+    │   ├── sched.c                                                                               144   1.56%  - 
+    │   │   └── _thread_dummy                                                                     144   1.56%  0x200007f0 bss
+    │   ├── sys                                                                                     4   0.04%  - 
+    │   │   └── thread_entry.c                                                                      4   0.04%  - 
+    │   │       └── z_tls_current                                                                   4   0.04%  0x00000000 tbss
+    │   ├── timeout                                                                                 8   0.09%  - 
+    │   │   └── list.h                                                                              8   0.09%  - 
+    │   │       └── timeout_list                                                                    8   0.09%  0x20000048 datas
+    │   ├── timeout.c                                                                              20   0.22%  - 
+    │   │   ├── announce_remaining                                                                  4   0.04%  0x20000a48 bss
+    │   │   ├── announcing_cpu                                                                      4   0.04%  0x20000050 datas
+    │   │   ├── curr_tick                                                                           8   0.09%  0x20000898 bss
+    │   │   └── inflight_timeout                                                                    4   0.04%  0x20000a44 bss
+    │   └── timeslicing.c                                                                          40   0.43%  - 
+    │       ├── pending_current                                                                     4   0.04%  0x20000a38 bss
+    │       ├── slice_expired                                                                       4   0.04%  0x20000a3c bss
+    │       ├── slice_max_prio                                                                      4   0.04%  0x20000a40 bss
+    │       ├── slice_ticks                                                                         4   0.04%  0x20000044 datas
+    │       └── slice_timeouts                                                                     24   0.26%  0x20000880 bss
+    ├── lib                                                                                        40   0.43%  - 
+    │   ├── libc                                                                                   32   0.35%  - 
+    │   │   ├── common                                                                             12   0.13%  - 
+    │   │   │   └── source                                                                         12   0.13%  - 
+    │   │   │       └── stdlib                                                                     12   0.13%  - 
+    │   │   │           └── malloc.c                                                               12   0.13%  - 
+    │   │   │               └── z_malloc_heap                                                      12   0.13%  0x20000978 bss
+    │   │   └── picolibc                                                                           20   0.22%  - 
+    │   │       └── stdio.c                                                                        20   0.22%  - 
+    │   │           ├── __stdout                                                                   16   0.17%  0x20000018 datas
+    │   │           └── _stdout_hook                                                                4   0.04%  0x20000974 bss
+    │   ├── os                                                                                      4   0.04%  - 
+    │   │   └── printk.c                                                                            4   0.04%  - 
+    │   │       └── _char_out                                                                       4   0.04%  0x20000008 datas
+    │   └── utils                                                                                   4   0.04%  - 
+    │       └── last_section_id.c                                                                   4   0.04%  - 
+    │           └── last_id                                                                         4   0.04%  0x08006c14 .last_section
+    ├── soc                                                                                       144   1.56%  - 
+    │   └── st                                                                                    144   1.56%  - 
+    │       └── stm32                                                                             144   1.56%  - 
+    │           └── common                                                                        144   1.56%  - 
+    │               └── gpioport_mgr.c                                                            144   1.56%  - 
+    │                   ├── __devstate_dts_ord_21                                                   2   0.02%  0x20000070 device_states
+    │                   ├── __devstate_dts_ord_28                                                   2   0.02%  0x20000072 device_states
+    │                   ├── __devstate_dts_ord_29                                                   2   0.02%  0x2000006e device_states
+    │                   ├── __devstate_dts_ord_95                                                   2   0.02%  0x2000006c device_states
+    │                   ├── __devstate_dts_ord_96                                                   2   0.02%  0x2000006a device_states
+    │                   ├── __devstate_dts_ord_97                                                   2   0.02%  0x20000068 device_states
+    │                   ├── __devstate_dts_ord_98                                                   2   0.02%  0x20000066 device_states
+    │                   ├── __devstate_dts_ord_99                                                   2   0.02%  0x20000064 device_states
+    │                   ├── gpio_stm32_data_a                                                      16   0.17%  0x20000910 bss
+    │                   ├── gpio_stm32_data_b                                                      16   0.17%  0x20000900 bss
+    │                   ├── gpio_stm32_data_c                                                      16   0.17%  0x200008f0 bss
+    │                   ├── gpio_stm32_data_d                                                      16   0.17%  0x200008e0 bss
+    │                   ├── gpio_stm32_data_e                                                      16   0.17%  0x200008d0 bss
+    │                   ├── gpio_stm32_data_f                                                      16   0.17%  0x200008c0 bss
+    │                   ├── gpio_stm32_data_g                                                      16   0.17%  0x200008b0 bss
+    │                   └── gpio_stm32_data_h                                                      16   0.17%  0x200008a0 bss
+    └── subsys                                                                                   2222  24.06%  - 
+        └── logging                                                                              2222  24.06%  - 
+            ├── backends                                                                           45   0.49%  - 
+            │   └── log_backend_uart.c                                                             45   0.49%  - 
+            │       ├── backend_cb_log_backend_uart                                                 8   0.09%  0x20000010 datas
+            │       ├── lbu_buffer                                                                  1   0.01%  0x20000a4d bss
+            │       ├── lbu_data                                                                   24   0.26%  0x20000940 bss
+            │       └── lbu_output_control_block                                                   12   0.13%  0x20000958 bss
+            ├── log_core.c                                                                       2169  23.48%  - 
+            │   ├── backend_attached                                                                4   0.04%  0x20000930 bss
+            │   ├── buf32                                                                        1024  11.09%  0x20000280 bss
+            │   ├── buffered_cnt                                                                    4   0.04%  0x2000092c bss
+            │   ├── curr_log_buffer                                                                 4   0.04%  0x20000920 bss
+            │   ├── dropped_cnt                                                                     4   0.04%  0x20000928 bss
+            │   ├── initialized                                                                     4   0.04%  0x20000934 bss
+            │   ├── last_failure_report                                                             8   0.09%  0x20000680 bss
+            │   ├── log_buffer                                                                     56   0.61%  0x20000080 log_mpsc_pbuf_area
+            │   ├── log_msg_ptr                                                                     4   0.04%  0x200000b8 log_msg_ptr_area
+            │   ├── log_process_thread_sem                                                         16   0.17%  0x200000bc k_sem_area
+            │   ├── log_process_thread_timer                                                       56   0.61%  0x20000688 bss
+            │   ├── logging_stack                                                                 832   9.01%  0x20001300 noinit
+            │   ├── logging_thread                                                                144   1.56%  0x200001f0 bss
+            │   ├── panic_mode                                                                      1   0.01%  0x20000a4c bss
+            │   ├── proc_tid                                                                        4   0.04%  0x20000924 bss
+            │   └── timestamp_func                                                                  4   0.04%  0x2000000c datas
+            └── log_output.c                                                                        8   0.09%  - 
+                ├── freq                                                                            4   0.04%  0x2000093c bss
+                └── timestamp_div                                                                   4   0.04%  0x20000938 bss
+==========================================================================================================================================
+                                                                                                 9237

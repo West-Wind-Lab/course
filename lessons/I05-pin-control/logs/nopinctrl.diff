@@ -1,0 +1,11 @@
+--- a/radio/boards/nucleo_f401re.overlay	2026-12-22 13:04:18.951557586 +0000
++++ b/boards/nucleo_f401re.overlay	2026-12-22 14:59:34.702507316 +0000
+@@ -7,8 +7,6 @@
+ };
+ 
+ &usart6 {
+-	pinctrl-0 = <&usart6_tx_pc6 &usart6_rx_pc7>;
+-	pinctrl-names = "default";
+ 	current-speed = <9600>;
+ 	status = "okay";
+ };

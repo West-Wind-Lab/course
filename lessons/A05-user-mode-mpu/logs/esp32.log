@@ -1,0 +1,2 @@
+warning: USERSPACE (defined at arch/Kconfig:412) was assigned the value 'y' but got the value 'n'.
+Check these unsatisfied dependencies: ARCH_HAS_USERSPACE (=n), SRAM_REGION_PERMISSIONS (=n). See

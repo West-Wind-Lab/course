@@ -1,0 +1,62 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3ffe8008,len:1880
+load:0x3ffe8c00,len:5124
+load:0x40078000,len:7072
+ho 0 tail 12 room 4
+load:0x400a0000,len:38788
+entry 0x400a1520
+I (soc_init): MCUboot 2nd stage bootloader
+I (soc_init): compile time Dec 25 2026 07:55:31
+W (soc_init): Unicore bootloader
+I (soc_init): chip revision: v3.0
+I (flash_init): SPI Speed      : 40MHz
+I (flash_init): SPI Mode       : DIO
+I (flash_init): SPI Flash Size : 4MB
+I (boot): Loading image 0 - slot 0 from flash, area id: 2
+I (boot): Application start=40084ca4h
+I (boot): RTC_RAM	: lma=00020080h vma=50000000h size=00028h (    40) load
+I (boot): DRAM	: lma=00028cf4h vma=3ffb0000h size=01818h (  6168) load
+I (boot): IRAM	: lma=000200a8h vma=40080000h size=08c4ch ( 35916) load
+I (boot): IROM	: lma=00040000h vma=400d0000h size=06530h ( 25904) map
+I (boot): DROM	: lma=00030000h vma=3f400000h size=02470h (  9328) map
+I (boot): libc heap size 172 kB.
+I (spi_flash): detected chip: gd
+I (spi_flash): flash io: dio
+APPCPU image, area id: 4, offset: 0x2c0000, hdr.off: 0x20, size: 448 kB
+IRAM segment: paddr=002c0040h, vaddr=40096800h, size=0ab20h ( 43808) load
+DRAM segment: paddr=002cab60h, vaddr=3ffe8c28h, size=02980h ( 10624) load
+Application start=40096ed0h
+
+*** Booting Zephyr OS build v4.5.1-83-g30f55778e609 ***
+[00:00:00.229,000] <inf> station: wind 1: 3.57 m/s
+[00:00:00.730,000] <inf> station: wind 2: 3.94 m/s
+[00:00:01.231,000] <inf> station: wind 3: 3.21 m/s
+[00:00:01.733,000] <inf> station: wind 4: 3.58 m/s
+[00:00:02.229,000] <inf> station: busy for three seconds
+[00:00:05.229,000] <inf> station: done
+[00:00:05.230,000] <inf> station: wind 5: 3.95 m/s
+[00:00:05.230,000] <inf> station: wind 6: 3.22 m/s
+[00:00:05.230,000] <inf> station: wind 7: 3.59 m/s
+[00:00:05.230,000] <inf> station: wind 8: 3.96 m/s
+[00:00:05.230,000] <inf> station: wind 9: 3.23 m/s
+[00:00:05.230,000] <inf> station: wind 10: 3.60 m/s
+[00:00:05.236,000] <inf> station: wind 11: 3.97 m/s
+[00:00:05.738,000] <inf> station: wind 12: 3.24 m/s
+[00:00:06.238,000] <inf> station: wind 13: 3.61 m/s
+[00:00:06.740,000] <inf> station: wind 14: 3.98 m/s
+[00:00:07.241,000] <inf> station: wind 15: 3.25 m/s
+[00:00:07.741,000] <inf> station: wind 16: 3.62 m/s
+[00:00:08.243,000] <inf> station: wind 17: 3.99 m/s
+[00:00:08.744,000] <inf> station: wind 18: 3.26 m/s
+[00:00:09.244,000] <inf> station: wind 19: 3.63 m/s
+[00:00:09.746,000] <inf> station: wind 20: 4.00 m/s
+[00:00:10.247,000] <inf> station: wind 21: 3.27 m/s
+[00:00:10.748,000] <inf> station: wind 22: 3.64 m/s
+[00:00:11.249,000] <inf> station: wind 23: 4.01 m/s
+[00:00:11.751,000] <inf> station: wind 24: 3.28 m/s
+[00:00:12.251,000] <inf> station: wind 25: 3.65 m/s

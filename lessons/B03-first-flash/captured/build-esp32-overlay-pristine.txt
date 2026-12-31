@@ -1,0 +1,300 @@
+-- west build: making build dir /work/build/b03/ws/build pristine
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /work/build/b03/ws/blinky
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: esp32_devkitc, qualifiers: esp32/procpu
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /opt/zephyrproject/zephyr/boards/espressif/esp32_devkitc/esp32_devkitc_procpu.dts
+-- Found devicetree overlay: /work/build/b03/ws/blinky/boards/esp32_devkitc_esp32_procpu.overlay
+-- Generated zephyr.dts: /work/build/b03/ws/build/zephyr/zephyr.dts
+-- Generated pickled edt: /work/build/b03/ws/build/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /work/build/b03/ws/build/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /opt/zephyrproject/zephyr/Kconfig
+Loaded configuration '/opt/zephyrproject/zephyr/boards/espressif/esp32_devkitc/esp32_devkitc_procpu_defconfig'
+Merged configuration '/work/build/b03/ws/blinky/prj.conf'
+Configuration saved to '/work/build/b03/ws/build/zephyr/.config'
+Kconfig header saved to '/work/build/b03/ws/build/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found GnuLd: /opt/zephyr-sdk-1.0.1/gnu/xtensa-espressif_esp32_zephyr-elf/xtensa-espressif_esp32_zephyr-elf/bin/ld.bfd (found version "2.43.1")
+-- The C compiler identification is GNU 14.3.0
+-- The CXX compiler identification is GNU 14.3.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/zephyr-sdk-1.0.1/gnu/xtensa-espressif_esp32_zephyr-elf/bin/xtensa-espressif_esp32_zephyr-elf-gcc
+-- Espressif HAL path: /opt/zephyrproject/modules/hal/espressif
+-- Image partition address: 0x1000
+-- Found gen_kobject_list: /opt/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (3.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /work/build/b03/ws/build
+-- west build: building application
+[1/242] Generating ../../../../include/generated/zephyr/core-isa-dM.h
+[2/242] Preparing syscall dependency handling
+
+[3/242] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr), build: v4.5.0
+[4/242] Generating ../../../../include/generated/xtensa_vectors.ld
+[5/242] Generating ../../../../include/generated/zephyr/zsr.h
+[6/242] Generating misc/generated/syscalls_subdirs.trigger
+[7/242] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[8/242] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[9/242] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[10/242] Generating include/generated/zephyr/driver-validation.h
+[11/242] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[12/242] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[13/242] Generating ../../include/generated/zephyr/heap_constants.h
+[14/242] Building C object zephyr/CMakeFiles/offsets.dir/arch/xtensa/core/offsets/offsets.c.obj
+[15/242] Generating include/generated/zephyr/offsets.h
+[16/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj
+[17/242] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+[18/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj
+[19/242] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/common/instr_mem.c.obj
+[20/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+[21/242] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/common/soc_ptr_check.c.obj
+[22/242] Building ASM object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/common/windowspill_asm.S.obj
+[23/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/boot_banner.c.obj
+[24/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+[25/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/word_granular_access/word_granular_access_string.c.obj
+[26/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+[27/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[28/242] Building C object CMakeFiles/app.dir/src/main.c.obj
+[29/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+[30/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+[31/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[32/242] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+[33/242] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/esp32/esp32-mp.c.obj
+[34/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+[35/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[36/242] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+[37/242] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/esp32/soc.c.obj
+[38/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_mm/cache_esp32.c.obj
+[39/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_mspi/spi_flash_encrypt_hal_iram.c.obj
+[40/242] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/esp32/hw_init.c.obj
+[41/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/efuse/esp32/esp_efuse_table.c.obj
+[42/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/esp_gpio_reserve.c.obj
+[43/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+[44/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[45/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+[46/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+[47/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[48/242] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+[49/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/hal/esp32/cache_hal_esp32.c.obj
+[50/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/efuse/esp32/esp_efuse_fields.c.obj
+[51/242] Building C object zephyr/CMakeFiles/zephyr.dir/soc/espressif/common/loader.c.obj
+[52/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/efuse/src/esp_efuse_fields.c.obj
+[53/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/bootloader_support/src/flash_encrypt.c.obj
+[54/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_boya.c.obj
+[55/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/hal/mmu_hal.c.obj
+[56/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/efuse/esp32/esp_efuse_utility.c.obj
+[57/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_issi.c.obj
+[58/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_th.c.obj
+[59/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/efuse/src/esp_efuse_api.c.obj
+[60/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/efuse/src/efuse_controller/keys/without_key_purposes/three_key_blocks/esp_efuse_api_key.c.obj
+[61/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_mspi/spi_flash_hal.c.obj
+[62/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/efuse/src/esp_efuse_utility.c.obj
+[63/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_security/mpu_hal.c.obj
+[64/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_drivers.c.obj
+[65/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_mspi/spi_flash_hal_iram.c.obj
+[66/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/bootloader_support/src/bootloader_clock_init.c.obj
+[67/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_mxic.c.obj
+[68/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_gd.c.obj
+[69/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/flash_ops.c.obj
+[70/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/memspi_host_driver.c.obj
+[71/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/flash_mmap.c.obj
+[72/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_uart/uart_hal_iram.c.obj
+[73/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_os_func_noos.c.obj
+[74/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_gpio/esp32/rtc_io_periph.c.obj
+[75/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/clk_ctrl_os.c.obj
+[76/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/common/console_init.c.obj
+[77/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/bootloader_support/src/bootloader_efuse.c.obj
+[78/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_winbond.c.obj
+[79/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/cpu_region_protect.c.obj
+[80/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_uart/uart_hal.c.obj
+[81/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/esp_flash_spi_init.c.obj
+[82/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/io_mux.c.obj
+[83/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_gpio/rtc_io_hal.c.obj
+[84/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_mxic_opi.c.obj
+[85/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_os_func_app.c.obj
+[86/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/bootloader_support/bootloader_flash/src/flash_qio_mode.c.obj
+[87/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/common/soc_init.c.obj
+[88/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_wdt/wdt_hal_iram.c.obj
+[89/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/esp_cpu_intr.c.obj
+[90/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_clock/esp32/clk_tree_hal.c.obj
+[91/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/cpu.c.obj
+[92/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/rtc_init.c.obj
+[93/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/esp_clk.c.obj
+[94/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/mac_addr.c.obj
+[95/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/bootloader_support/bootloader_flash/src/bootloader_flash_config_esp32.c.obj
+[96/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_ana_conv/adc_hal_common.c.obj
+[97/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/esp_memory_utils.c.obj
+[98/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/hw_random.c.obj
+[99/242] Building ASM object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_longjmp.S.obj
+[100/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/spi_flash_chip_generic.c.obj
+[101/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_crc.c.obj
+[102/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_mm/port/esp32/ext_mem_layout.c.obj
+[103/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/esp_flash_api.c.obj
+[104/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_sys.c.obj
+[105/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/esp_clk_tree.c.obj
+[106/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/sleep_cache.c.obj
+[107/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_gpio.c.obj
+[108/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/sar_periph_ctrl_common.c.obj
+[109/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_efuse.c.obj
+[110/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/rtc_clk_init.c.obj
+[111/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/regi2c_ctrl.c.obj
+[112/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_serial_output.c.obj
+[113/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/soc/esp32/dport_access.c.obj
+[114/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_mm/esp_cache_utils.c.obj
+[115/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_driver_gpio/src/rtc_io.c.obj
+[116/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/rtc_time.c.obj
+[117/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/sar_periph_ctrl.c.obj
+[118/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_system/port/soc/esp32/reset_reason.c.obj
+[119/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/rtc_module.c.obj
+[120/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_system/esp_err.c.obj
+[121/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/soc/esp32/gpio_periph.c.obj
+[122/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/hal/efuse_hal.c.obj
+[123/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_print.c.obj
+[124/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/hal/esp32/efuse_hal.c.obj
+[125/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/esp_timer_init.c.obj
+[126/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp_clk_tree_common.c.obj
+[127/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_system/port/soc/esp32/clk.c.obj
+[128/242] Linking C static library zephyr/arch/common/libisr_tables.a
+[129/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/esp_timer_impl_common.c.obj
+[130/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/periph_ctrl.c.obj
+[131/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_system/port/soc/esp32/system_internal.c.obj
+[132/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/ets_timer_legacy.c.obj
+[133/242] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/xtensa_asm2_util.S.obj
+[134/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_spiflash.c.obj
+[135/242] Generating linker_zephyr_pre0.cmd
+[136/242] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/window_vectors.S.obj
+[137/242] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+[138/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/cache_utils.c.obj
+[139/242] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/instr_mem.c.obj
+[140/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/rtc_clk.c.obj
+[141/242] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/dynamic_isr.c.obj
+[142/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/esp_timer_impl_lac.c.obj
+[143/242] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/sem.c.obj
+[144/242] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[145/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/common/flash_init.c.obj
+[146/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/port/heap/heap_caps_zephyr.c.obj
+[147/242] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/debug_helpers_asm.S.obj
+[148/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/src/soc_random.c.obj
+[149/242] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/thread_entry.c.obj
+[150/242] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/instr_mem.c.obj
+[151/242] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/calloc.c.obj
+[152/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/common/esp_restart.c.obj
+[153/242] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/cpu_idle.c.obj
+[154/242] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/fatal.c.obj
+[155/242] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/irq_manage.c.obj
+[156/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/esp_timer.c.obj
+[157/242] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/prep_c.c.obj
+[158/242] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/thread.c.obj
+[159/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/src/soc_init.c.obj
+[160/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_mm/esp_mmu_map.c.obj
+[161/242] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+[162/242] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/reallocarray.c.obj
+[163/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/src/soc_flash_init.c.obj
+[164/242] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+[165/242] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+[166/242] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+[167/242] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/xtensa_backtrace.c.obj
+[168/242] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[169/242] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+[170/242] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+[171/242] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_lpm_hooks_stubs.c.obj
+[172/242] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+[173/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/port/bootloader/bootloader_flash.c.obj
+[174/242] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+[175/242] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/errno/errno.c.obj
+[176/242] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/vector_handlers.c.obj
+[177/242] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[178/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+[179/242] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getopt_shim.c.obj
+[180/242] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getentropy.c.obj
+[181/242] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/fnmatch.c.obj
+[182/242] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[183/242] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+[184/242] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[185/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+[186/242] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/xtensa_sys_timer.c.obj
+[187/242] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_esp32.c.obj
+[188/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+[189/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+[190/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+[191/242] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_esp32_rtc_cntl.c.obj
+[192/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+[193/242] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/sleep_modes.c.obj
+[194/242] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_esp32.c.obj
+[195/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+[196/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+[197/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+[198/242] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_esp32.c.obj
+[199/242] Linking C static library app/libapp.a
+[200/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+[201/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+[202/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+[203/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+[204/242] Linking C static library zephyr/lib/libc/picolibc/liblib__libc__picolibc.a
+[205/242] Linking C static library zephyr/arch/arch/xtensa/core/libarch__xtensa__core.a
+[206/242] Linking C static library zephyr/subsys/portability/posix/c_lib_ext/libsubsys__portability__posix__c_lib_ext.a
+[207/242] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+[208/242] Linking C static library zephyr/drivers/clock_control/libdrivers__clock_control.a
+[209/242] Linking C static library zephyr/arch/common/libarch__common.a
+[210/242] Linking C static library zephyr/drivers/console/libdrivers__console.a
+[211/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+[212/242] Linking C static library zephyr/lib/libc/common/liblib__libc__common.a
+[213/242] Linking C static library zephyr/drivers/serial/libdrivers__serial.a
+[214/242] Linking C static library zephyr/drivers/timer/libdrivers__timer.a
+[215/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+[216/242] Linking C static library zephyr/drivers/pinctrl/libdrivers__pinctrl.a
+[217/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+[218/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+[219/242] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_esp32.c.obj
+[220/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sleep.c.obj
+[221/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+[222/242] Linking C static library zephyr/libzephyr.a
+[223/242] Linking C static library zephyr/drivers/gpio/libdrivers__gpio.a
+[224/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/scheduler.c.obj
+[225/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+[226/242] Building C object zephyr/drivers/interrupt_controller/CMakeFiles/drivers__interrupt_controller.dir/intc_esp32.c.obj
+[227/242] Linking C static library zephyr/drivers/interrupt_controller/libdrivers__interrupt_controller.a
+[228/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+[229/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+[230/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+[231/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+[232/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+[233/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+[234/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+[235/242] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+[236/242] Linking C static library zephyr/kernel/libkernel.a
+[237/242] Linking C executable zephyr/zephyr_pre0.elf
+[238/242] Generating linker.cmd
+[239/242] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+[240/242] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
+[241/242] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[242/242] Linking C executable zephyr/zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      143904 B    4194048 B      3.43%
+     iram0_0_seg:       33536 B       221 KB     14.82%
+     dram0_0_seg:       12064 B       192 KB      6.14%
+     dram1_0_seg:          5 KB        93 KB      5.38%
+     irom0_0_seg:       12832 B     11456 KB      0.11%
+     drom0_0_seg:         64 KB         4 MB      1.56%
+    rtc_iram_seg:           0 B         8 KB      0.00%
+    rtc_slow_seg:          40 B       8168 B      0.49%
+    rtc_data_seg:           0 B         8 KB      0.00%
+rtc_slow_reserved_seg:           0 B         24 B      0.00%
+        IDT_LIST:           0 B         8 KB      0.00%
+Generating files from /work/build/b03/ws/build/zephyr/zephyr.elf for board: esp32_devkitc/esp32/procpu
+esptool v5.7.0
+Creating ESP32 image...
+Image has only RAM segments visible. ROM segments are hidden and SHA256 digest is not appended.
+NOTE: Inserting 4 bytes padding between device_api_area and .flash.rodata_end
+Merged 10 ELF sections.
+Successfully created ESP32 image.

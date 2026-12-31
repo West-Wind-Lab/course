@@ -1,0 +1,20 @@
+/*
+ * Lesson B16: B07's LED, with its 330 ohm resistor from GPIO 2 to GND.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	leds {
+		compatible = "gpio-leds";
+
+		ext_led: led_0 {
+			gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+			label = "External LED";
+		};
+	};
+
+	aliases {
+		led0 = &ext_led;
+	};
+};

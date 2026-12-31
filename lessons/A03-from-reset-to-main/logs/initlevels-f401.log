@@ -1,0 +1,29 @@
+EARLY
+  __init_early: early(NULL)
+PRE_KERNEL_1
+  __init___device_dts_ord_9: stm32_clock_control_init(__device_dts_ord_9)
+  __init_st_stm32_common_config: st_stm32_common_config(NULL)
+  __init___device_dts_ord_53: NULL(__device_dts_ord_53)
+  __init___device_dts_ord_63: stm32_exti_init(__device_dts_ord_63)
+  __init___device_dummy_99_gpio_40021c00: NULL(__device_dummy_99_gpio_40021c00)
+  __init___device_dummy_98_gpio_40021800: NULL(__device_dummy_98_gpio_40021800)
+  __init___device_dummy_97_gpio_40021400: NULL(__device_dummy_97_gpio_40021400)
+  __init___device_dummy_96_gpio_40021000: NULL(__device_dummy_96_gpio_40021000)
+  __init___device_dummy_95_gpio_40020c00: NULL(__device_dummy_95_gpio_40020c00)
+  __init___device_dummy_29_gpio_40020800: NULL(__device_dummy_29_gpio_40020800)
+  __init___device_dummy_21_gpio_40020400: NULL(__device_dummy_21_gpio_40020400)
+  __init___device_dummy_28_gpio_40020000: NULL(__device_dummy_28_gpio_40020000)
+  __init_stm32_exti_gpio_intc_init: stm32_exti_gpio_intc_init(NULL)
+  __init___device_dts_ord_67: uart_stm32_init(__device_dts_ord_67)
+  __init___device_dts_ord_70: uart_stm32_init(__device_dts_ord_70)
+  __init_uart_console_init: uart_console_init(NULL)
+PRE_KERNEL_2
+  __init_before_kernel: before_kernel(NULL)
+  __init_sys_clock_driver_init: sys_clock_driver_init(NULL)
+POST_KERNEL
+  __init_after_kernel: after_kernel(NULL)
+  __init_malloc_prepare: malloc_prepare(NULL)
+APPLICATION
+  __init_application: application(NULL)
+  __init_boot_banner: boot_banner(NULL)
+SMP

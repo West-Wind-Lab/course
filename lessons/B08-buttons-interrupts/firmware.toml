@@ -1,0 +1,49 @@
+# Every build `python3 tools/build_lesson.py lessons/B08-buttons-interrupts`
+# runs. `expect` lines are checked on native_sim, where src/finger_sim.c
+# presses the emulated button twice.
+#
+# The two experiments (a callback that sleeps, one that waits) crash on
+# purpose and are NOT listed here (tools/build_lesson.py must pass):
+# capture.sh builds and runs them, with the logs in logs/ (README.md lists the
+# commands).
+
+[[build]]
+app = "button_irq"
+board = "nucleo_f401re"
+
+[[build]]
+app = "button_irq"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "button_irq"
+board = "native_sim"
+expect = ["Waiting for the button on native_sim/native",
+          "press 1 at", "in an interrupt: yes"]
+
+[[build]]
+app = "button_debounce"
+board = "nucleo_f401re"
+
+[[build]]
+app = "button_debounce"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "button_debounce"
+board = "native_sim"
+expect = ["Waiting for the button on native_sim/native", "press 2 at"]
+
+[[build]]
+app = "button_input"
+board = "nucleo_f401re"
+
+[[build]]
+app = "button_input"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "button_input"
+board = "native_sim"
+expect = ["Waiting for keys on native_sim/native", "key 11 pressed at",
+          "key 11 released at"]

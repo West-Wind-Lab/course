@@ -1,0 +1,69 @@
++target remote :1234
+z_arm_reset () at /opt/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+147	    ldr r0, =z_main_stack + CONFIG_MAIN_STACK_SIZE
++break average
+Breakpoint 1 at 0x2c3e: file /home/you/average/src/main.c, line 16.
++continue
+
+Breakpoint 1, average (m=m@entry=0x20000008 <desk>) at /home/you/average/src/main.c:16
+16		for (int i = 0; i < COUNT; i++) {
++backtrace
+#0  average (m=m@entry=0x20000008 <desk>) at /home/you/average/src/main.c:16
+#1  0x000001e4 in main () at /home/you/average/src/main.c:25
++print *m
+$1 = {readings = {23900, 24100, 24300, 23700}, sum = 0}
++finish
+main () at /home/you/average/src/main.c:27
+27			printk("round %d: %d.%02d C\n", round, mean / 1000, mean % 1000 / 10);
+Value returned is $2 = 24000
++continue
+
+Breakpoint 1, average (m=m@entry=0x20000008 <desk>) at /home/you/average/src/main.c:16
+16		for (int i = 0; i < COUNT; i++) {
++print m->sum
+$3 = 96000
++next
+17			m->sum += m->readings[i];
++print i
+$4 = 0
++next
+16		for (int i = 0; i < COUNT; i++) {
++print *m
+$5 = {readings = {23900, 24100, 24300, 23700}, sum = 119900}
++delete
++watch desk.sum
+Hardware watchpoint 2: desk.sum
++continue
+
+Hardware watchpoint 2: desk.sum
+
+Old value = 119900
+New value = 144000
+average (m=m@entry=0x20000008 <desk>) at /home/you/average/src/main.c:16
+16		for (int i = 0; i < COUNT; i++) {
++continue
+
+Hardware watchpoint 2: desk.sum
+
+Old value = 144000
+New value = 168300
+average (m=m@entry=0x20000008 <desk>) at /home/you/average/src/main.c:16
+16		for (int i = 0; i < COUNT; i++) {
++info breakpoints
+Num     Type           Disp Enb Address    What
+2       hw watchpoint  keep y              desk.sum
+	breakpoint already hit 2 times
++delete
++tbreak average
+Temporary breakpoint 3 at 0x2c3e: file /home/you/average/src/main.c, line 16.
++continue
+
+Temporary breakpoint 3, average (m=m@entry=0x20000008 <desk>) at /home/you/average/src/main.c:16
+16		for (int i = 0; i < COUNT; i++) {
++set var m->sum = 0
++finish
+main () at /home/you/average/src/main.c:27
+27			printk("round %d: %d.%02d C\n", round, mean / 1000, mean % 1000 / 10);
+Value returned is $6 = 24000
++detach
+[Inferior 1 (process 1) detached]

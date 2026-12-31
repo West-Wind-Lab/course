@@ -1,0 +1,96 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Running TESTSUITE average
+===================================================================
+START - test_many_readings
+=================================================================
+==1724==ERROR: AddressSanitizer: global-buffer-overflow on address 0x08075ab0 at pc 0x0804a558 bp 0xeaeff198 sp 0xeaeff18c
+WRITE of size 4 at 0x08075ab0 thread T4
+    #0 0x804a557 in average_add /work/videos/33-testing/code/experiments/average_second.c:10
+    #1 0x8049b55 in average_test_many_readings /work/videos/33-testing/code/station/tests/average/src/main.c:19
+    #2 0x8049b55 in _average_test_many_readings_wrapper /work/videos/33-testing/code/station/tests/average/src/main.c:16
+    #3 0x8051489 in run_test_functions /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:350
+    #4 0x8051489 in test_cb /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:695
+    #5 0x8050211 in z_thread_entry /opt/zephyrproject/zephyr/kernel/sys/thread_entry.c:60
+    #6 0x805097e in posix_arch_thread_entry /opt/zephyrproject/zephyr/arch/posix/core/thread.c:124
+    #7 0x805945d in nct_thread_starter /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/nct.c:291
+    #8 0xede53cdf in asan_thread_start ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:234
+
+0x08075ab0 is located 48 bytes before global variable 'rt_clock_offset' defined in '/opt/zephyrproject/zephyr/lib/os/clock.c:27:24' (0x8075ae0) of size 8
+0x08075ab0 is located 0 bytes after global variable 'last' defined in '/work/videos/33-testing/code/experiments/average_second.c:5:16' (0x8075aa0) of size 16
+SUMMARY: AddressSanitizer: global-buffer-overflow /work/videos/33-testing/code/experiments/average_second.c:10 in average_add
+Shadow bytes around the buggy address:
+  0x08075800: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x08075880: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x08075900: 00 00 00 00 00 00 00 00 00 04 f9 f9 f9 f9 f9 f9
+  0x08075980: 00 00 04 f9 f9 f9 f9 f9 00 00 04 f9 f9 f9 f9 f9
+  0x08075a00: 00 00 00 00 04 f9 f9 f9 f9 f9 f9 f9 04 f9 f9 f9
+=>0x08075a80: f9 f9 f9 f9 00 00[f9]f9 f9 f9 f9 f9 00 f9 f9 f9
+  0x08075b00: f9 f9 f9 f9 04 f9 f9 f9 f9 f9 f9 f9 04 f9 f9 f9
+  0x08075b80: f9 f9 f9 f9 04 f9 f9 f9 f9 f9 f9 f9 00 00 00 00
+  0x08075c00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x08075c80: f9 f9 f9 f9 04 f9 f9 f9 f9 f9 f9 f9 04 f9 f9 f9
+  0x08075d00: f9 f9 f9 f9 04 f9 f9 f9 f9 f9 f9 f9 04 f9 f9 f9
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+Thread T4 created by T2 here:
+    #0 0xede725ab in pthread_create ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:245
+    #1 0x8059c36 in nct_new_thread /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/nct.c:414
+    #2 0x8050b52 in posix_new_thread /opt/zephyrproject/zephyr/arch/posix/core/posix_core_nsi.c:48
+    #3 0x805073d in arch_new_thread /opt/zephyrproject/zephyr/arch/posix/core/thread.c:55
+    #4 0x805479b in z_setup_new_thread /opt/zephyrproject/zephyr/kernel/thread.c:934
+    #5 0x8054c7e in z_impl_k_thread_create /opt/zephyrproject/zephyr/kernel/thread.c:1034
+    #6 0x8051541 in k_thread_create /tmp/asan/zephyr/include/generated/zephyr/syscalls/kernel.h:82
+    #7 0x8051541 in run_test /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:719
+    #8 0x805226a in z_ztest_run_test_dispatch /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:906
+    #9 0x805226a in z_ztest_run_test_suite_ptr /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:1023
+    #10 0x80524cf in __ztest_run_test_suite /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:1188
+    #11 0x80524cf in z_impl_ztest_run_test_suites /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:1234
+    #12 0x80528ba in test_main /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:1342
+    #13 0x80528e1 in main /opt/zephyrproject/zephyr/subsys/testsuite/ztest/src/ztest.c:1609
+    #14 0x8053f5e in bg_thread_main /opt/zephyrproject/zephyr/kernel/init.c:341
+    #15 0x8053f5e in bg_thread_main /opt/zephyrproject/zephyr/kernel/init.c:266
+    #16 0x8050211 in z_thread_entry /opt/zephyrproject/zephyr/kernel/sys/thread_entry.c:60
+    #17 0x805097e in posix_arch_thread_entry /opt/zephyrproject/zephyr/arch/posix/core/thread.c:124
+    #18 0x805945d in nct_thread_starter /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/nct.c:291
+    #19 0xede53cdf in asan_thread_start ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:234
+
+Thread T2 created by T1 here:
+    #0 0xede725ab in pthread_create ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:245
+    #1 0x8059c36 in nct_new_thread /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/nct.c:414
+    #2 0x8050b52 in posix_new_thread /opt/zephyrproject/zephyr/arch/posix/core/posix_core_nsi.c:48
+    #3 0x805073d in arch_new_thread /opt/zephyrproject/zephyr/arch/posix/core/thread.c:55
+    #4 0x805479b in z_setup_new_thread /opt/zephyrproject/zephyr/kernel/thread.c:934
+    #5 0x8054191 in prepare_multithreading /opt/zephyrproject/zephyr/kernel/init.c:457
+    #6 0x8054191 in z_cstart /opt/zephyrproject/zephyr/kernel/init.c:588
+    #7 0x80589dc in sw_wrapper /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/nce.c:149
+    #8 0xede53cdf in asan_thread_start ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:234
+
+Thread T1 created by T0 here:
+    #0 0xede725ab in pthread_create ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:245
+    #1 0x8058aa3 in nce_boot_cpu /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/nce.c:171
+    #2 0x8050bf9 in posix_boot_cpu /opt/zephyrproject/zephyr/soc/native/inf_clock/soc.c:126
+    #3 0x806065f in nsif_cpu0_boot /opt/zephyrproject/zephyr/boards/native/native_sim/nsi_if.c:24
+    #4 0x805b25e in nsif_cpun_boot /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/nsi_cpun_if.c:16
+    #5 0x805a352 in nsi_cpu_auto_boot /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/nsi_cpu_ctrl.c:38
+    #6 0x805865d in nsi_init /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/main.c:87
+    #7 0x8058690 in main /opt/zephyrproject/zephyr/scripts/native_simulator//common/src/main.c:119
+    #8 0xedadfcc2  (/lib32/libc.so.6+0x24cc2) (BuildId: d479c62b849aa17bd85ca4b50a14b79cc2383953)
+
+==1724==ABORTING

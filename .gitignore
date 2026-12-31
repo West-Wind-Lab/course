@@ -1,0 +1,8 @@
+build/
+build-*/
+.cache/
+__pycache__/
+twister-out*/
+flash.bin
+wifi.conf
+*.key

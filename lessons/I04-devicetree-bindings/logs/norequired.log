@@ -1,0 +1,31 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /home/you/node-workspace/node/app
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/home/you/node-workspace/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /home/you/node-workspace/zephyr/boards/native/native_sim/native_sim.dts
+-- Found devicetree overlay: /home/you/node-workspace/node/app/boards/native_sim.overlay
+devicetree error: 'location' is marked as required in 'properties:' in '/home/you/node-workspace/node/dts/bindings/sensor/westwind,node-sensor.yaml', but does not appear in <Node /node-sensor in /home/you/node-workspace/node/app/boards/native_sim.overlay:2>
+CMake Error at /home/you/node-workspace/zephyr/cmake/modules/dts.cmake:326 (execute_process):
+  execute_process failed command indexes:
+
+    1: "Child return code: 1"
+
+Call Stack (most recent call first):
+  /home/you/node-workspace/zephyr/cmake/modules/dts.cmake:447 (dts_edt_pickle)
+  /home/you/node-workspace/zephyr/cmake/modules/zephyr_default.cmake:119 (dts_init)
+  /home/you/node-workspace/zephyr/cmake/modules/zephyr_default.cmake:119 (cmake_language)
+  /home/you/node-workspace/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)
+  /home/you/node-workspace/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)
+  CMakeLists.txt:2 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+FATAL ERROR: command exited with status 1: /usr/bin/cmake -DWEST_PYTHON=/opt/venv/bin/python3 -DWEST_TOPDIR=/home/you/node-workspace -DWEST_VERSION=1.5.0 -B/home/you/node-workspace/build-norequired -GNinja '-DWEST_PYTHON_PROPERTIES="Python;3;13;5;64;;cpython-313-x86_64-linux-gnu.so;abi3;/usr/lib/python3.13;/opt/venv/lib/python3.13;/opt/venv/lib/python3.13/site-packages;/opt/venv/lib/python3.13/site-packages"' -DBOARD=native_sim -S/home/you/node-workspace/node/app

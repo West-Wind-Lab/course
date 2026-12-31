@@ -1,0 +1,9 @@
+WARNING: Using a test - not safe - entropy source
+*** Booting Zephyr OS build v4.5.0 ***
+my address is 192.0.2.62
+connected to the broker
+the broker is gone: -107
+the broker is gone: -111
+connected to the broker
+
+Stopped at 40.000s

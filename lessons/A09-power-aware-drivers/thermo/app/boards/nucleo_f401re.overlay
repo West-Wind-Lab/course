@@ -1,0 +1,6 @@
+&i2c1 {
+	thermo: thermo@48 {
+		compatible = "westwind,thermo";
+		reg = <0x48>;
+	};
+};

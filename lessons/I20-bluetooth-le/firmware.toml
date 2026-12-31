@@ -1,0 +1,15 @@
+# Builds `python3 tools/build_lesson.py lessons/I20-bluetooth-le` checks: the
+# station and the simulated phone for BabbleSim's nrf52_bsim, and the station
+# for the ESP32. The run over the simulated radio is in capture.sh.
+
+[[build]]
+app = "station"
+board = "nrf52_bsim"
+
+[[build]]
+app = "phone"
+board = "nrf52_bsim"
+
+[[build]]
+app = "station"
+board = "esp32_devkitc/esp32/procpu"

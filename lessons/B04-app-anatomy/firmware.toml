@@ -1,0 +1,12 @@
+# Every build `python3 tools/build_lesson.py lessons/B04-app-anatomy` runs.
+# `expect` lines are checked on native_sim: The video shows them, so they must
+# be what Zephyr prints.
+
+[[build]]
+app = "my_app"
+board = "native_sim"
+expect = ["*** Booting Zephyr OS build v4.5.0 ***", "Board: native_sim/native", "led0 is pin 0"]
+
+[[build]]
+app = "my_app"
+board = "nucleo_f401re"

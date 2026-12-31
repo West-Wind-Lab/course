@@ -1,0 +1,23 @@
+# Lesson B12: one turn every 100 ms, two ways (experiments/timer.conf), and
+# a turn that takes too long (experiments/slow.conf).
+#
+# SPDX-License-Identifier: Apache-2.0
+
+choice PERIODIC_WAY
+	prompt "How the thread waits for its next turn"
+	default PERIODIC_SLEEP
+
+config PERIODIC_SLEEP
+	bool "k_msleep(100) after each turn"
+
+config PERIODIC_TIMER
+	bool "A k_timer with a period of 100 ms"
+
+endchoice
+
+config PERIODIC_WORK_MS
+	int "Milliseconds of work in each turn"
+	default 30
+	range 0 1000
+
+source "Kconfig.zephyr"

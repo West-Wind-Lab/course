@@ -1,0 +1,21 @@
+# Builds `python3 tools/build_lesson.py lessons/I10-memory` checks. The
+# variants of stacks (its CONFIG_LEVELS and the protections) are run by
+# capture.sh, on QEMU's MPS2 AN385.
+
+[[build]]
+app = "blocks"
+board = "native_sim"
+seconds = 2
+expect = ["heap: 9 blocks of 100 bytes", "heap: 200 bytes in one piece: no", "slab: one more, no wait: -12"]
+
+[[build]]
+app = "stacks"
+board = "mps2/an385"
+
+[[build]]
+app = "stacks"
+board = "nucleo_f401re"
+
+[[build]]
+app = "blocks"
+board = "nucleo_f401re"

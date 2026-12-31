@@ -1,0 +1,24 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Running TESTSUITE average
+===================================================================
+START - test_many_readings
+ PASS - test_many_readings in 0.000 seconds
+===================================================================
+START - test_one_reading
+
+    Assertion failed at CMAKE_SOURCE_DIR/src/main.c:13: average_test_one_reading: average_get() not equal to 20000
+
+ FAIL - test_one_reading in 0.000 seconds
+===================================================================
+TESTSUITE average failed.
+
+------ TESTSUITE SUMMARY START ------
+
+SUITE FAIL -  50.00% [average]: pass = 1, fail = 1, skip = 0, total = 2 duration = 0.000 seconds
+ - PASS - [average.test_many_readings] duration = 0.000 seconds
+ - FAIL - [average.test_one_reading] duration = 0.000 seconds
+
+------ TESTSUITE SUMMARY END ------
+
+===================================================================
+PROJECT EXECUTION FAILED

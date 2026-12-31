@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/I14-own-board` checks. The
+# builds that must fail run in capture.sh.
+
+[[build]]
+app = "node/app"
+board = "wind_node"
+name = "app-wind_node"
+args = ["-DEXTRA_ZEPHYR_MODULES=/work/lessons/I14-own-board/node"]
+
+[[build]]
+app = "node/app"
+board = "nucleo_f401re"
+name = "app-nucleo_f401re"
+args = ["-DEXTRA_ZEPHYR_MODULES=/work/lessons/I14-own-board/node"]

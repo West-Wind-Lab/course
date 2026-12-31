@@ -1,0 +1,32 @@
+# Builds `python3 tools/build_lesson.py lessons/I04-devicetree-bindings`
+# checks.
+#
+# tools/build_lesson.py builds in the Docker image's own workspace, so the
+# node module is named on the command line (EXTRA_ZEPHYR_MODULES), as lesson
+# I02 showed; its module.yml adds its dts_root, so the sensor binding is
+# found. The node workspace and the builds that fail on purpose (no required
+# location, a location outside the enum, a misspelled compatible, no dts_root)
+# are made by capture.sh, with their logs in logs/.
+
+# the app reads the sensor node's properties from the native_sim overlay
+[[build]]
+app = "node/app"
+board = "native_sim"
+name = "app-native_sim"
+args = ["-DEXTRA_ZEPHYR_MODULES=/work/lessons/I04-devicetree-bindings/node"]
+seconds = 1
+expect = ["sensor: outdoor (enum index 1), offset -150, always on, 3 readings",
+          "uplink: 24.10 C", "uplink: -0.65 C"]
+
+# the same source, with the Nucleo's overlay (indoor, low power, no offset)
+[[build]]
+app = "node/app"
+board = "nucleo_f401re"
+name = "app-nucleo_f401re"
+args = ["-DEXTRA_ZEPHYR_MODULES=/work/lessons/I04-devicetree-bindings/node"]
+
+[[build]]
+app = "node/app"
+board = "esp32_devkitc/esp32/procpu"
+name = "app-esp32"
+args = ["-DEXTRA_ZEPHYR_MODULES=/work/lessons/I04-devicetree-bindings/node"]

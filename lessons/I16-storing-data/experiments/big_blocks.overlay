@@ -1,0 +1,14 @@
+/* native_sim with the Nucleo's last two flash blocks: 128 KB each */
+/delete-node/ &storage_partition;
+
+&flash0 {
+	erase-block-size = <DT_SIZE_K(128)>;
+	reg = <0x0 DT_SIZE_K(512)>;
+	partitions {
+		storage_partition: partition@40000 {
+			compatible = "zephyr,mapped-partition";
+			label = "storage";
+			reg = <0x40000 DT_SIZE_K(256)>;
+		};
+	};
+};

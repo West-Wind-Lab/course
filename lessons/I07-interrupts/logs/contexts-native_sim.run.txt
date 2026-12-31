@@ -1,0 +1,9 @@
+*** Booting Zephyr OS build v4.5.0 ***
+main           main
+timer          interrupt
+work item      sysworkq
+delayed work   sysworkq
+gpio edge      main
+counter alarm  interrupt
+
+Stopped at 2.000s

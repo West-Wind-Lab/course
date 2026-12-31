@@ -1,0 +1,4 @@
+GET /station.bin HTTP/1.1
+Host: 127.0.0.1:8000
+Authorization: Bearer roof-1234
+

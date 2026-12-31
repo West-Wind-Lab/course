@@ -1,0 +1,20 @@
+WARNING: Using a test - not safe - entropy source
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:02.100,000] <inf> net_dhcpv4: Received: 192.0.2.62
+my address is 192.0.2.62
+[00:00:02.520,000] <inf> net_mqtt: Connect completed
+connected to the broker
+[00:00:12.060,000] <err> net_conn: Not enough connection contexts. Consider increasing CONFIG_NET_MAX_CONN.
+[00:00:12.060,000] <err> net_tcp: net_conn_register(): -2
+[00:00:12.060,000] <err> net_tcp: Cannot allocate a new TCP connection
+[00:00:12.120,000] <err> net_conn: Not enough connection contexts. Consider increasing CONFIG_NET_MAX_CONN.
+[00:00:12.120,000] <err> net_tcp: net_conn_register(): -2
+[00:00:12.120,000] <err> net_tcp: Cannot allocate a new TCP connection
+[00:00:12.180,000] <err> net_conn: Not enough connection contexts. Consider increasing CONFIG_NET_MAX_CONN.
+[00:00:12.180,000] <err> net_tcp: net_conn_register(): -2
+[00:00:12.180,000] <err> net_tcp: Cannot allocate a new TCP connection
+[00:00:12.240,000] <err> net_conn: Not enough connection contexts. Consider increasing CONFIG_NET_MAX_CONN.
+[00:00:12.240,000] <err> net_tcp: net_conn_register(): -2
+[00:00:12.240,000] <err> net_tcp: Cannot allocate a new TCP connection
+
+Stopped at 24.000s

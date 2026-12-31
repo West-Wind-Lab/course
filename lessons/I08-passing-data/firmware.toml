@@ -1,0 +1,32 @@
+# Builds `python3 tools/build_lesson.py lessons/I08-passing-data` checks.
+
+[[build]]
+app = "queue"
+board = "native_sim"
+seconds = 2
+expect = ["no room for 8", "no room for 10", "lost 2 of 10"]
+
+[[build]]
+app = "pipe"
+board = "native_sim"
+seconds = 2
+expect = ["20 ms  16 bytes", " 4 bytes", " 7 bytes", "line: 24.20 C"]
+
+[[build]]
+app = "bus"
+board = "native_sim"
+seconds = 2
+expect = ["listener         1, in main", "listener         4, in an interrupt",
+          "msg subscriber   2"]
+
+[[build]]
+app = "queue"
+board = "nucleo_f401re"
+
+[[build]]
+app = "pipe"
+board = "nucleo_f401re"
+
+[[build]]
+app = "bus"
+board = "nucleo_f401re"

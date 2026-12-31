@@ -1,0 +1,35 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /home/you/node-workspace/node/app
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/home/you/node-workspace/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /home/you/node-workspace/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/you/node-workspace/build-nomod/zephyr/zephyr.dts
+-- Generated pickled edt: /home/you/node-workspace/build-nomod/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/you/node-workspace/build-nomod/zephyr/include/generated/zephyr/devicetree_generated.h
+
+/home/you/node-workspace/node/app/prj.conf:2: warning: attempt to assign the value 'y' to the undefined symbol NODE_PAYLOAD
+
+error: Aborting due to Kconfig warnings
+
+Parsing /home/you/node-workspace/zephyr/Kconfig
+Loaded configuration '/home/you/node-workspace/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/you/node-workspace/node/app/prj.conf'
+CMake Error at /home/you/node-workspace/zephyr/cmake/modules/kconfig.cmake:488 (message):
+  command failed with return code: 1
+Call Stack (most recent call first):
+  /home/you/node-workspace/zephyr/cmake/modules/zephyr_default.cmake:115 (include)
+  /home/you/node-workspace/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)
+  /home/you/node-workspace/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)
+  CMakeLists.txt:2 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+FATAL ERROR: command exited with status 1: /usr/bin/cmake -DWEST_PYTHON=/opt/venv/bin/python3 -DWEST_TOPDIR=/home/you/node-workspace -DWEST_VERSION=1.5.0 -B/home/you/node-workspace/build-nomod -GNinja '-DWEST_PYTHON_PROPERTIES="Python;3;13;5;64;;cpython-313-x86_64-linux-gnu.so;abi3;/usr/lib/python3.13;/opt/venv/lib/python3.13;/opt/venv/lib/python3.13/site-packages;/opt/venv/lib/python3.13/site-packages"' -DBOARD=native_sim -S/home/you/node-workspace/node/app

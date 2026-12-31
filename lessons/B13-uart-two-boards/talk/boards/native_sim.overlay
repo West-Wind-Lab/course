@@ -1,0 +1,13 @@
+/* native_sim: the line to the other program is uart_1, which opens a
+ * Linux pseudo-terminal. The asking program attaches to that terminal
+ * instead (experiments/tty.overlay). The console stays on uart0.
+ */
+/ {
+	aliases {
+		peer = &uart1;
+	};
+};
+
+&uart1 {
+	status = "okay";
+};

@@ -1,0 +1,12 @@
+*** Booting Zephyr OS build v4.5.0 ***
+t_adjust: round 1
+t_adjust: round 2
+t_adjust: round 3
+t_show: round 1
+t_show: round 2
+t_show: round 3
+after one second:
+  idle       
+  main       queued
+
+Stopped at 2.000s

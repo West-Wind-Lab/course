@@ -1,0 +1,8 @@
+config PAUSE_MS
+	int "Pause between the first and the second lock, in ms"
+	default 1
+
+config SAME_ORDER
+	bool "Both threads take the locks in the same order"
+
+source "Kconfig.zephyr"

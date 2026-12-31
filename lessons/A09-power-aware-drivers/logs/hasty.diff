@@ -1,0 +1,8 @@
+@@ -33,7 +33,6 @@
+ 		return i2c_reg_write_byte_dt(&config->bus, REG_CONFIG, 1);
+ 	case PM_DEVICE_ACTION_RESUME:
+ 		err = i2c_reg_write_byte_dt(&config->bus, REG_CONFIG, 0);
+-		k_msleep(MEASURE_MS);
+ 		return err;
+ 	default:
+ 		return -ENOTSUP;

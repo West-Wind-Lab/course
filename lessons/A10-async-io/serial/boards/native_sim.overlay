@@ -1,0 +1,11 @@
+/ {
+	aliases {
+		wind = &wind_uart;
+	};
+
+	wind_uart: uart-emul {
+		compatible = "zephyr,uart-emul";
+		current-speed = <115200>;
+		status = "okay";
+	};
+};

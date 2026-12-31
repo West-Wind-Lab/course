@@ -1,0 +1,16 @@
+~/my_app$ : > prj.conf
+~/my_app$ rm boards/nucleo_f401re.conf
+~/my_app$ west build -p -b nucleo_f401re --cmake-only > /dev/null
+Loading Zephyr default modules (Zephyr base).
+~/my_app$ grep -n 'CONFIG_GPIO is\|CONFIG_FPU is' build/zephyr/.config
+57:# CONFIG_FPU is not set
+58:# CONFIG_GPIO is not set
+~/my_app$ west build -p -b native_sim --cmake-only > /dev/null
+Loading Zephyr default modules (Zephyr base).
+~/my_app$ grep -n 'CONFIG_GPIO is' build/zephyr/.config
+45:# CONFIG_GPIO is not set
+~/my_app$ rm prj.conf
+~/my_app$ west build -p -b native_sim --cmake-only 2>&1 | grep -A2 'CMake Error'
+CMake Error at /opt/zephyrproject/zephyr/cmake/modules/extensions.cmake:3824 (message):
+  No prj.conf file(s) was found in the /home/user/my_app folder(s), please
+  read the Zephyr documentation on application development.

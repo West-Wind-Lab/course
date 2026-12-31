@@ -1,0 +1,10 @@
+tests:
+  station.wire:
+    harness: ztest
+    harness_config:
+      fixture: gpio_loopback
+    platform_allow:
+      - nucleo_f401re
+      - esp32_devkitc/esp32/procpu/qemu
+    integration_platforms:
+      - nucleo_f401re

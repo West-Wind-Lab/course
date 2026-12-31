@@ -1,0 +1,78 @@
+# Lesson B13: the programs `python3 tools/build_lesson.py
+# lessons/B13-uart-two-boards` builds. The native_sim builds of the asking end
+# run with an answering build as their peer (pair.sh: two programs joined by a
+# pseudo-terminal) and both must print their `expect` lines.
+
+[[build]]
+name = "talk-ask-nucleo_f401re"
+app = "talk"
+board = "nucleo_f401re"
+args = ["-DEXTRA_CONF_FILE=../experiments/ask.conf;../experiments/irq.conf"]
+
+[[build]]
+name = "talk-answer-esp32"
+app = "talk"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+name = "talk-answer-irq-esp32"
+app = "talk"
+board = "esp32_devkitc/esp32/procpu"
+args = ["-DEXTRA_CONF_FILE=../experiments/irq.conf"]
+
+[[build]]
+name = "talk-answer-native_sim"
+app = "talk"
+board = "native_sim"
+
+[[build]]
+name = "talk-answer-irq-native_sim"
+app = "talk"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/irq.conf"]
+
+[[build]]
+name = "talk-answer-slow-native_sim"
+app = "talk"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/slow.conf"]
+
+[[build]]
+name = "talk-ask-native_sim"
+app = "talk"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/ask.conf;../experiments/irq.conf",
+        "-DEXTRA_DTC_OVERLAY_FILE=../experiments/tty.overlay"]
+peer = "talk-answer-native_sim"
+expect = ["<inf> app: got \"pong 5\" after"]
+peer_expect = ["<inf> app: got \"ping 5\"", "empty polls"]
+
+[[build]]
+name = "talk-ask-irq-native_sim"
+app = "talk"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/ask.conf;../experiments/irq.conf",
+        "-DEXTRA_DTC_OVERLAY_FILE=../experiments/tty.overlay"]
+peer = "talk-answer-irq-native_sim"
+expect = ["<inf> app: got \"pong 5\" after"]
+peer_expect = ["<inf> app: got \"ping 5\""]
+
+[[build]]
+name = "talk-ask-burst-native_sim"
+app = "talk"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/ask.conf;../experiments/irq.conf;../experiments/burst.conf",
+        "-DEXTRA_DTC_OVERLAY_FILE=../experiments/tty.overlay"]
+peer = "talk-answer-native_sim"
+expect = ["<inf> app: got \"pong 5\""]
+peer_expect = ["<inf> app: 0 empty polls"]
+
+[[build]]
+name = "talk-ask-burst-slow-native_sim"
+app = "talk"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/ask.conf;../experiments/irq.conf;../experiments/burst.conf",
+        "-DEXTRA_DTC_OVERLAY_FILE=../experiments/tty.overlay"]
+peer = "talk-answer-slow-native_sim"
+expect = ["<inf> app: got \"pong 3\""]
+peer_expect = ["<wrn> app: 2 lines dropped: the queue was full"]

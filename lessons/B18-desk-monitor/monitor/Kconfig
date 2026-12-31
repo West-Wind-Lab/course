@@ -1,0 +1,24 @@
+# Lesson B18: the desk monitor's options (see prj.conf and ../experiments/).
+
+config MONITOR_PERIOD_MS
+	int "Time between readings, in milliseconds"
+	default 1000
+
+config MONITOR_ALARM_MILLI
+	int "Alarm above this temperature, in thousandths of a degree"
+	default 26000
+
+config MONITOR_HYSTERESIS_MILLI
+	int "The alarm ends this far below it, in thousandths of a degree"
+	default 1000
+
+config MONITOR_STAND_IN
+	bool "A warm afternoon and a finger, for native_sim"
+	default y
+	depends on EMUL && GPIO_EMUL
+	help
+	  native_sim has no room and no finger: src/stand_in.c sets the
+	  emulated sensor's temperature, src/finger_sim.c presses the emulated
+	  button.
+
+source "Kconfig.zephyr"

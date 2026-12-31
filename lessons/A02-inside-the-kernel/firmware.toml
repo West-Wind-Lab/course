@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/A02-inside-the-kernel` checks.
+# The debugger's session is in capture.sh.
+
+[[build]]
+app = "two"
+board = "mps2/an385"
+
+[[build]]
+app = "two"
+board = "nucleo_f401re"
+
+[[build]]
+app = "two"
+board = "esp32_devkitc/esp32/procpu"

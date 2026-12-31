@@ -1,0 +1,15 @@
+/* A BME280 breakout on the Arduino header's I2C pins: SCL on D15 (PB8),
+ * SDA on D14 (PB9). Address 0x76 with the chip's SDO pin to ground; many
+ * breakouts tie it high instead: then 0x77 (i2c scan tells). */
+/ {
+	aliases {
+		ambient = &bme280;
+	};
+};
+
+&arduino_i2c {
+	bme280: bme280@76 {
+		compatible = "bosch,bme280";
+		reg = <0x76>;
+	};
+};

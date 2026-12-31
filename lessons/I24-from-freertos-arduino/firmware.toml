@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/I24-from-freertos-arduino`
+# checks. The runs are in capture.sh.
+
+[[build]]
+app = "tasks"
+board = "mps2/an385"
+
+[[build]]
+app = "tasks"
+board = "nucleo_f401re"
+
+[[build]]
+app = "blink"
+board = "nucleo_f401re"

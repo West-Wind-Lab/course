@@ -1,0 +1,30 @@
+/* An ILI9341 display (320 x 240) on the ESP32 DevKitC. Its SPI wires are
+ * the board's own: clock 18, data out 23, chip select 5.
+ */
+#include <zephyr/dt-bindings/display/panel.h>
+
+/ {
+	chosen {
+		zephyr,display = &screen;
+	};
+
+	wires {
+		compatible = "zephyr,mipi-dbi-spi";
+		spi-dev = <&spi3>;
+		dc-gpios = <&gpio0 21 GPIO_ACTIVE_HIGH>;
+		reset-gpios = <&gpio0 22 GPIO_ACTIVE_LOW>;
+		write-only;
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		screen: display@0 {
+			compatible = "ilitek,ili9341";
+			reg = <0>;
+			mipi-max-frequency = <20000000>;
+			width = <240>;
+			height = <320>;
+			rotation = <270>;
+			pixel-format = <PANEL_PIXEL_FORMAT_RGB_565X>;
+		};
+	};
+};

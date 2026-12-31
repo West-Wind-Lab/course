@@ -1,0 +1,9 @@
+# Lesson B11: a mutex (the default) or a semaphore as the lock
+# (experiments/semaphore_lock.conf).
+#
+# SPDX-License-Identifier: Apache-2.0
+
+config INVERSION_SEMAPHORE
+	bool "Use a semaphore as the lock instead of a mutex"
+
+source "Kconfig.zephyr"

@@ -1,0 +1,64 @@
+# Builds `python3 tools/build_lesson.py lessons/B15-pwm-adc-dimmer` checks.
+
+# native_sim: the stand-in turns the emulated knob once a second, the
+# pretend LED logs what the fake PWM driver gets
+[[build]]
+app = "dimmer"
+board = "native_sim"
+seconds = 6
+expect = ["LED period 1000000 ns", "knob: 12 bits, full at 3300 mV",
+          "channel 0: period 1000 cycles, pulse 0", "knob 1023, 824 mV: pulse 249696 ns, 24%",
+          "channel 0: period 1000 cycles, pulse 999", "knob 4095, 3299 mV: pulse 999696 ns, 99%"]
+
+# the fade, the LED alone: four steps of half a second
+[[build]]
+app = "dimmer"
+board = "native_sim"
+name = "dimmer-fade-native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/fade.conf"]
+seconds = 3
+expect = ["period 1000 cycles, pulse 250", "period 1000 cycles, pulse 500",
+          "period 1000 cycles, pulse 1000"]
+
+# the shell: the counter's frequency, the knob by hand, the LED by hand
+[[build]]
+app = "dimmer"
+board = "native_sim"
+name = "dimmer-shell-native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/shell.conf;../experiments/sim-shell.conf"]
+input = ["pwm frequency pwm 0", "adc_emul adc mv 0 1650", "pwm usec pwm 0 1000 250"]
+expect = ["Frequency: 1000000 Hz", "knob 2047, 1649 mV: pulse 499696 ns, 49%",
+          "period 1000 cycles, pulse 250"]
+
+# the boards: a potentiometer and an LED; the dimmer, the fade, the shell
+[[build]]
+app = "dimmer"
+board = "nucleo_f401re"
+
+[[build]]
+app = "dimmer"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "dimmer"
+board = "nucleo_f401re"
+name = "dimmer-fade-nucleo_f401re"
+args = ["-DEXTRA_CONF_FILE=../experiments/fade.conf"]
+
+[[build]]
+app = "dimmer"
+board = "esp32_devkitc/esp32/procpu"
+name = "dimmer-fade-esp32_devkitc_esp32_procpu"
+args = ["-DEXTRA_CONF_FILE=../experiments/fade.conf"]
+
+[[build]]
+app = "dimmer"
+board = "nucleo_f401re"
+name = "dimmer-shell-nucleo_f401re"
+args = ["-DEXTRA_CONF_FILE=../experiments/shell.conf"]
+
+[[build]]
+app = "dimmer"
+board = "esp32_devkitc/esp32/procpu"
+name = "dimmer-shell-esp32_devkitc_esp32_procpu"
+args = ["-DEXTRA_CONF_FILE=../experiments/shell.conf"]

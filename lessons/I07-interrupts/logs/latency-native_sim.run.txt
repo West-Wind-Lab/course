@@ -1,0 +1,5 @@
+*** Booting Zephyr OS build v4.5.0 ***
+busy thread            callback after 6.0 ms
+busy, interrupts off   callback after 12.0 ms
+
+Stopped at 2.000s

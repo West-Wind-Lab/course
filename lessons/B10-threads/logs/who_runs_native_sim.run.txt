@@ -1,0 +1,12 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: main: start, then return
+[00:00:00.000,000] <inf> app: b: start
+[00:00:00.010,000] <inf> app: b: sleep for 30 ms
+[00:00:00.010,000] <inf> app: c: start
+[00:00:00.030,000] <inf> app: c: done
+[00:00:00.030,000] <inf> app: a: start
+[00:00:00.050,000] <inf> app: b: awake
+[00:00:00.060,000] <inf> app: b: done
+[00:00:00.090,000] <inf> app: a: done
+
+Stopped at 0.500s

@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: Apache-2.0
+config NODE_PERIOD_MS
+	int "Time between two readings, in milliseconds"
+	default 1000
+
+source "Kconfig.zephyr"

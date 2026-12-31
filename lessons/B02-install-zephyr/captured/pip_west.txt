@@ -1,0 +1,36 @@
+Collecting west
+  Downloading west-1.5.0-py3-none-any.whl.metadata (19 kB)
+Collecting colorama (from west)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting PyYAML>=5.1 (from west)
+  Downloading pyyaml-6.0.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+Collecting pykwalify (from west)
+  Downloading pykwalify-1.8.0-py2.py3-none-any.whl.metadata (5.3 kB)
+Collecting packaging (from west)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting docopt>=0.6.2 (from pykwalify->west)
+  Downloading docopt-0.6.2.tar.gz (25 kB)
+  Installing build dependencies ... - \ done
+  Getting requirements to build wheel ... - done
+  Preparing metadata (pyproject.toml) ... - done
+Collecting python-dateutil>=2.8.0 (from pykwalify->west)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting ruamel.yaml>=0.16.0 (from pykwalify->west)
+  Downloading ruamel_yaml-0.19.1-py3-none-any.whl.metadata (16 kB)
+Collecting tzdata (from python-dateutil>=2.8.0->pykwalify->west)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading west-1.5.0-py3-none-any.whl (106 kB)
+Downloading pyyaml-6.0.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (820 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pykwalify-1.8.0-py2.py3-none-any.whl (24 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading ruamel_yaml-0.19.1-py3-none-any.whl (118 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Building wheels for collected packages: docopt
+  Building wheel for docopt (pyproject.toml) ... - done
+  Created wheel for docopt: filename=docopt-0.6.2-py2.py3-none-any.whl size=13781 sha256=aa7077d897b8312a1498d7bb4a950a81a1b44a3382b3f5a503cdb67ff000f285
+  Stored in directory: /home/user/.cache/pip/wheels/79/6f/5f/26c3d1a144117ef52122d67c32b9f3c297c3dec4fea00a31ac
+Successfully built docopt
+Installing collected packages: docopt, tzdata, ruamel.yaml, PyYAML, packaging, colorama, python-dateutil, pykwalify, west
+Successfully installed PyYAML-6.0.5 colorama-0.4.6 docopt-0.6.2 packaging-26.4 pykwalify-1.8.0 python-dateutil-4.0.0 ruamel.yaml-0.19.1 tzdata-2026.6 west-1.5.0

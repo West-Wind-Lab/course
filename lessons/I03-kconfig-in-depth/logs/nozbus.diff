@@ -1,0 +1,9 @@
+diff --git a/app/prj.conf b/app/prj.conf
+index 7e0b2c7..252181c 100644
+--- a/app/prj.conf
++++ b/app/prj.conf
+@@ -1,4 +1,3 @@
+ # payload() and the uplink come from the node module, not from this app
+ CONFIG_NODE_PAYLOAD=y
+-CONFIG_ZBUS=y
+ CONFIG_NODE_UPLINK=y

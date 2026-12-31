@@ -1,0 +1,27 @@
+description: |
+  The temperature sensor of the West Wind Lab sensor node. On a board
+  without it, the readings property stands in for it.
+
+compatible: "westwind,node-sensor"
+
+properties:
+  location:
+    type: string
+    required: true
+    enum:
+      - "indoor"
+      - "outdoor"
+    description: Where the sensor is mounted.
+
+  offset-milli:
+    type: int
+    default: 0
+    description: Calibration added to every reading, in thousandths of a degree.
+
+  low-power:
+    type: boolean
+    description: The sensor sleeps between readings.
+
+  readings:
+    type: array
+    description: Stand-in readings, in thousandths of a degree.

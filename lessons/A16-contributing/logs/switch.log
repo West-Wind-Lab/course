@@ -1,0 +1,4 @@
+$ git switch -c appcpu-data origin/v4.5-branch
+Previous HEAD position was 41d10b597 release: Zephyr 4.5.0
+Switched to a new branch 'appcpu-data'
+branch 'appcpu-data' set up to track 'origin/v4.5-branch'.

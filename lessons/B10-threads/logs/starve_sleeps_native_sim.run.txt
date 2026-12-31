@@ -1,0 +1,15 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.100,000] <inf> app: busy: job 1 done
+[00:00:00.100,000] <inf> app: quiet: hello
+[00:00:00.220,000] <inf> app: busy: job 2 done
+[00:00:00.340,000] <inf> app: busy: job 3 done
+[00:00:00.340,000] <inf> app: quiet: hello
+[00:00:00.460,000] <inf> app: busy: job 4 done
+[00:00:00.580,000] <inf> app: busy: job 5 done
+[00:00:00.580,000] <inf> app: quiet: hello
+[00:00:00.700,000] <inf> app: busy: job 6 done
+[00:00:00.820,000] <inf> app: busy: job 7 done
+[00:00:00.820,000] <inf> app: quiet: hello
+[00:00:00.940,000] <inf> app: busy: job 8 done
+
+Stopped at 1.050s

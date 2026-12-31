@@ -1,0 +1,15 @@
+/* The same state as the STM32F4 has in Zephyr. */
+/ {
+	power-states {
+		stop: stop {
+			compatible = "zephyr,power-state";
+			power-state-name = "suspend-to-idle";
+			min-residency-us = <400>;
+			exit-latency-us = <300>;
+		};
+	};
+};
+
+&cpu0 {
+	cpu-power-states = <&stop>;
+};

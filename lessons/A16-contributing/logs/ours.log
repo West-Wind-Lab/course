@@ -1,0 +1,7 @@
+$ ./scripts/ci/check_compliance.py -c HEAD~1.. -m Gitlint -m Checkpatch -m GitDiffCheck -o /tmp/r.xml
+Running 3 checks using 3 parallel workers
+Completed GitDiffCheck                   tests in /tmp/ws/zephyr
+Completed Checkpatch                     tests in /tmp/ws/zephyr
+Completed Gitlint                        tests in /tmp/ws/zephyr
+
+Complete results in /tmp/r.xml

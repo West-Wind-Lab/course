@@ -1,0 +1,3 @@
+PA0   adc1 (pinctrl default: adc1_in0_pa0, analog)  |  /soc/power@40007000/wakeup-controller/wkup@1 (wkup-gpios)
+PA5   spi1 (pinctrl default: spi1_sck_pa5, AF5)  |  pwm2 (pinctrl default: tim2_ch1_pa5, AF1)  |  green_led_2 (gpios)
+PB6   usart1 (pinctrl default: usart1_tx_pb6, AF7)  |  spi1 (cs-gpios)

@@ -1,0 +1,20 @@
+# Lesson B11: how the two threads protect the counter (experiments/*.conf).
+#
+# SPDX-License-Identifier: Apache-2.0
+
+choice RACE_FIX
+	prompt "Protection of the shared counter"
+	default RACE_NONE
+
+config RACE_NONE
+	bool "None: read, work, write"
+
+config RACE_MUTEX
+	bool "A mutex around read, work, write"
+
+config RACE_ATOMIC
+	bool "An atomic counter, atomic_inc()"
+
+endchoice
+
+source "Kconfig.zephyr"

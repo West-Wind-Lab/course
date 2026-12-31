@@ -1,0 +1,14 @@
+/* An ADT7420 temperature sensor at address 0x48 on native_sim's emulated
+ * I2C bus. With CONFIG_EMUL, Zephyr puts an emulated chip there too. */
+/ {
+	aliases {
+		ambient = &adt7420;
+	};
+};
+
+&i2c0 {
+	adt7420: adt7420@48 {
+		compatible = "adi,adt7420";
+		reg = <0x48>;
+	};
+};

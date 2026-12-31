@@ -1,0 +1,5 @@
+gpios = < &arduino_header 0x13 0x0 >;
+< 0x13 0x0 &gpioa 0x5 0x0 >,
+Memory region         Used Size  Region Size  %age Used
+FLASH:       18044 B       512 KB      3.44%
+RAM:        4608 B        96 KB      4.69%

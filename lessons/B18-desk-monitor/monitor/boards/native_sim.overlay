@@ -1,0 +1,43 @@
+/*
+ * Lesson B18 on native_sim: B14's emulated ADT7420 as the sensor, the
+ * board's own led0 as the status LED, and on the emulated GPIO controller
+ * an alarm LED (pin 2) and B08's button (pin 1). src/stand_in.c and
+ * src/finger_sim.c play the room and the finger.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+#include <zephyr/dt-bindings/input/input-event-codes.h>
+
+/ {
+	aliases {
+		ambient = &adt7420;
+		status-led = &led0;
+		alarm-led = &sim_alarm_led;
+		sw0 = &sim_button;
+	};
+
+	buttons {
+		compatible = "gpio-keys";
+
+		sim_button: button_0 {
+			gpios = <&gpio0 1 GPIO_ACTIVE_HIGH>;
+			label = "Emulated button";
+			zephyr,code = <INPUT_KEY_0>;
+		};
+	};
+};
+
+&leds {
+	sim_alarm_led: led_1 {
+		gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+		label = "Alarm LED";
+	};
+};
+
+&i2c0 {
+	adt7420: adt7420@48 {
+		compatible = "adi,adt7420";
+		reg = <0x48>;
+	};
+};

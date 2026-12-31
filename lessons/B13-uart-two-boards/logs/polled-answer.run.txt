@@ -1,0 +1,20 @@
+uart connected to pseudotty: /dev/pts/1
+uart_1 connected to pseudotty: /dev/pts/2
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.060,000] <inf> app: 3 empty polls
+[00:00:00.060,000] <inf> app: got "ping 1"
+[00:00:00.060,000] <inf> app: sent "pong 1"
+[00:00:00.300,000] <inf> app: 12 empty polls
+[00:00:00.300,000] <inf> app: got "ping 2"
+[00:00:00.300,000] <inf> app: sent "pong 2"
+[00:00:00.540,000] <inf> app: 12 empty polls
+[00:00:00.540,000] <inf> app: got "ping 3"
+[00:00:00.540,000] <inf> app: sent "pong 3"
+[00:00:00.780,000] <inf> app: 12 empty polls
+[00:00:00.780,000] <inf> app: got "ping 4"
+[00:00:00.780,000] <inf> app: sent "pong 4"
+[00:00:01.020,000] <inf> app: 12 empty polls
+[00:00:01.020,000] <inf> app: got "ping 5"
+[00:00:01.020,000] <inf> app: sent "pong 5"
+
+Stopped at 2.500s

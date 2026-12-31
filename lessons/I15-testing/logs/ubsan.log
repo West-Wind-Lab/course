@@ -1,0 +1,26 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Running TESTSUITE average
+===================================================================
+START - test_many_readings
+/work/videos/33-testing/code/experiments/average_second.c:10:6: runtime error: index 4 out of bounds for type 'int32_t [4]'
+/work/videos/33-testing/code/experiments/average_second.c:10:13: runtime error: store to address 0x0806d21c with insufficient space for an object of type 'int32_t'
+0x0806d21c: note: pointer points here
+  20 4e 00 00 00 00 00 00  00 00 00 00 00 00 00 00  00 00 00 00 01 00 00 00  00 00 00 00 01 00 00 00
+              ^ 
+ PASS - test_many_readings in 0.000 seconds
+===================================================================
+START - test_one_reading
+ PASS - test_one_reading in 0.000 seconds
+===================================================================
+TESTSUITE average succeeded
+
+------ TESTSUITE SUMMARY START ------
+
+SUITE PASS - 100.00% [average]: pass = 2, fail = 0, skip = 0, total = 2 duration = 0.000 seconds
+ - PASS - [average.test_many_readings] duration = 0.000 seconds
+ - PASS - [average.test_one_reading] duration = 0.000 seconds
+
+------ TESTSUITE SUMMARY END ------
+
+===================================================================
+PROJECT EXECUTION SUCCESSFUL

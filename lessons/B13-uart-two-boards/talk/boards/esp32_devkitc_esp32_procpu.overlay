@@ -1,0 +1,16 @@
+/* ESP32-DevKitC: the line to the other board is UART2, on GPIO17 (TX)
+ * and GPIO16 (RX) as the board file sets them; it is off until this
+ * overlay turns it on. The console stays on UART0, the USB serial port.
+ * (On a board with a WROVER module GPIO16 and GPIO17 belong to the
+ * PSRAM: pick two other pins.)
+ */
+/ {
+	aliases {
+		peer = &uart2;
+	};
+};
+
+&uart2 {
+	current-speed = <115200>;
+	status = "okay";
+};

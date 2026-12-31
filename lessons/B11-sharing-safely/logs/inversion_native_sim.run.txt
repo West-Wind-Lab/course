@@ -1,0 +1,12 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: low: has the lock
+[00:00:00.020,000] <inf> app: high: wants the lock
+[00:00:00.025,000] <inf> app: low: still working, priority 5
+[00:00:00.060,000] <inf> app: low: gives the lock back, priority 5
+[00:00:00.060,000] <inf> app: high: has the lock, after 40 ms
+[00:00:00.070,000] <inf> app: high: done
+[00:00:00.070,000] <inf> app: medium: start, needs no lock
+[00:00:00.170,000] <inf> app: medium: done
+[00:00:00.170,000] <inf> app: low: done, priority 9
+
+Stopped at 0.300s

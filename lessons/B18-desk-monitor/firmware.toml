@@ -1,0 +1,32 @@
+# Builds `python3 tools/build_lesson.py lessons/B18-desk-monitor` checks.
+#
+# The qemu_cortex_m3 build the video shows failing on purpose is NOT listed
+# here (tools/build_lesson.py must pass): capture.sh makes it, with its log in
+# logs/ (README.md).
+
+# the desk monitor on native_sim: the afternoon, the two presses, the alarm
+[[build]]
+app = "monitor"
+board = "native_sim"
+seconds = 14
+expect = ["desk monitor on native_sim/native", "reading 1: 24.00 C",
+          "4 readings: lowest 24.00, highest 25.50 C", "too warm: alarm LED on",
+          "8 readings: lowest 25.25, highest 27.00 C", "cool again: alarm LED off"]
+
+[[build]]
+app = "monitor"
+board = "nucleo_f401re"
+
+[[build]]
+app = "monitor"
+board = "esp32_devkitc/esp32/procpu"
+
+# no hysteresis: the wobble on the way down switches the alarm three times
+[[build]]
+app = "monitor"
+board = "native_sim"
+name = "monitor-no_hysteresis-native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/no_hysteresis.conf"]
+seconds = 14
+expect = ["reading 9: 25.75 C", "reading 10: 26.25 C", "reading 11: 25.50 C",
+          "cool again: alarm LED off"]

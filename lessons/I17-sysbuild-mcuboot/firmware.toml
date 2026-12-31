@@ -1,0 +1,13 @@
+# Builds `python3 tools/build_lesson.py lessons/I17-sysbuild-mcuboot` checks:
+# the station with MCUboot for both boards. The updates on the emulated ESP32
+# are in capture.sh.
+
+[[build]]
+app = "station"
+board = "nucleo_f401re"
+sysbuild = true
+
+[[build]]
+app = "station"
+board = "esp32_devkitc/esp32/procpu"
+sysbuild = true

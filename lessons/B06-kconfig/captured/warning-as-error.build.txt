@@ -1,0 +1,42 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /work/videos/06-kconfig/code/switches
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /opt/zephyrproject/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /work/build/b06/werr/zephyr/zephyr.dts
+-- Generated pickled edt: /work/build/b06/werr/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /work/build/b06/werr/zephyr/include/generated/zephyr/devicetree_generated.h
+
+warning: THREAD_ANALYZER (defined at subsys/debug/thread_analyzer/Kconfig:6) was assigned the value
+'y' but got the value 'n'. Check these unsatisfied dependencies: (!ARCH_POSIX) (=n). See
+http://docs.zephyrproject.org/latest/kconfig.html#CONFIG_THREAD_ANALYZER and/or look up
+THREAD_ANALYZER in the menuconfig/guiconfig interface. The Application Development Primer, Setting
+Configuration Values, and Kconfig - Tips and Best Practices sections of the manual might be helpful
+too.
+
+Parsing /opt/zephyrproject/zephyr/Kconfig
+Loaded configuration '/opt/zephyrproject/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/work/videos/06-kconfig/code/switches/prj.conf'
+Merged configuration '/work/videos/06-kconfig/code/switches/debug.conf'
+
+error: Aborting due to Kconfig warnings (--warning-as-error)
+
+CMake Error at /opt/zephyrproject/zephyr/cmake/modules/kconfig.cmake:488 (message):
+  command failed with return code: 1
+Call Stack (most recent call first):
+  /opt/zephyrproject/zephyr/cmake/modules/zephyr_default.cmake:115 (include)
+  /opt/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:57 (include)
+  /opt/zephyrproject/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:83 (include_boilerplate)
+  CMakeLists.txt:4 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+FATAL ERROR: command exited with status 1: /usr/bin/cmake -DWEST_PYTHON=/opt/venv/bin/python3 -DWEST_TOPDIR=/opt/zephyrproject -DWEST_VERSION=1.5.0 -B/work/build/b06/werr -GNinja '-DWEST_PYTHON_PROPERTIES="Python;3;13;5;64;;cpython-313-x86_64-linux-gnu.so;abi3;/usr/lib/python3.13;/opt/venv/lib/python3.13;/opt/venv/lib/python3.13/site-packages;/opt/venv/lib/python3.13/site-packages"' -DBOARD=native_sim -DEXTRA_CONF_FILE=debug.conf -DKCONFIG_WARNING_AS_ERROR=y -S/work/videos/06-kconfig/code/switches

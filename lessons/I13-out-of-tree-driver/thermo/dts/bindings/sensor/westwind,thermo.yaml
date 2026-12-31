@@ -1,0 +1,5 @@
+description: A small thermometer on the I2C bus.
+
+compatible: "westwind,thermo"
+
+include: [sensor-device.yaml, i2c-device.yaml]

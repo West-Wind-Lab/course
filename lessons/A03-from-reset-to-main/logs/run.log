@@ -1,0 +1,8 @@
+before the kernel
+after the kernel, in main
+application
+*** Booting Zephyr OS build v4.5.0 ***
+main: 4 calls before me
+lucky: 7
+light: green, pin 6
+light: red, pin 5

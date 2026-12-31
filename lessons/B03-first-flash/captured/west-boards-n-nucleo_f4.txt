@@ -1,0 +1,9 @@
+nucleo_f429zi
+nucleo_f401re
+nucleo_f446ze
+nucleo_f439zi
+nucleo_f412zg
+nucleo_f411re
+nucleo_f410rb
+nucleo_f413zh
+nucleo_f446re

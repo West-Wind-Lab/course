@@ -1,0 +1,5 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Ready on native_sim/native: press the button
+Button released
+
+Stopped at 3.000s

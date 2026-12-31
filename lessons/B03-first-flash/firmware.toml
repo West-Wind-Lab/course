@@ -1,0 +1,18 @@
+# Every build `python3 tools/build_lesson.py lessons/B03-first-flash` runs.
+# `expect` lines are checked on native_sim: the video shows them as what
+# blinky prints, so they must be what Zephyr prints.
+
+[[build]]
+app = "blinky"
+board = "nucleo_f401re"
+
+# No args: Zephyr finds blinky/boards/esp32_devkitc_esp32_procpu.overlay by
+# its name, which is the board target with / turned into _.
+[[build]]
+app = "blinky"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "blinky"
+board = "native_sim"
+expect = ["*** Booting Zephyr OS build v4.5.0 ***", "LED state: OFF", "LED state: ON"]

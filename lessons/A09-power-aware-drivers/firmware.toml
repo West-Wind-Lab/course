@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/A09-power-aware-drivers`
+# checks. The other builds are in capture.sh.
+
+[[build]]
+app = "thermo/app"
+board = "native_sim"
+name = "app-native_sim"
+seconds = 3
+expect = ["20.500 C"]
+
+[[build]]
+app = "thermo/app"
+board = "nucleo_f401re"
+name = "app-nucleo_f401re"

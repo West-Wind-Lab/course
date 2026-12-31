@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/A05-user-mode-mpu` checks. The
+# build with user.conf is in capture.sh.
+
+[[build]]
+app = "house"
+board = "mps2/an385"
+
+[[build]]
+app = "house"
+board = "nucleo_f401re"
+
+[[build]]
+app = "house"
+board = "esp32_devkitc/esp32/procpu"

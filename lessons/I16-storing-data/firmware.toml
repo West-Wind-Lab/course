@@ -1,0 +1,16 @@
+# Builds `python3 tools/build_lesson.py lessons/I16-storing-data` checks. The
+# runs on one flash file, and the build that must fail, are in capture.sh.
+
+[[build]]
+app = "station"
+board = "native_sim"
+expect = ["saved -300: ok"]
+run_args = ["--flash_in_ram"]
+
+[[build]]
+app = "station"
+board = "nucleo_f401re"
+
+[[build]]
+app = "station"
+board = "esp32_devkitc/esp32/procpu"

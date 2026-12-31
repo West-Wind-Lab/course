@@ -1,0 +1,10 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: LED period 1000000 ns
+[00:00:00.000,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 0
+[00:00:00.510,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 250
+[00:00:01.020,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 500
+[00:00:01.530,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 750
+[00:00:02.040,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 1000
+[00:00:02.550,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 0
+
+Stopped at 3.000s

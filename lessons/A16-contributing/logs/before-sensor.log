@@ -1,0 +1,3 @@
+*** Booting Zephyr OS build v4.5.1-82-g798f065e9f43 ***
+[00:00:00.207,000] <err> zbus_proxy_agent: Channel 'interval_chan' is not a shadow channel for proxy agent 'other_core'
+[00:00:00.207,000] <wrn> zbus_proxy_agent_ipc: Proxy agent receive callback failed for channel 'interval_chan': -22

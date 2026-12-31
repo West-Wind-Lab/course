@@ -1,0 +1,25 @@
+# Builds `python3 tools/build_lesson.py lessons/I07-interrupts` checks.
+# nesting raises interrupts of an Arm Cortex-M's own controller, so it runs
+# only there: capture.sh runs it on QEMU.
+
+[[build]]
+app = "contexts"
+board = "native_sim"
+seconds = 2
+expect = ["timer          interrupt", "work item      sysworkq",
+          "delayed work   sysworkq", "gpio edge      main", "counter alarm  interrupt"]
+
+[[build]]
+app = "latency"
+board = "native_sim"
+seconds = 2
+expect = ["busy thread            callback after 6.0 ms",
+          "busy, interrupts off   callback after 12.0 ms"]
+
+[[build]]
+app = "nesting"
+board = "nucleo_f401re"
+
+[[build]]
+app = "latency"
+board = "nucleo_f401re"

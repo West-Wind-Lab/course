@@ -1,0 +1,21 @@
+# The node project's manifest: this repository is the manifest repository
+# (west's T2 layout). It pins Zephyr to a release and takes from Zephyr's
+# own manifest only the modules the node needs.
+manifest:
+  remotes:
+    - name: zephyrproject-rtos
+      url-base: https://github.com/zephyrproject-rtos
+
+  projects:
+    - name: zephyr
+      remote: zephyrproject-rtos
+      revision: v4.5.0
+      import:
+        name-allowlist:
+          - cmsis_6
+          - hal_stm32
+          - hal_espressif
+          - picolibc
+
+  self:
+    path: node

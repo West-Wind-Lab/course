@@ -1,0 +1,5 @@
+=== Initializing in /home/you/teammate
+--- Cloning manifest repository from file:///home/you/server/node.git, rev. main
+Cloning into '/home/you/teammate/.west/manifest-tmp'...
+--- setting manifest.path to node
+=== Initialized. Now run "west update" inside /home/you/teammate.

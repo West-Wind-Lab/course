@@ -1,0 +1,4 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:05.007,000] <err> zbus_proxy_agent_ipc: IPC endpoint other_core_ipc_ept failed to bind within 5000 ms: -11
+[00:00:05.007,000] <err> ipc_service: Invalid backend configuration
+[00:00:05.007,000] <err> zbus_proxy_agent: Failed to initialize backend for proxy agent other_core: -11

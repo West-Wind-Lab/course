@@ -1,0 +1,17 @@
+description: A mailbox that waits a moment when the one behind it is busy
+
+compatible: "westwind,patient-mbox"
+
+include: [base.yaml, mailbox-controller.yaml]
+
+properties:
+  behind:
+    type: phandle
+    required: true
+    description: the mailbox that does the work
+
+  "#mbox-cells":
+    const: 1
+
+mbox-cells:
+  - channel

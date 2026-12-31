@@ -1,0 +1,15 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: LED period 1000000 ns
+[00:00:00.000,000] <inf> app: knob: 12 bits, full at 3300 mV
+[00:00:00.000,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 0
+[00:00:00.000,000] <inf> app: knob 0, 0 mV: pulse 0 ns, 0%
+[00:00:01.100,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 249
+[00:00:01.100,000] <inf> app: knob 1023, 824 mV: pulse 249696 ns, 24%
+[00:00:02.090,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 499
+[00:00:02.090,000] <inf> app: knob 2047, 1649 mV: pulse 499696 ns, 49%
+[00:00:03.080,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 749
+[00:00:03.080,000] <inf> app: knob 3071, 2474 mV: pulse 749696 ns, 74%
+[00:00:04.070,000] <inf> fake_led: channel 0: period 1000 cycles, pulse 999
+[00:00:04.070,000] <inf> app: knob 4095, 3299 mV: pulse 999696 ns, 99%
+
+Stopped at 6.000s

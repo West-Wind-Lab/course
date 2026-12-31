@@ -1,0 +1,21 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Running TESTSUITE average
+===================================================================
+START - test_many_readings
+ PASS - test_many_readings in 0.000 seconds
+===================================================================
+START - test_one_reading
+ PASS - test_one_reading in 0.000 seconds
+===================================================================
+TESTSUITE average succeeded
+
+------ TESTSUITE SUMMARY START ------
+
+SUITE PASS - 100.00% [average]: pass = 2, fail = 0, skip = 0, total = 2 duration = 0.000 seconds
+ - PASS - [average.test_many_readings] duration = 0.000 seconds
+ - PASS - [average.test_one_reading] duration = 0.000 seconds
+
+------ TESTSUITE SUMMARY END ------
+
+===================================================================
+PROJECT EXECUTION SUCCESSFUL

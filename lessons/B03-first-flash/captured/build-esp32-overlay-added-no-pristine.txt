@@ -1,0 +1,152 @@
+[1/142] Building ASM object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_longjmp.S.obj
+[2/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_crc.c.obj
+[3/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_sys.c.obj
+[4/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_mm/port/esp32/ext_mem_layout.c.obj
+[5/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_efuse.c.obj
+[6/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_gpio.c.obj
+[7/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_serial_output.c.obj
+[8/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hal_ana_conv/adc_hal_common.c.obj
+[9/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_system/port/soc/esp32/reset_reason.c.obj
+[10/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/sleep_cache.c.obj
+[11/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_mm/esp_cache_utils.c.obj
+[12/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/regi2c_ctrl.c.obj
+[13/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/soc/esp32/dport_access.c.obj
+[14/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/rtc_init.c.obj
+[15/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_print.c.obj
+[16/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/sar_periph_ctrl.c.obj
+[17/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/rtc_clk_init.c.obj
+[18/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_system/port/soc/esp32/clk.c.obj
+[19/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/rtc_module.c.obj
+[20/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/esp_timer_impl_common.c.obj
+[21/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/esp_timer_init.c.obj
+[22/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/hal/efuse_hal.c.obj
+[23/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/hal/esp32/efuse_hal.c.obj
+[24/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/sar_periph_ctrl_common.c.obj
+[25/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/soc/esp32/gpio_periph.c.obj
+[26/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_rom/patches/esp_rom_spiflash.c.obj
+[27/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_system/esp_err.c.obj
+[28/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/rtc_time.c.obj
+[29/142] Linking C static library zephyr/arch/common/libisr_tables.a
+[30/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_system/port/soc/esp32/system_internal.c.obj
+[31/142] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/instr_mem.c.obj
+[32/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/ets_timer_legacy.c.obj
+[33/142] Generating linker_zephyr_pre0.cmd
+[34/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp_clk_tree_common.c.obj
+[35/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/common/esp_restart.c.obj
+[36/142] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/window_vectors.S.obj
+[37/142] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+[38/142] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/xtensa_asm2_util.S.obj
+[39/142] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/thread_entry.c.obj
+[40/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/spi_flash/cache_utils.c.obj
+[41/142] Building C object zephyr/CMakeFiles/zephyr.dir/kernel/sys/sem.c.obj
+[42/142] Building ASM object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/debug_helpers_asm.S.obj
+[43/142] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+[44/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/common/flash_init.c.obj
+[45/142] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/dynamic_isr.c.obj
+[46/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/esp_timer.c.obj
+[47/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_timer/src/esp_timer_impl_lac.c.obj
+[48/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/port/esp32/rtc_clk.c.obj
+[49/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/src/soc_random.c.obj
+[50/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/port/heap/heap_caps_zephyr.c.obj
+[51/142] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/cpu_idle.c.obj
+[52/142] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/instr_mem.c.obj
+[53/142] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/calloc.c.obj
+[54/142] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/fatal.c.obj
+[55/142] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/reallocarray.c.obj
+[56/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/src/soc_flash_init.c.obj
+[57/142] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+[58/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_mm/esp_mmu_map.c.obj
+[59/142] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/irq_manage.c.obj
+[60/142] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/prep_c.c.obj
+[61/142] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/thread.c.obj
+[62/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/src/soc_init.c.obj
+[63/142] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/xtensa_backtrace.c.obj
+[64/142] Building C object CMakeFiles/app.dir/src/main.c.obj
+FAILED: CMakeFiles/app.dir/src/main.c.obj 
+/opt/zephyr-sdk-1.0.1/gnu/xtensa-espressif_esp32_zephyr-elf/bin/xtensa-espressif_esp32_zephyr-elf-gcc -DCONFIG_APP_BUILD_USE_FLASH_SECTIONS -DCONFIG_ESP_CONSOLE_ROM_SERIAL_PORT_NUM=0 -DESP_PLATFORM -DK_HEAP_MEM_POOL_SIZE=4096 -DPICOLIBC_LONG_LONG_PRINTF_SCANF -DSOC_MMU_PAGE_SIZE=0x10000 -D_POSIX_THREAD_SAFE_FUNCTIONS=200809L -D__DECLARE_RCC_ATOMIC_ENV -D__DECLARE_RCC_RC_ATOMIC_ENV -D__LINUX_ERRNO_EXTENSIONS__ -D__ZEPHYR__=1 -Dasm=__asm__ -Dtypeof=__typeof__ -I/opt/zephyrproject/zephyr/include -I/work/build/b03/ws/build/zephyr/include/generated -I/opt/zephyrproject/zephyr/soc/espressif -I/opt/zephyrproject/zephyr/lib/libc/picolibc/include -I/opt/zephyrproject/zephyr/soc/espressif/common/include -I/opt/zephyrproject/zephyr/soc/espressif/esp32/. -I/opt/zephyrproject/zephyr/subsys/portability/posix/c_lib_ext/getopt -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/include/bt -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../common/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../esp_shared/components/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../esp_shared/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../port/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../port/include/boot -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/bootloader_support/bootloader_flash/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/bootloader_support/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/bootloader_support/private_include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/driver/deprecated -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/driver/gpio/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/driver/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/driver/spi/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/driver/uart/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/efuse/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/efuse/private_include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/efuse/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/efuse/esp32/private_include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_coex/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_common/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_driver_gpio/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_driver_touch_sens/hw_ver1/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_driver_touch_sens/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_event/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_event/private_include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_ana_conv/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_ana_conv/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_clock/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_clock/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_dma/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_emac/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_emac/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_gpio/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_gpio/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_gpspi/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_gpspi/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_i2c/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_i2c/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_i2s/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_i2s/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_ledc/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_ledc/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_mcpwm/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_mcpwm/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_mspi/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_mspi/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_pcnt/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_pcnt/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_pmu/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_pmu/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_regi2c/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_regi2c/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_rmt/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_rmt/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_rtc_timer/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_rtc_timer/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_sd/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_sd/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_security/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_security/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_timg/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_timg/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_touch_sens/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_touch_sens/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_twai/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_twai/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_uart/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_uart/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_wdt/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hal_wdt/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/dma -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/etm/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/include/esp_private -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/include/hal -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/include/soc -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/include/soc/esp32 -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/ldo/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/mspi/mspi_intr/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/mspi/mspi_timing_tuning/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/port/esp32 -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/port/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/port/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_hw_support/power_supply/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_mm/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_netif/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_phy/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_phy/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_phy/include/esp32 -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_pm/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_psram/device/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_psram/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_rom/esp32 -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_rom/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_rom/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_rom/esp32/include/esp32 -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_rom/esp32/ld -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_system/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_system/include/esp_private -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_system/port/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_system/port/include/private -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_timer/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_timer/private_include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_wifi/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_wifi/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/esp_wifi/include/local -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/hal/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/hal/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/hal/platform_port/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/heap/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/soc/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/soc/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/soc/esp32/include/soc -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/soc/esp32/ld -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/soc/esp32/register -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/spi_flash/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/spi_flash/include/esp_private -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/xtensa/esp32/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/xtensa/include -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/xtensa/include/esp_private -I/opt/zephyrproject/modules/hal/espressif/zephyr/esp32/../../components/xtensa/include/xtensa -isystem /opt/zephyrproject/zephyr/lib/libc/common/include -fno-strict-aliasing -Os -imacros /work/build/b03/ws/build/zephyr/include/generated/zephyr/autoconf.h -fno-printf-return-value -fno-common -g -fdiagnostics-color=always --sysroot=/opt/zephyr-sdk-1.0.1/gnu/xtensa-espressif_esp32_zephyr-elf/xtensa-espressif_esp32_zephyr-elf -imacros /opt/zephyrproject/zephyr/include/zephyr/toolchain/zephyr_stdint.h -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/work/build/b03/ws/blinky=CMAKE_SOURCE_DIR -fmacro-prefix-map=/opt/zephyrproject/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/opt/zephyrproject=WEST_TOPDIR -ffunction-sections -fdata-sections -mlongcalls -specs=picolibc.specs -include /opt/zephyrproject/modules/hal/espressif/zephyr/port/include/zephyr_compat.h -fstrict-volatile-bitfields -std=c17 -MD -MT CMakeFiles/app.dir/src/main.c.obj -MF CMakeFiles/app.dir/src/main.c.obj.d -o CMakeFiles/app.dir/src/main.c.obj -c /work/build/b03/ws/blinky/src/main.c
+In file included from /opt/zephyrproject/zephyr/include/zephyr/toolchain/gcc.h:98,
+                 from /opt/zephyrproject/zephyr/include/zephyr/toolchain.h:66,
+                 from /opt/zephyrproject/zephyr/include/zephyr/kernel_includes.h:23,
+                 from /opt/zephyrproject/zephyr/include/zephyr/kernel.h:17,
+                 from /work/build/b03/ws/blinky/src/main.c:8:
+/opt/zephyrproject/zephyr/include/zephyr/device.h:102:41: error: '__device_dts_ord_DT_N_ALIAS_led0_P_gpios_IDX_0_PH_ORD' undeclared here (not in a function)
+  102 | #define DEVICE_NAME_GET(dev_id) _CONCAT(__device_, dev_id)
+      |                                         ^~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/toolchain/common.h:194:26: note: in definition of macro '_DO_CONCAT'
+  194 | #define _DO_CONCAT(x, y) x ## y
+      |                          ^
+/opt/zephyrproject/zephyr/include/zephyr/device.h:102:33: note: in expansion of macro '_CONCAT'
+  102 | #define DEVICE_NAME_GET(dev_id) _CONCAT(__device_, dev_id)
+      |                                 ^~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/device.h:306:37: note: in expansion of macro 'DEVICE_NAME_GET'
+  306 | #define DEVICE_DT_NAME_GET(node_id) DEVICE_NAME_GET(Z_DEVICE_DT_DEV_ID(node_id))
+      |                                     ^~~~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/device.h:323:34: note: in expansion of macro 'DEVICE_DT_NAME_GET'
+  323 | #define DEVICE_DT_GET(node_id) (&DEVICE_DT_NAME_GET(node_id))
+      |                                  ^~~~~~~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/drivers/gpio.h:341:25: note: in expansion of macro 'DEVICE_DT_GET'
+  341 |                 .port = DEVICE_DT_GET(DT_GPIO_CTLR_BY_IDX(node_id, prop, idx)),\
+      |                         ^~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/drivers/gpio.h:377:9: note: in expansion of macro 'GPIO_DT_SPEC_GET_BY_IDX'
+  377 |         GPIO_DT_SPEC_GET_BY_IDX(node_id, prop, 0)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/work/build/b03/ws/blinky/src/main.c:21:40: note: in expansion of macro 'GPIO_DT_SPEC_GET'
+   21 | static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(LED0_NODE, gpios);
+      |                                        ^~~~~~~~~~~~~~~~
+In file included from /opt/zephyrproject/zephyr/include/zephyr/arch/xtensa/arch.h:20,
+                 from /opt/zephyrproject/zephyr/include/zephyr/arch/cpu.h:25,
+                 from /opt/zephyrproject/zephyr/include/zephyr/kernel_includes.h:36:
+/opt/zephyrproject/zephyr/include/zephyr/devicetree.h:288:32: error: 'DT_N_ALIAS_led0_P_gpios_IDX_0_VAL_pin' undeclared here (not in a function)
+  288 | #define DT_ALIAS(alias) DT_CAT(DT_N_ALIAS_, alias)
+      |                                ^~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/devicetree.h:6440:9: note: in definition of macro 'DT_CAT7'
+ 6440 |         a1 ## a2 ## a3 ## a4 ## a5 ## a6 ## a7
+      |         ^~
+/opt/zephyrproject/zephyr/include/zephyr/devicetree/gpio.h:114:9: note: in expansion of macro 'DT_PHA_BY_IDX'
+  114 |         DT_PHA_BY_IDX(node_id, gpio_pha, idx, pin)
+      |         ^~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/drivers/gpio.h:342:24: note: in expansion of macro 'DT_GPIO_PIN_BY_IDX'
+  342 |                 .pin = DT_GPIO_PIN_BY_IDX(node_id, prop, idx),                 \
+      |                        ^~~~~~~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/drivers/gpio.h:377:9: note: in expansion of macro 'GPIO_DT_SPEC_GET_BY_IDX'
+  377 |         GPIO_DT_SPEC_GET_BY_IDX(node_id, prop, 0)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~
+/work/build/b03/ws/blinky/src/main.c:21:40: note: in expansion of macro 'GPIO_DT_SPEC_GET'
+   21 | static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(LED0_NODE, gpios);
+      |                                        ^~~~~~~~~~~~~~~~
+/opt/zephyrproject/zephyr/include/zephyr/devicetree.h:288:25: note: in expansion of macro 'DT_CAT'
+  288 | #define DT_ALIAS(alias) DT_CAT(DT_N_ALIAS_, alias)
+      |                         ^~~~~~
+/work/build/b03/ws/blinky/src/main.c:15:19: note: in expansion of macro 'DT_ALIAS'
+   15 | #define LED0_NODE DT_ALIAS(led0)
+      |                   ^~~~~~~~
+/work/build/b03/ws/blinky/src/main.c:21:57: note: in expansion of macro 'LED0_NODE'
+   21 | static const struct gpio_dt_spec led = GPIO_DT_SPEC_GET(LED0_NODE, gpios);
+      |                                                         ^~~~~~~~~
+[65/142] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+[66/142] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+[67/142] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+[68/142] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+[69/142] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+[70/142] Building C object zephyr/arch/arch/xtensa/core/CMakeFiles/arch__xtensa__core.dir/vector_handlers.c.obj
+[71/142] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+[72/142] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+[73/142] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+[74/142] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/fnmatch.c.obj
+[75/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/zephyr/port/bootloader/bootloader_flash.c.obj
+[76/142] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getentropy.c.obj
+[77/142] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+[78/142] Building C object zephyr/subsys/portability/posix/c_lib_ext/CMakeFiles/subsys__portability__posix__c_lib_ext.dir/getopt_shim.c.obj
+[79/142] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+[80/142] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/errno/errno.c.obj
+[81/142] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+[82/142] Building C object zephyr/CMakeFiles/zephyr.dir/opt/zephyrproject/modules/hal/espressif/components/esp_hw_support/sleep_modes.c.obj
+[83/142] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+[84/142] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_esp32.c.obj
+[85/142] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_esp32_rtc_cntl.c.obj
+[86/142] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_esp32.c.obj
+[87/142] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_esp32.c.obj
+[88/142] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_esp32.c.obj
+[89/142] Building C object zephyr/drivers/interrupt_controller/CMakeFiles/drivers__interrupt_controller.dir/intc_esp32.c.obj
+ninja: build stopped: subcommand failed.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /work/build/b03/ws/build

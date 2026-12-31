@@ -1,0 +1,4 @@
+config READER_FIRST
+	bool "The reader goes before the writer"
+
+source "Kconfig.zephyr"

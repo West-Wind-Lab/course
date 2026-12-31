@@ -1,0 +1,24 @@
+EARLY
+  __init_early: early(NULL)
+PRE_KERNEL_1
+  __init___device_dts_ord_28: gpio_cmsdk_ahb_init(__device_dts_ord_28)
+  __init___device_dts_ord_29: gpio_cmsdk_ahb_init(__device_dts_ord_29)
+  __init___device_dts_ord_30: gpio_cmsdk_ahb_init(__device_dts_ord_30)
+  __init___device_dts_ord_31: gpio_cmsdk_ahb_init(__device_dts_ord_31)
+  __init___device_dts_ord_8: gpio_mmio32_init(__device_dts_ord_8)
+  __init___device_dts_ord_12: gpio_mmio32_init(__device_dts_ord_12)
+  __init___device_dts_ord_36: gpio_mmio32_init(__device_dts_ord_36)
+  __init___device_dts_ord_41: uart_cmsdk_apb_init(__device_dts_ord_41)
+  __init___device_dts_ord_42: uart_cmsdk_apb_init(__device_dts_ord_42)
+  __init___device_dts_ord_43: uart_cmsdk_apb_init(__device_dts_ord_43)
+  __init_uart_console_init: uart_console_init(NULL)
+PRE_KERNEL_2
+  __init_before_kernel: before_kernel(NULL)
+  __init_sys_clock_driver_init: sys_clock_driver_init(NULL)
+POST_KERNEL
+  __init_after_kernel: after_kernel(NULL)
+  __init_malloc_prepare: malloc_prepare(NULL)
+APPLICATION
+  __init_application: application(NULL)
+  __init_boot_banner: boot_banner(NULL)
+SMP

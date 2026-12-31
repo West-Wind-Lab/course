@@ -1,0 +1,3 @@
+plain: run 43 + sleep 5289 + stop 0 = 5333 uA, 16 days
+stop: run 43 + sleep 2 + stop 42 = 87 uA, 961 days
+poll: run 43 + sleep 5289 + stop 0 = 5333 uA, 16 days

@@ -1,0 +1,3 @@
+=== Initializing from existing manifest repository node
+--- Creating /home/you/node-workspace/.west and local configuration file
+=== Initialized. Now run "west update" inside /home/you/node-workspace.

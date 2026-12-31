@@ -1,0 +1,7 @@
+*** Booting Zephyr OS build v4.5.0 ***
+logging on, default level 4
+thread analyzer off
+[00:00:00.000,000] [0m<inf> app: an info message[0m
+[00:00:00.000,000] [0m<dbg> app.main: a debug message[0m
+
+Stopped at 3.000s

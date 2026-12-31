@@ -1,0 +1,19 @@
+*** Booting Zephyr OS build v4.5.0 ***
+publish 1
+  listener         1, in main
+  subscriber       1
+  msg subscriber   1
+publish 2
+  listener         2, in main
+publish 3
+  listener         3, in main
+  subscriber       3
+  msg subscriber   2
+  subscriber       3
+  msg subscriber   3
+publish 4
+  listener         4, in an interrupt
+  subscriber       4
+  msg subscriber   4
+
+Stopped at 2.000s

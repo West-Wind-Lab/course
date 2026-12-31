@@ -1,0 +1,8 @@
+/ {
+	node_sensor: node-sensor {
+		compatible = "westwind,node-sensor";
+		location = "outdoor";
+		low-power;
+		readings = <18750>;
+	};
+};

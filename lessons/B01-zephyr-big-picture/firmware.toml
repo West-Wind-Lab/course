@@ -1,0 +1,40 @@
+# Every build `python3 tools/build_lesson.py lessons/B01-zephyr-big-picture`
+# runs. `expect` lines are checked on native_sim: the video shows them, so
+# they must be what Zephyr prints.
+
+[[build]]
+app = "hello_world"
+board = "nucleo_f401re"
+
+[[build]]
+app = "hello_world"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "hello_world"
+board = "native_sim"
+expect = ["*** Booting Zephyr OS build v4.5.0 ***", "Hello World! native_sim/native"]
+
+[[build]]
+app = "blinky"
+board = "nucleo_f401re"
+
+[[build]]
+app = "blinky"
+board = "esp32_devkitc/esp32/procpu"
+args = ["-DEXTRA_DTC_OVERLAY_FILE=esp32_devkitc_led.overlay"]
+
+# native_sim has an LED of its own in its devicetree: blinky prints what the LED would do.
+[[build]]
+app = "blinky"
+board = "native_sim"
+expect = ["*** Booting Zephyr OS build v4.5.0 ***", "LED state: OFF", "LED state: ON"]
+
+[[build]]
+app = "threads"
+board = "nucleo_f401re"
+
+[[build]]
+app = "threads"
+board = "native_sim"
+expect = ["main is a thread too", "read the sensor", "redraw the display"]

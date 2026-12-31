@@ -1,0 +1,36 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.234,000] <inf> station: wind 1: 3.57 m/s
+[00:00:00.735,000] <inf> station: wind 2: 3.94 m/s
+[00:00:01.235,000] <inf> station: wind 3: 3.21 m/s
+[00:00:01.738,000] <inf> station: wind 4: 3.58 m/s
+[00:00:02.233,000] <inf> station: busy for three seconds
+[00:00:05.233,000] <inf> station: done
+[00:00:05.233,000] <inf> station: wind 5: 3.95 m/s
+[00:00:05.233,000] <inf> station: wind 6: 3.22 m/s
+[00:00:05.233,000] <inf> station: wind 7: 3.59 m/s
+[00:00:05.233,000] <inf> station: wind 8: 3.96 m/s
+[00:00:05.233,000] <inf> station: wind 9: 3.23 m/s
+[00:00:05.233,000] <inf> station: wind 10: 3.60 m/s
+[00:00:05.241,000] <inf> station: wind 11: 3.97 m/s
+[00:00:05.743,000] <inf> station: wind 12: 3.24 m/s
+[00:00:06.243,000] <inf> station: wind 13: 3.61 m/s
+[00:00:06.434,000] <err> os:  ** FATAL EXCEPTION
+[00:00:06.435,000] <err> os:  ** CPU 0 EXCCAUSE 63 (zephyr exception)
+[00:00:06.435,000] <err> os:  **  PC 0x400818bb VADDR 0
+[00:00:06.435,000] <err> os:  **  PS 0x60b20
+[00:00:06.435,000] <err> os:  **    (INTLEVEL:0 EXCM: 0 UM:1 RING:0 WOE:1 OWB:11 CALLINC:2)
+[00:00:06.435,000] <err> os:  **  A0 0x800d05dd  SP 0x3ffb4c80  A2 0x4  A3 0
+[00:00:06.435,000] <err> os:  **  A4 0x3ffb30b0  A5 0x2ee0  A6 0  A7 0xfffffffc
+[00:00:06.435,000] <err> os:  **  A8 0x80083302  A9 0x3ffb4c40 A10 0xfb52 A11 0x3ffb2e64
+[00:00:06.435,000] <err> os:  ** A12 0x60b23 A13 0 A14 0x1 A15 0x3ffb2e28
+[00:00:06.435,000] <err> os:  ** LBEG 0x4000c428 LEND 0x4000c42d LCOUNT 0
+[00:00:06.435,000] <err> os:  ** SAR 0x4
+[00:00:06.435,000] <err> os:  **  THREADPTR 0
+[00:00:06.435,000] <err> os: Backtrace:
+[00:00:06.435,000] <err> os: 0x400818b8:0x3ffb4c80
+[00:00:06.435,000] <err> os: 0x400d05da:0x3ffb4c90
+[00:00:06.435,000] <err> os: 0x40082423:0x3ffb4cc0
+[00:00:06.435,000] <err> os: 0x400d38e1:0x3ffb4cf0
+[00:00:06.435,000] <err> os: >>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+[00:00:06.435,000] <err> os: Current thread: 0x3ffb2e10 (unknown)
+[00:00:06.439,000] <err> os: Halting system

@@ -1,0 +1,4 @@
+config STATION_SMALL
+	bool "Keep the history in tenths, in half the memory"
+
+source "Kconfig.zephyr"

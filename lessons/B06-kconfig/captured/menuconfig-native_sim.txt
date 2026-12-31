@@ -1,0 +1,117 @@
+SYMBOLS 29181 CHOICES 1103
+TITLE Zephyr Kernel Configuration
+==== Logging menu
+'[*] Logging'
+'(0)     Log Core Initialization Priority'
+'        Mode (Synchronous)  --->'
+'[ ]     Frontend'
+'[ ]     Frontend optimized API'
+'[ ]     Include Custom Log Header [EXPERIMENTAL]'
+'[ ]     Multi-domain logger'
+'        Logging levels filtering  --->'
+'        Processing  --->'
+'        Output Formatting  --->'
+'        Backends  --->'
+'        Misc  --->'
+'[*]     Rate-limited logging macros'
+'(5000)      Default rate limit interval (milliseconds)'
+'-*- Formatter helper'
+==== Logging levels filtering
+'[ ] Runtime filtering reconfiguration'
+'(3) Default log level'
+'(0) Override lowest log level'
+'(4) Maximal log level compiled in the system'
+==== Logging menu, show-name (C)
+'[*] <LOG> Logging'
+'(0)     <LOG_CORE_INIT_PRIORITY> Log Core Initialization Priority'
+'        <choice LOG_MODE> Mode (Synchronous)  --->'
+'[ ]     <LOG_FRONTEND> Frontend'
+'[ ]     <LOG_FRONTEND_OPT_API> Frontend optimized API'
+'[ ]     <LOG_CUSTOM_HEADER> Include Custom Log Header [EXPERIMENTAL]'
+'[ ]     <LOG_MULTIDOMAIN> Multi-domain logger'
+'        Logging levels filtering  --->'
+'        Processing  --->'
+'        Output Formatting  --->'
+'        Backends  --->'
+'        Misc  --->'
+'[*]     <LOG_RATELIMIT> Rate-limited logging macros'
+'(5000)      <LOG_RATELIMIT_INTERVAL_MS> Default rate limit interval (milliseconds)'
+'-*- <LOG_OUTPUT> Formatter helper'
+==== jump-to 'LOG_DEFAULT'
+'LOG_DEFAULT_LEVEL(=3) "Default log level"'
+'LOG_DEFAULT_MINIMAL(=n)'
+==== jump-to 'THREAD_ANALYZER'
+'THREAD_ANALYZER(=n) "Thread analyzer"'
+'THREAD_ANALYZER_AUTO(=n) "Run periodic thread analysis in a thread"'
+'THREAD_ANALYZER_AUTO_INTERVAL(=) "Thread analysis interval"'
+'THREAD_ANALYZER_AUTO_SEPARATE_CORES(=n) "Run thread analyzer separately on each core"'
+'THREAD_ANALYZER_AUTO_STACK_SIZE(=) "Stack size for the periodic thread analysis thread"'
+'THREAD_ANALYZER_AUTO_THREAD_PRIORITY(=) "Thread analysis thread priority"'
+'THREAD_ANALYZER_AUTO_THREAD_PRIORITY_OVERRIDE(=n) "Override default thread analysis thread priority"'
+'THREAD_ANALYZER_ISR_STACK_USAGE(=n) "Analyze interrupt stacks usage"'
+'THREAD_ANALYZER_LOG_LEVEL(=)'
+'THREAD_ANALYZER_LOG_LEVEL_DBG(=n) "Debug"'
+'THREAD_ANALYZER_LOG_LEVEL_DEFAULT(=n) "Default"'
+'THREAD_ANALYZER_LOG_LEVEL_ERR(=n) "Error"'
+'THREAD_ANALYZER_LOG_LEVEL_INF(=n) "Info"'
+'THREAD_ANALYZER_LOG_LEVEL_OFF(=n) "Off"'
+'THREAD_ANALYZER_LOG_LEVEL_WRN(=n) "Warning"'
+'THREAD_ANALYZER_LONG_FRAME_PER_INTERVAL(=n) "Prints the longest frame since the last thread analyzer interval"'
+'THREAD_ANALYZER_PRINT_THREAD_PRIORITY(=n) "Print each thread\'s priority"'
+'THREAD_ANALYZER_PRIV_STACK_USAGE(=n) "Analyze privileged stacks usage"'
+'THREAD_ANALYZER_RUN_UNLOCKED(=n) "Run analysis with interrupts unlocked"'
+'THREAD_ANALYZER_STACK_SAFETY(=n) "Thread analysis includes thread runtime stack safety check"'
+'THREAD_ANALYZER_USE_LOG(=n) "Use logger output"'
+'THREAD_ANALYZER_USE_PRINTK(=n) "Use printk function"'
+'<choice THREAD_ANALYZER_LOG_LEVEL_CHOICE> "Max compiled-in log level for thread analyzer"'
+==== info LOG_DEFAULT_LEVEL
+Name: LOG_DEFAULT_LEVEL
+Prompt: Default log level
+Type: int
+Value: 3
+
+Help:
+
+  Sets log level for modules which don't specify it explicitly. When
+  set to 0 it means log will not be activated for those modules.
+  Levels are:
+
+  - 0 OFF, do not write by default
+  - 1 ERROR, default to only write LOG_LEVEL_ERR
+  - 2 WARNING, default to write LOG_LEVEL_WRN
+  - 3 INFO, default to write LOG_LEVEL_INFO
+  - 4 DEBUG, default to write LOG_LEVEL_DBG
+
+Direct dependencies (=y):
+     LOG(=y)
+
+Default:
+  - 3
+
+Kconfig definition, with parent deps. propagated to 'depends on'
+================================================================
+
+At subsys/logging/Kconfig.filtering:37
+Included via /opt/zephyrproject/zephyr/Kconfig:8 -> Kconfig.zephyr:52 -> subsys/Kconfig:32 -> subsys/logging/Kconfig:22
+Menu path: (Top) -> Subsystems and OS Services -> Logging -> Logging -> Logging levels filtering
+
+  config LOG_DEFAULT_LEVEL
+  	int "Default log level"
+  	range 0 4
+  	default 3
+  	depends on LOG(=y)
+  	help
+  	  Sets log level for modules which don't specify it explicitly. When
+  	  set to 0 it means log will not be activated for those modules.
+  	  Levels are:
+	  
+  	  - 0 OFF, do not write by default
+  	  - 1 ERROR, default to only write LOG_LEVEL_ERR
+  	  - 2 WARNING, default to write LOG_LEVEL_WRN
+  	  - 3 INFO, default to write LOG_LEVEL_INFO
+  	  - 4 DEBUG, default to write LOG_LEVEL_DBG
+==== System Monitoring Options, show-all
+'- - Thread analyzer (NEW)  --->'
+==== Logging menu after Space on Logging (LOG=n, not saved)
+'[ ] Logging'
+'[*] Formatter helper'

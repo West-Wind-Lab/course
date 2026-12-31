@@ -1,0 +1,16 @@
+# Builds `python3 tools/build_lesson.py lessons/I23-can-esp32` checks. The
+# runs are in capture.sh.
+
+[[build]]
+app = "car"
+board = "native_sim"
+
+[[build]]
+app = "car"
+board = "esp32_devkitc/esp32/procpu"
+args = ["-DEXTRA_CONF_FILE=engine.conf"]
+
+[[build]]
+app = "car"
+board = "esp32_devkitc/esp32/procpu"
+args = ["-DEXTRA_CONF_FILE=dashboard.conf"]

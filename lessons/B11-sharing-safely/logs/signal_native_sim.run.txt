@@ -1,0 +1,13 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.110,000] <inf> app: consumer: sample 1 (made 1, waiting 0, lost 0)
+[00:00:00.210,000] <inf> app: consumer: sample 2 (made 2, waiting 0, lost 0)
+[00:00:00.310,000] <inf> app: consumer: sample 3 (made 3, waiting 0, lost 0)
+[00:00:00.410,000] <inf> app: consumer: sample 4 (made 4, waiting 0, lost 0)
+[00:00:00.510,000] <inf> app: consumer: sample 5 (made 5, waiting 0, lost 0)
+[00:00:00.610,000] <inf> app: consumer: sample 6 (made 6, waiting 0, lost 0)
+[00:00:00.710,000] <inf> app: consumer: sample 7 (made 7, waiting 0, lost 0)
+[00:00:00.810,000] <inf> app: consumer: sample 8 (made 8, waiting 0, lost 0)
+[00:00:00.910,000] <inf> app: consumer: sample 9 (made 9, waiting 0, lost 0)
+[00:00:01.010,000] <inf> app: consumer: sample 10 (made 10, waiting 0, lost 0)
+
+Stopped at 1.050s

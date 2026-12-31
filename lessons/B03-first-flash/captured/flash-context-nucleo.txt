@@ -1,0 +1,232 @@
+-- west flash: rebuilding
+ninja: no work to do.
+build configuration:
+  build directory: /work/build/b03/d
+  board: nucleo_f401re/stm32f401xe
+  runners.yaml: /work/build/b03/d/zephyr/runners.yaml
+zephyr runners which support "west flash":
+  uf2, blackmagicprobe, amebaflash, qemu, vegadude, canopen,
+  linkserver, openocd, rfp, stm32cubeprogrammer, bossac, sy1xx,
+  gd32isp, intel_cyclonev, rtsflash, dfu-util, ecpprog, teensy,
+  openfpgaloader, pyocd, spi_burn, intel_adsp, dediprog, mplab_ipe,
+  nrfutil, stm32flash, bflb_mcu_tool, bflb_flash_command, arc-nsim,
+  mdb-nsim, minichlink, nrfjprog, probe-rs, hifive1, mdb-hw, native,
+  sftool, silabs_commander, jlink, spsdk, rtkprog, misc-flasher,
+  ezflashcli, xsdb, esp32, trace32, wlink, mpcli, lldbac, iar, wchisp
+
+  Note: not all may work with this board and build directory.
+  Available runners are listed below.
+available runners in runners.yaml:
+  stm32cubeprogrammer, openocd, jlink
+default runner in runners.yaml:
+  stm32cubeprogrammer
+common runner configuration:
+  - build_dir: /work/build/b03/d
+  - board_dir: /opt/zephyrproject/zephyr/boards/st/nucleo_f401re
+  - elf_file: /work/build/b03/d/zephyr/zephyr.elf
+  - exe_file: None
+  - hex_file: /work/build/b03/d/zephyr/zephyr.hex
+  - bin_file: /work/build/b03/d/zephyr/zephyr.bin
+  - uf2_file: None
+  - mot_file: None
+  - file: None
+  - file_type: FileType.OTHER
+  - gdb: /opt/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gdb
+  - openocd: None
+  - openocd_search: []
+  - rtt_address: None
+runner-specific context:
+  stm32cubeprogrammer capabilities:
+    RunnerCaps(commands={'flash'}, dev_id=True, mult_dev_ids=False, flash_addr=False, erase=True, reset=True, reset_types=True, reset_types_supported=['sw', 'hw', 'core'], extload=True, tool_opt=True, gdb_init=False, file=False, hide_load_files=False, rtt=False, dry_run=False, skip_load=False, batch_debug=False)
+  stm32cubeprogrammer options:
+    -i, --dev-id DEV_ID   Device identifier. Use it to select which debugger,
+                          device, node or instance to target when multiple ones
+                          are available or connected.
+    --elf-file FILE       path to zephyr.elf
+    --hex-file FILE       path to zephyr.hex
+    --bin-file FILE       path to zephyr.bin
+    --mot-file FILE       path to zephyr.mot
+    --erase, --no-erase   mass erase flash before loading, or don't. Default
+                          action depends on each specific runner.
+    --reset, --no-reset   reset device after flashing, or don't. Default action
+                          depends on each specific runner.
+    --reset-type {sw,hw,core}
+                          reset type to use for resetting the device. Default
+                          type depends on each specific runner and target.
+    --extload EXTLOAD     External Loader for STM32_Programmer_CLI
+    -O, --tool-opt TOOL_OPT
+                          Additional options for STM32_Programmer_CLI
+    --port PORT           Interface identifier, e.g. swd, jtag, /dev/ttyS0...
+    --frequency FREQUENCY
+                          Programmer frequency in KHz
+    --reset-mode {sw,hw,core}
+                          Obsolete synonym for --reset-type
+    --download-address DOWNLOAD_ADDRESS
+                          Flashing location address. If present, .bin used
+                          instead of .hex
+    --download-modifiers DOWNLOAD_MODIFIERS
+                          Additional options for the --download argument
+    --start-address START_ADDRESS
+                          Address where execution should begin after flashing
+    --start-modifiers START_MODIFIERS
+                          Additional options for the --start argument
+    --conn-modifiers CONN_MODIFIERS
+                          Additional options for the --connect argument
+    --cli CLI             STM32CubeProgrammer CLI tool path
+    --use-elf             Use ELF file when flashing instead of HEX file
+  stm32cubeprogrammer arguments from runners.yaml:
+    --port=swd
+    --reset-mode=hw
+  openocd capabilities:
+    RunnerCaps(commands={'flash', 'debugserver', 'rtt', 'debug', 'attach'}, dev_id=True, mult_dev_ids=False, flash_addr=False, erase=True, reset=False, reset_types=False, reset_types_supported=None, extload=False, tool_opt=False, gdb_init=True, file=True, hide_load_files=False, rtt=True, dry_run=False, skip_load=True, batch_debug=False)
+  openocd options:
+    -i, --dev-id DEV_ID   Selects the debug adapter by its serial number. The
+                          value is passed to the OpenOCD config as
+                          _ZEPHYR_BOARD_SERIAL.
+    -f, --file FILE       path to binary file
+    -t, --file-type FILE_TYPE
+                          type of binary file. If --file is not given, selects
+                          the build artifact (hex, bin, elf)
+    --elf-file FILE       Deprecated, use -f/--file instead.
+    --hex-file FILE       Deprecated, use -f/--file instead.
+    --bin-file FILE       Deprecated, use -f/--file instead.
+    --mot-file FILE       Deprecated, use -f/--file instead.
+    --erase, --no-erase   mass erase flash before loading, or don't. Default
+                          action depends on each specific runner.
+    --gdb-init COMMAND    command to run in the GDB client, after the ones the
+                          runner issues itself; may be given multiple times, in
+                          order
+    --rtt-address RTT_ADDRESS
+                          address of RTT control block. If not supplied, it will
+                          be autodetected if possible
+    --load, --no-load     load image on target before 'west debug' session
+    --config CONFIG       if given, override default config file; may be given
+                          multiple times
+    --serial DEV_ID       Deprecated: use -i/--dev-id instead. Selects the debug
+                          adapter by its serial number.
+    --flash-address FLASH_ADDRESS
+                          flash address to use when flashing BIN file
+    --cmd-pre-init CMD_PRE_INIT
+                          Command to run before calling init; may be given
+                          multiple times
+    --cmd-pre-init-flash CMD_PRE_INIT_FLASH
+                          Command to run before calling init when performing a
+                          flash; may be given multiple times; When set, existing
+                          --cmd-pre-init will be ignored when flashing
+    --cmd-reset-halt CMD_RESET_HALT
+                          Command to run for resetting and halting the target,
+                          defaults to "reset init"
+    --cmd-pre-load CMD_PRE_LOAD
+                          Command to run before flashing; may be given multiple
+                          times
+    --cmd-erase CMD_ERASE
+                          Command to erase device; may be given multiple times
+    --cmd-load CMD_LOAD   Command to load/flash binary (required when flashing)
+    --cmd-verify CMD_VERIFY
+                          Command to verify flashed binary
+    --cmd-post-verify CMD_POST_VERIFY
+                          Command to run after verification; may be given
+                          multiple times
+    --verify              if given, verify after flash
+    --verify-only         if given, do verify and verify only. No flashing
+    --tui                 if given, GDB uses -tui
+    --log-file LOG_FILE   Select the file to use as log output (overwritten)
+                          using openocd --log_output option
+    --tcl-port TCL_PORT   openocd TCL port, defaults to 6333
+    --telnet-port TELNET_PORT
+                          openocd telnet port, defaults to 4444
+    --gdb-port GDB_PORT   openocd gdb port, defaults to 3333
+    --gdb-client-port GDB_CLIENT_PORT
+                          openocd gdb client port if multiple ports come up,
+                          defaults to 3333
+    --no-halt             if given, no halt issued in gdb server cmd
+    --no-init             if given, no init issued in gdb server cmd
+    --no-targets          if given, no target issued in gdb server cmd
+    --target-handle TARGET_HANDLE
+                          Internal handle used in openocd targets cfg files,
+                          defaults to "_TARGETNAME".
+    --rtt-port RTT_PORT   openocd rtt port, defaults to 5555
+    --rtt-server          start the RTT server while debugging. To view the RTT
+                          log, connect to the rtt port using a command like
+                          telnet.
+    --gdb-pre-debug GDB_PRE_DEBUG
+                          if given, gdb command (-ex) to run after loading the
+                          image during 'debug'; may be given multiple times
+  openocd arguments from runners.yaml:
+    --cmd-load
+    flash write_image erase
+    --cmd-verify
+    verify_image
+    --cmd-erase=stm32f2x mass_erase 0
+  jlink capabilities:
+    RunnerCaps(commands={'flash', 'debugserver', 'rtt', 'debug', 'reset', 'attach'}, dev_id=True, mult_dev_ids=False, flash_addr=True, erase=True, reset=True, reset_types=True, reset_types_supported=None, extload=False, tool_opt=True, gdb_init=True, file=True, hide_load_files=False, rtt=True, dry_run=False, skip_load=False, batch_debug=True)
+  jlink options:
+    -i, --dev-id DEV_ID   Device identifier. Can be either a serial number (for
+                          a USB connection), a path to a tty device, an IP
+                          address or a tunnel address. User can enforce the type
+                          of the identifier with --dev-id-type. If not
+                          specified, the first USB device detected is used.
+    --dt-flash {Y,y,N,n,yes,no,YES,NO}
+                          If 'yes', try to use flash address information from
+                          devicetree when flash addresses are unknown (e.g. when
+                          flashing a .bin)
+    -f, --file FILE       path to binary file
+    -t, --file-type FILE_TYPE
+                          type of binary file. If --file is not given, selects
+                          the build artifact (hex, bin, elf)
+    --elf-file FILE       Deprecated, use -f/--file instead.
+    --hex-file FILE       Deprecated, use -f/--file instead.
+    --bin-file FILE       Deprecated, use -f/--file instead.
+    --mot-file FILE       Deprecated, use -f/--file instead.
+    --erase, --no-erase   mass erase flash before loading, or don't. Default
+                          action depends on each specific runner.
+    --reset, --no-reset   reset device after flashing, or don't. Default action
+                          depends on each specific runner.
+    --reset-type RESET_TYPE
+                          reset type to use for resetting the device. Default
+                          type depends on each specific runner and target.
+    -O, --tool-opt TOOL_OPT
+                          Additional options for JLink Commander, e.g.
+                          '-autoconnect 1'
+    --gdb-init COMMAND    command to run in the GDB client, after the ones the
+                          runner issues itself; may be given multiple times, in
+                          order
+    --rtt-address RTT_ADDRESS
+                          address of RTT control block. If not supplied, it will
+                          be autodetected if possible
+    --batch, --no-batch   enable west debug batch mode
+    --device DEVICE       device name
+    --loader LOADER       specifies a loader type
+    --id DEV_ID           obsolete synonym for -i/--dev-id
+    --iface IFACE         interface to use, default is swd
+    --speed SPEED         interface speed, default is autodetect
+    --flash-script FLASH_SCRIPT
+                          Custom flashing script, default is None
+    --tui                 if given, GDB uses -tui
+    --gdbserver GDBSERVER
+                          GDB server, default is JLinkGDBServer
+    --gdb-host GDB_HOST   custom gdb host, defaults to the empty string and runs
+                          a gdb server
+    --gdb-port GDB_PORT   pyocd gdb port, defaults to 2331
+    --commander COMMANDER
+                          J-Link Commander, default is JLinkExe
+    --reset-after-load, --no-reset-after-load
+                          obsolete synonym for --reset/--no-reset
+    --rtt-port RTT_PORT   jlink rtt port, defaults to 19021
+    --rtt-channel RTT_CHANNEL
+                          jlink rtt channel, not send by default
+    --flash-sram          if given, flashing the image to SRAM and modify PC
+                          register to be SRAM base address
+    --dev-id-type {auto,serialno,tty,ip,tunnel}
+                          Device type. "auto" (default) auto-detects the type,
+                          or specify explicitly
+    --pre-script-cmd PRE_SCRIPT_CMDS
+                          Custom JLink command to prepend to the runner.jlink.
+                          Can be given multiple times. ArgParse should preserve
+                          their order.
+  jlink arguments from runners.yaml:
+    --dt-flash=y
+    --device=STM32F401RE
+    --speed=4000
+
+Note: use -r RUNNER to limit information to one runner.

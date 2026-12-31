@@ -1,0 +1,9 @@
+*** Booting Zephyr OS build v4.5.0 ***
+heap: 9 blocks of 100 bytes
+heap: freed 5 of them, 500 bytes
+heap: 200 bytes in one piece: no
+slab: 8 used, 0 free
+slab: one more, no wait: -12
+slab: one back, one more: 0
+
+Stopped at 2.000s

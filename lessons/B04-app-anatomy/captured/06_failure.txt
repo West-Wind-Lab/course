@@ -1,0 +1,30 @@
+~/my_app$ west build -p -b native_sim > /dev/null
+Loading Zephyr default modules (Zephyr base).
+~/my_app$ grep -n BOOT_BANNER= build/zephyr/.config
+692:CONFIG_BOOT_BANNER=y
+# (edit in an editor: CONFIG_BOOT_BANNER=y -> CONFIG_BOOT_BANNER=n)
+~/my_app$ sed -i 's/^CONFIG_BOOT_BANNER=y/CONFIG_BOOT_BANNER=n/' build/zephyr/.config
+~/my_app$ west build | grep -i configuration
+Loading Zephyr default modules (Zephyr base (cached)).
+Loaded configuration '/home/user/my_app/build/zephyr/.config'
+Configuration saved to '/home/user/my_app/build/zephyr/.config'
+~/my_app$ build/zephyr/zephyr.exe --stop_at=1
+Board: native_sim/native
+led0 is pin 0
+
+Stopped at 1.000s
+# (a week later: one new line in prj.conf)
+~/my_app$ echo CONFIG_LOG=y >> prj.conf
+~/my_app$ west build | grep -i configuration
+Loading Zephyr default modules (Zephyr base (cached)).
+Loaded configuration '/opt/zephyrproject/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/user/my_app/prj.conf'
+Configuration saved to '/home/user/my_app/build/zephyr/.config'
+~/my_app$ grep -n BOOT_BANNER= build/zephyr/.config
+742:CONFIG_BOOT_BANNER=y
+~/my_app$ build/zephyr/zephyr.exe --stop_at=1
+*** Booting Zephyr OS build v4.5.0 ***
+Board: native_sim/native
+led0 is pin 0
+
+Stopped at 1.000s

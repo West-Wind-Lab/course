@@ -1,0 +1,22 @@
+# Builds `python3 tools/build_lesson.py lessons/A10-async-io` checks. The runs
+# on screen are made by capture.sh.
+
+[[build]]
+app = "serial"
+board = "native_sim"
+seconds = 7
+expect = ["[wind 10.4]", "[wind 12.6]", "[wind 13.1]"]
+
+[[build]]
+app = "pressure"
+board = "native_sim"
+seconds = 7
+expect = ["1013 hPa", "997 hPa"]
+
+[[build]]
+app = "serial"
+board = "nucleo_f401re"
+
+[[build]]
+app = "pressure"
+board = "nucleo_f401re"

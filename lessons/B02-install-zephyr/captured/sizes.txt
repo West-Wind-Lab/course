@@ -1,0 +1,19 @@
+# du -sh on Ubuntu 26.04, at the end of the install
+11G	~/zephyrproject
+1.2G	~/zephyrproject/.venv
+8.0K	~/zephyrproject/.west
+1.7G	~/zephyrproject/zephyr
+1.1G	~/zephyrproject/zephyr/.git
+7.8G	~/zephyrproject/modules
+5.3G	~/zephyrproject/modules/hal
+1.4G	~/zephyrproject/modules/hal/stm32
+398M	~/zephyrproject/modules/hal/espressif
+18M	~/zephyrproject/bootloader
+21M	~/zephyrproject/tools
+2.1G	~/zephyr-sdk-1.0.1
+1.2G	~/zephyr-sdk-1.0.1/hosttools
+761M	~/zephyr-sdk-1.0.1/gnu/arm-zephyr-eabi
+191M	~/zephyr-sdk-1.0.1/gnu/xtensa-espressif_esp32_zephyr-elf
+13G	total
+# .venv after pip install west: 24M
+# git data received by west update (the packs): 2.55 GB; the small workspace: 0.051 GB

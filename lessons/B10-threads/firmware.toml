@@ -1,0 +1,47 @@
+# Every build `python3 tools/build_lesson.py lessons/B10-threads` runs.
+# `expect` lines are checked on native_sim, which runs each program for 3
+# simulated seconds.
+#
+# The experiments (experiments/*.conf: the busy thread yielding or sleeping,
+# slicing off, k_yield, cooperative threads, the shell, the thread analyzer)
+# are NOT listed here: capture.sh builds and runs them, with the logs in logs/
+# (README.md lists the commands).
+
+[[build]]
+app = "two_threads"
+board = "nucleo_f401re"
+
+[[build]]
+app = "two_threads"
+board = "native_sim"
+expect = ["<inf> app: main: nothing left to do, returning",
+          "<inf> app: LED on", "<inf> app: LED off",
+          "<inf> app: temperature 25.3 C", "<inf> app: temperature 25.6 C"]
+
+[[build]]
+app = "who_runs"
+board = "nucleo_f401re"
+
+[[build]]
+app = "who_runs"
+board = "native_sim"
+expect = ["<inf> app: main: start, then return", "<inf> app: b: start",
+          "<inf> app: b: awake", "<inf> app: c: done", "<inf> app: a: done"]
+
+[[build]]
+app = "starve"
+board = "nucleo_f401re"
+
+[[build]]
+app = "starve"
+board = "native_sim"
+expect = ["<inf> app: busy: job 1 done", "<inf> app: busy: job 20 done"]
+
+[[build]]
+app = "slices"
+board = "nucleo_f401re"
+
+[[build]]
+app = "slices"
+board = "native_sim"
+expect = ["<inf> app: a: job 1", "<inf> app: b: job 1", "<inf> app: b: job 10"]

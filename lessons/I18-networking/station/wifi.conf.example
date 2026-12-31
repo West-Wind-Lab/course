@@ -1,0 +1,5 @@
+# Copy this to wifi.conf, write your own network in it, and build with
+# -DEXTRA_CONF_FILE=wifi.conf. Git ignores wifi.conf (.gitignore).
+CONFIG_WIFI_CREDENTIALS_STATIC_TYPE_PSK=y
+CONFIG_WIFI_CREDENTIALS_STATIC_SSID="my-network"
+CONFIG_WIFI_CREDENTIALS_STATIC_PASSWORD="my-password"

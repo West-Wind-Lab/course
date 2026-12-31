@@ -1,0 +1,34 @@
+# Builds `python3 tools/build_lesson.py lessons/I06-scheduler` checks.
+# capture.sh also runs the three apps on QEMU's Cortex-M3.
+
+[[build]]
+app = "states"
+board = "native_sim"
+seconds = 2
+expect = ["t_sleeper  sleeping", "t_waiter   pending", "t_ender    dead",
+          "t_ready    suspended", "ready: my turn at last"]
+
+[[build]]
+app = "queue"
+board = "native_sim"
+seconds = 2
+expect = [" 21.0 ms  urgent", " 26.0 ms  A", " 47.0 ms  B"]
+
+[[build]]
+app = "boot"
+board = "native_sim"
+seconds = 2
+expect = ["6  a thread, priority -1", "7  main(), priority 0"]
+
+# the same three for the Nucleo: built, not run
+[[build]]
+app = "states"
+board = "nucleo_f401re"
+
+[[build]]
+app = "queue"
+board = "nucleo_f401re"
+
+[[build]]
+app = "boot"
+board = "nucleo_f401re"

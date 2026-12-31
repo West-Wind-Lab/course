@@ -1,0 +1,23 @@
+0x00000440 in stuck (channel=..., thread=...) at station/src/sender.c:14
+14	}
+== threads
+  Id   Target Id                                                         Frame 
+* 1    Thread 1 (name: idle, state: 0x0, user_options: 0x1, prio: 0xf)   0x00000440 in stuck (channel=..., thread=...) at station/src/sender.c:14
+  2    Thread 2 (name: sender, state: 0x2, user_options: 0x0, prio: 0x5) __ISB () at modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h:175
+== sender
+[Switching to thread 2 (Thread 2)]
+#0  __ISB () at modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h:175
+175	  __ASM volatile ("isb 0xF":::"memory");
+#0  __ISB () at modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h:175
+#1  arch_swap (key=...) at zephyr/arch/arm/include/cortex_m/kernel_arch_func.h:105
+#2  z_swap_irqlock (key=...) at zephyr/kernel/include/kswap.h:208
+#3  z_swap (lock=..., key=...) at zephyr/kernel/include/kswap.h:219
+#4  z_swap_locked (key=...) at zephyr/kernel/include/kswap.h:234
+#5  0x00002d22 in z_pend_curr (lock=..., key=..., wait_q=..., timeout=...) at zephyr/kernel/sched.c:552
+#6  0x000025de in z_impl_k_sem_take (sem=..., timeout=...) at zephyr/kernel/sem.c:176
+#7  0x00000478 in k_sem_take (sem=..., timeout=...) at /tmp/hang/zephyr/include/generated/zephyr/syscalls/kernel.h:1109
+#8  sender (a=..., b=..., c=...) at station/src/sender.c:23
+#9  0x00000a56 in z_thread_entry (entry=..., p1=..., p2=..., p3=...) at zephyr/kernel/sys/thread_entry.c:60
+== where it waits
+#8  sender (a=..., b=..., c=...) at station/src/sender.c:23
+23			k_sem_take(&answer, K_FOREVER);

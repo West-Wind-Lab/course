@@ -1,0 +1,6 @@
+/ {
+	zephyr,user {
+		out-gpios = <&gpioa 8 GPIO_ACTIVE_HIGH>; /* D7 */
+		in-gpios = <&gpioa 9 GPIO_ACTIVE_HIGH>; /* D8 */
+	};
+};

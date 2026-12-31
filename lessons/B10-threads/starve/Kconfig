@@ -1,0 +1,12 @@
+# Lesson B10: what the busy thread does after each job
+# (experiments/busy_*.conf). Neither: it goes straight on.
+#
+# SPDX-License-Identifier: Apache-2.0
+
+config BUSY_YIELDS
+	bool "busy calls k_yield() after each job"
+
+config BUSY_SLEEPS
+	bool "busy sleeps for 10 ms after each job"
+
+source "Kconfig.zephyr"

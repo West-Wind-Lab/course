@@ -1,0 +1,7 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.039,000] <err> zbus_proxy_agent_ipc: Failed to register IPC endpoint other_core_ipc_ept: -16
+[00:00:00.039,000] <err> zbus_proxy_agent: Failed to initialize backend for proxy agent other_core: -16
+[00:00:00.052,000] <err> zbus_proxy_agent_ipc: Failed to send message via IPC endpoint other_core_ipc_ept: -16
+[00:00:00.052,000] <err> zbus_proxy_agent: Failed to send message via proxy agent 'other_core' backend: -16
+[00:00:02.055,000] <inf> station: busy for three seconds
+[00:00:05.055,000] <inf> station: done

@@ -1,0 +1,15 @@
+/*
+ * Written for video 05 (scene 09): removes the LED's required gpios
+ * property, to show the error a binding gives. Build it on purpose:
+ *
+ *   west build -b nucleo_f401re blinky -- \
+ *       -DEXTRA_DTC_OVERLAY_FILE=../experiments/no_gpios.overlay
+ *
+ * The build stops; code/logs/required_property.log is what it printed.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+&green_led_2 {
+	/delete-property/ gpios;
+};

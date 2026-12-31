@@ -1,0 +1,31 @@
+-- west build: running target initlevels
+[0/1] cd /tmp/nucleo/zephyr && /opt/venv/bin/python3 /opt/zephyrproject/zephyr/scripts/build/check_init_priorities.py --elf-file=/tmp/nucleo/zephyr/zephyr.elf --initlevels
+EARLY
+PRE_KERNEL_1
+  __init___device_dts_ord_9: stm32_clock_control_init(__device_dts_ord_9)
+  __init_st_stm32_common_config: st_stm32_common_config(NULL)
+  __init___device_dts_ord_53: NULL(__device_dts_ord_53)
+  __init___device_dts_ord_21: stm32_gpioport_init(__device_dts_ord_21)
+  __init___device_dts_ord_28: stm32_gpioport_init(__device_dts_ord_28)
+  __init___device_dts_ord_29: stm32_gpioport_init(__device_dts_ord_29)
+  __init___device_dts_ord_63: stm32_exti_init(__device_dts_ord_63)
+  __init___device_dts_ord_95: stm32_gpioport_init(__device_dts_ord_95)
+  __init___device_dts_ord_96: stm32_gpioport_init(__device_dts_ord_96)
+  __init___device_dts_ord_97: stm32_gpioport_init(__device_dts_ord_97)
+  __init___device_dts_ord_98: stm32_gpioport_init(__device_dts_ord_98)
+  __init___device_dts_ord_99: stm32_gpioport_init(__device_dts_ord_99)
+  __init_stm32_exti_gpio_intc_init: stm32_exti_gpio_intc_init(NULL)
+  __init___device_dts_ord_67: uart_stm32_init(__device_dts_ord_67)
+  __init___device_dts_ord_70: uart_stm32_init(__device_dts_ord_70)
+  __init_uart_console_init: uart_console_init(NULL)
+PRE_KERNEL_2
+  __init_sys_clock_driver_init: sys_clock_driver_init(NULL)
+POST_KERNEL
+  __init_enable_logger: enable_logger(NULL)
+  __init_malloc_prepare: malloc_prepare(NULL)
+  __init___device_dts_ord_56: pwm_stm32_init(__device_dts_ord_56)
+  __init___device_dts_ord_48: led_gpio_init(__device_dts_ord_48)
+  __init___device_dts_ord_57: led_pwm_init(__device_dts_ord_57)
+APPLICATION
+  __init_boot_banner: boot_banner(NULL)
+SMP

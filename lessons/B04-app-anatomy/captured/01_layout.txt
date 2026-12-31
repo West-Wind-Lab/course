@@ -1,0 +1,5 @@
+~/my_app$ find . -type f | sort
+./CMakeLists.txt
+./boards/nucleo_f401re.conf
+./prj.conf
+./src/main.c

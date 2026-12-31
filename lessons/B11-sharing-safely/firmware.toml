@@ -1,0 +1,50 @@
+# Lesson B11: the programs `python3 tools/build_lesson.py
+# lessons/B11-sharing-safely` builds. native_sim builds also run for a few
+# simulated seconds and must print every `expect` line.
+
+[[build]]
+app = "race"
+board = "nucleo_f401re"
+
+[[build]]
+app = "race"
+board = "native_sim"
+expect = ["<inf> app: a: 0 -> 1", "<inf> app: a: done", "<inf> app: b: done",
+          "<inf> app: main: counter = "]
+
+[[build]]
+name = "race-mutex-native_sim"
+app = "race"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/mutex.conf"]
+expect = ["<inf> app: main: counter = 100, expected 100"]
+
+[[build]]
+name = "race-atomic-native_sim"
+app = "race"
+board = "native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/atomic.conf"]
+expect = ["<inf> app: main: counter = 100, expected 100"]
+
+[[build]]
+app = "signal"
+board = "nucleo_f401re"
+
+[[build]]
+app = "signal"
+board = "native_sim"
+expect = ["<inf> app: consumer: sample 1 (made 1, waiting 0, lost 0)"]
+
+[[build]]
+app = "inversion"
+board = "nucleo_f401re"
+
+[[build]]
+app = "inversion"
+board = "native_sim"
+expect = ["<inf> app: low: has the lock", "<inf> app: high: wants the lock",
+          "<inf> app: medium: start, needs no lock", "<inf> app: high: done"]
+
+[[build]]
+app = "increment"
+board = "nucleo_f401re"

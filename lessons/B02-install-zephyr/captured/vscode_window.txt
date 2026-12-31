@@ -1,0 +1,21 @@
+What VS Code itself writes, word for word: VS Code 1.150.0 with a new, empty profile, Dev Containers 0.491.0, on
+2026-12-30, in the course's folder (docker/vscode/ has the three files it reads). The texts, in their order:
+
+Extensions view, "dev containers" typed        first in the list: Dev Containers, Microsoft, "Open any folder or
+                                               repository inside a Docker container ...", button "Install"
+File > Open Folder..., zephyr-course           a bar on top: "Restricted Mode is intended for safe code browsing."
+in the lower right corner, for some seconds    "Folder contains a Dev Container configuration file. Reopen folder to
+                                               develop in a container (learn more)."   button "Reopen in Container"
+the bell in the lower right corner             brings the same question back
+after the click                                "Do you trust the authors of the files in this folder?"   "Opening a
+                                               folder in a Dev Container may execute arbitrary code both inside and
+                                               outside the container."   button "Trust Folder & Continue"
+the lower left corner, 10 s after the click    "Dev Container: West Wind Lab"  (the image was there; without it, the
+                                               image is made first: docker_build.txt, 247.9 s)
+the list of files                              "work [Dev Container: West Wind Lab]"
+the terminal                                   "(docker) /work$"
+Ctrl+Shift+B in main.c                         "Which board?"   "the simulator: native_sim (Default)",
+                                               "NUCLEO-F401RE: nucleo_f401re",
+                                               "ESP32-DevKitC: esp32_devkitc/esp32/procpu"
+a missing semicolon in line 11                 a red wave under the end of line 11, main.c in red in the list of files;
+                                               the terminal: vscode_run.txt

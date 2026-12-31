@@ -1,0 +1,6 @@
+	node_sensor: node-sensor {
+		compatible = "westwind,node-sensor";     /* in node/app/boards/native_sim.overlay:3 */
+		location = "outdoor";                    /* in node/app/boards/native_sim.overlay:4 */
+		offset-milli = < 0xffffff6a >;           /* in node/app/boards/native_sim.overlay:5 */
+		readings = < 0x5eba 0x5ef6 0xfffffe0c >; /* in node/app/boards/native_sim.overlay:6 */
+	};

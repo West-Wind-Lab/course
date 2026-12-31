@@ -1,0 +1,91 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: blinking every 1000 ms
+
+uart:~$ help
+Please press the <Tab> button to see all available commands.
+You can also use the <Tab> button to prompt or auto-complete all commands or its subcommands.
+You can try to call commands with <-h> or <--help> parameter for more information.
+
+Shell supports following meta-keys:
+  Ctrl + (a key from: abcdefklnptuw)
+  Alt  + (a key from: bf)
+Please refer to shell documentation for more details.
+
+Available commands:
+  blink    : Show or set the blink period: blink [ms]
+  clear    : Clear screen.
+  date     : Date commands
+  device   : Device commands
+  devmem   : Read/write physical memory
+             Usage:
+             Read memory at address with optional width:
+             devmem <address> [<width>]
+             Write memory at address with mandatory width and value:
+             devmem <address> <width> <value>
+  help     : Prints the help message.
+  history  : Command history.
+  kernel   : Kernel commands
+  log      : Commands for controlling logger
+  rem      : Ignore lines beginning with 'rem '
+  resize   : Console gets terminal screen size or assumes default in case the
+             readout fails. It must be executed after each terminal width change
+             to ensure correct text display.
+  retval   : Print return value of most recent command
+  shell    : Useful, not Unix-like shell commands.
+[00:00:01.010,000] <dbg> app.main: LED off
+uart:~$ blink
+period: 1000 ms
+[00:00:02.020,000] <dbg> app.main: LED on
+uart:~$ log enable inf app
+uart:~$ blink 200
+period now 200 ms
+uart:~$ log enable dbg app
+[00:00:05.260,000] <dbg> app.main: LED on
+[00:00:05.470,000] <dbg> app.main: LED off
+[00:00:05.680,000] <dbg> app.main: LED on
+[00:00:05.890,000] <dbg> app.main: LED off
+[00:00:06.100,000] <dbg> app.main: LED on
+uart:~$ log enable inf app
+uart:~$ log status
+module_name                              | current | built-in
+----------------------------------------------------------
+app                                      | inf     | dbg
+cbprintf_package                         | inf     | inf
+gpio_emul                                | inf     | inf
+log                                      | inf     | inf
+log_mgmt                                 | inf     | inf
+os                                       | inf     | inf
+os_heap                                  | inf     | inf
+shell.shell_uart                         | inf     | inf
+shell_uart                               | inf     | inf
+sys_getopt                               | inf     | inf
+uart:~$ kernel
+  cycles   sleep    thread   uptime   version
+uart:~$ kernel thread list
+Scheduler: 0 since last call
+Threads:
+*0x80618a0 shell_uart
+	options: 0x0, priority: 14 timeout: 0
+	state: queued, entry: 0x804f77b
+	stack size 2048, unused 2024, usage 24 / 2048 (1 %)
+
+ 0x8062200 idle
+	options: 0x1, priority: 15 timeout: 0
+	state: , entry: 0x80537bd
+	stack size 256, unused 232, usage 24 / 256 (9 %)
+
+ 0x80622c0 main
+	options: 0x1, priority: 0 timeout: 17
+	state: sleeping, entry: 0x8053439
+	stack size 1024, unused 1000, usage 24 / 1024 (2 %)
+
+uart:~$ device list
+devices:
+- uart (READY)
+  DT node labels: uart0
+- gpio_emul (READY)
+  DT node labels: gpio0
+uart:~$ blink fast
+give a period from 50 to 5000 ms
+uart:~$
+Stopped at 12.000s

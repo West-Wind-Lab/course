@@ -1,0 +1,77 @@
+*** Booting Zephyr OS build v4.5.0 ***
+=================================================================
+==3059==ERROR: AddressSanitizer: heap-buffer-overflow on address 0xe5d00f78 at pc 0xe84c2f24 bp 0xe3bf6188 sp 0xe3bf5d64
+WRITE of size 9 at 0xe5d00f78 thread T2
+    #0 0xe84c2f23 in strcpy ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:563
+    #1 0x8049a3c in main desk/src/main.c:23
+    #2 0x804e666 in bg_thread_main zephyr/kernel/init.c:341
+    #3 0x804cb64 in z_thread_entry zephyr/kernel/sys/thread_entry.c:60
+    #4 0x804d27f in posix_arch_thread_entry zephyr/arch/posix/core/thread.c:124
+    #5 0x80525a4 in nct_thread_starter zephyr/scripts/native_simulator//common/src/nct.c:291
+    #6 0xe8468cdf in asan_thread_start ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:234
+
+0xe5d00f78 is located 0 bytes after 8-byte region [0xe5d00f70,0xe5d00f78)
+allocated by thread T2 here:
+    #0 0xe851472f in malloc ../../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x8049a2d in main desk/src/main.c:21
+    #2 0x804e666 in bg_thread_main zephyr/kernel/init.c:341
+    #3 0x804cb64 in z_thread_entry zephyr/kernel/sys/thread_entry.c:60
+    #4 0x804d27f in posix_arch_thread_entry zephyr/arch/posix/core/thread.c:124
+    #5 0x80525a4 in nct_thread_starter zephyr/scripts/native_simulator//common/src/nct.c:291
+    #6 0xe8468cdf in asan_thread_start ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:234
+
+Thread T2 created by T1 here:
+    #0 0xe84875ab in pthread_create ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:245
+    #1 0x8052d7d in nct_new_thread zephyr/scripts/native_simulator//common/src/nct.c:414
+    #2 0x804d453 in posix_new_thread zephyr/arch/posix/core/posix_core_nsi.c:48
+    #3 0x804d03e in arch_new_thread zephyr/arch/posix/core/thread.c:55
+    #4 0x804ecac in z_setup_new_thread zephyr/kernel/thread.c:934
+    #5 0x804e846 in prepare_multithreading zephyr/kernel/init.c:457
+    #6 0x804e846 in z_cstart zephyr/kernel/init.c:588
+    #7 0x8051b23 in sw_wrapper zephyr/scripts/native_simulator//common/src/nce.c:149
+    #8 0xe8468cdf in asan_thread_start ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:234
+
+Thread T1 created by T0 here:
+    #0 0xe84875ab in pthread_create ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:245
+    #1 0x8051bea in nce_boot_cpu zephyr/scripts/native_simulator//common/src/nce.c:171
+    #2 0x804d4fa in posix_boot_cpu zephyr/soc/native/inf_clock/soc.c:126
+    #3 0x805975f in nsif_cpu0_boot zephyr/boards/native/native_sim/nsi_if.c:24
+    #4 0x80543a5 in nsif_cpun_boot zephyr/scripts/native_simulator//common/src/nsi_cpun_if.c:16
+    #5 0x8053499 in nsi_cpu_auto_boot zephyr/scripts/native_simulator//common/src/nsi_cpu_ctrl.c:38
+    #6 0x80517a4 in nsi_init zephyr/scripts/native_simulator//common/src/main.c:87
+    #7 0x80517d7 in main zephyr/scripts/native_simulator//common/src/main.c:119
+    #8 0xe80f4cc2  (/lib32/libc.so.6+0x24cc2) (BuildId: d479c62b849aa17bd85ca4b50a14b79cc2383953)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow ../../../../../src/libsanitizer/asan/asan_interceptors.cpp:563 in strcpy
+Shadow bytes around the buggy address:
+  0xe5d00c80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0xe5d00d00: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0xe5d00d80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0xe5d00e00: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0xe5d00e80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+=>0xe5d00f00: fa fa fa fa fa fa fa fa fa fa fa fa fa fa 00[fa]
+  0xe5d00f80: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0xe5d01000: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0xe5d01080: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0xe5d01100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0xe5d01180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==3059==ABORTING

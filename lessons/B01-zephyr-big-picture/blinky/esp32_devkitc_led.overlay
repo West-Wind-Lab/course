@@ -1,0 +1,23 @@
+/*
+ * The ESP32-DevKitC has no user LED. Wire one (with a resistor) to GPIO 2
+ * and describe it here, so blinky finds an led0 (video 01, scene 22):
+ *
+ *   west build -b esp32_devkitc/esp32/procpu blinky -- \
+ *       -DEXTRA_DTC_OVERLAY_FILE=esp32_devkitc_led.overlay
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	leds {
+		compatible = "gpio-leds";
+
+		my_led: led_0 {
+			gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+		};
+	};
+
+	aliases {
+		led0 = &my_led;
+	};
+};

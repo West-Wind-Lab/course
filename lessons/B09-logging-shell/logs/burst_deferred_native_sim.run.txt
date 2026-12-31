@@ -1,0 +1,35 @@
+[00:00:00.000,000] <inf> burst: message 70 of 100
+[00:00:00.000,000] <inf> burst: message 71 of 100
+--- 71 messages dropped ---
+[00:00:00.000,000] <inf> burst: message 72 of 100
+[00:00:00.000,000] <inf> burst: message 73 of 100
+[00:00:00.000,000] <inf> burst: message 74 of 100
+[00:00:00.000,000] <inf> burst: message 75 of 100
+[00:00:00.000,000] <inf> burst: message 76 of 100
+[00:00:00.000,000] <inf> burst: message 77 of 100
+[00:00:00.000,000] <inf> burst: message 78 of 100
+[00:00:00.000,000] <inf> burst: message 79 of 100
+[00:00:00.000,000] <inf> burst: message 80 of 100
+[00:00:00.000,000] <inf> burst: message 81 of 100
+[00:00:00.000,000] <inf> burst: message 82 of 100
+[00:00:00.000,000] <inf> burst: message 83 of 100
+[00:00:00.000,000] <inf> burst: message 84 of 100
+[00:00:00.000,000] <inf> burst: message 85 of 100
+[00:00:00.000,000] <inf> burst: message 86 of 100
+[00:00:00.000,000] <inf> burst: message 87 of 100
+[00:00:00.000,000] <inf> burst: message 88 of 100
+[00:00:00.000,000] <inf> burst: message 89 of 100
+[00:00:00.000,000] <inf> burst: message 90 of 100
+[00:00:00.000,000] <inf> burst: message 91 of 100
+[00:00:00.000,000] <inf> burst: message 92 of 100
+[00:00:00.000,000] <inf> burst: message 93 of 100
+[00:00:00.000,000] <inf> burst: message 94 of 100
+[00:00:00.000,000] <inf> burst: message 95 of 100
+[00:00:00.000,000] <inf> burst: message 96 of 100
+[00:00:00.000,000] <inf> burst: message 97 of 100
+[00:00:00.000,000] <inf> burst: message 98 of 100
+[00:00:00.000,000] <inf> burst: message 99 of 100
+[00:00:00.000,000] <inf> burst: message 100 of 100
+[00:00:00.000,000] <inf> burst: after the burst
+
+Stopped at 2.000s

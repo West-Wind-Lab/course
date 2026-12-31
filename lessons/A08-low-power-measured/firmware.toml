@@ -1,0 +1,14 @@
+# Builds `python3 tools/build_lesson.py lessons/A08-low-power-measured`
+# checks. The other builds are in capture.sh.
+
+[[build]]
+app = "station"
+board = "native_sim"
+
+[[build]]
+app = "station"
+board = "nucleo_f401re"
+
+[[build]]
+app = "deep"
+board = "esp32_devkitc/esp32/procpu"

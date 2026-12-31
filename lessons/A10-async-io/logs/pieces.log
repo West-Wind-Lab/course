@@ -1,0 +1,6 @@
+uart connected to pseudotty: /dev/pts/0
+*** Booting Zephyr OS build v4.5.0 ***
+1230 ms: [wind 10.4]
+3120 ms: [wind 1]
+3140 ms: [2.6]
+3750 ms: [wind 13.1]

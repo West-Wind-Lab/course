@@ -1,0 +1,48 @@
+[-h] [--h] [--help] [-?] [-color] [-no-color] [-force-color] [-rt] [-no-rt] [-rt-drift=<dratio>] 
+[-rt-ratio=<ratio>] [-rt-period=<period>] [-rtc-offset=<time_offset>] [-rtc-reset] 
+[-stop_at=<time>] [-flash=<path>] [-flash_erase] [-flash_rm] [-flash_in_ram] [-flash@0=<path>] 
+[-flash@0_erase] [-flash@0_rm] [-flash@0_in_ram] [-testargs <arg>...] 
+
+ [-h] [--h] [--help] [-?]     :Display this help
+ [-color]                     :(default) Enable color in traces if printing to console
+ [-no-color]                  :Disable color in traces even if printing to console
+ [-force-color]               :Enable color in traces even if printing to files/pipes
+ [-rt]                        :Slow down the execution to the host real time, or a ratio of it (see 
+                              --rt-ratio below)
+ [-no-rt]                     :Do NOT slow down the execution to real time, but advance the simulate
+                              d time as fast as possible and decoupled from the host time
+ [-rt-drift=<dratio>]         :Drift of the simulated clock relative to the host real time. Normally
+                               this would be set to a value of a few ppm (e.g. 50e-6) This option ha
+                              s no effect in non real time mode
+ [-rt-ratio=<ratio>]          :Relative speed of the simulated time vs real time. For ex. set to 2 t
+                              o have simulated time pass at double the speed of real time. Note that
+                               both rt-drift & rt-ratio adjust the same clock speed, and therefore i
+                              t does not make sense to use them simultaneously. This option has no e
+                              ffect in non real time mode
+ [-rt-period=<period>]        :In seconds, periodicity at which real time and simulated time will be
+                               sync'ed. For ex. set to 50e-3 to have the simulation held every 50ms 
+                              until the real time catches up. By default it is 10ms. This option has
+                               no effect in non real time mode, but setting it implies `-rt`
+ [-rtc-offset=<time_offset>]  :At boot, offset the RTC clock by this amount of seconds
+ [-rtc-reset]                 :Start the simulated real time clock at 0. Otherwise it starts matchin
+                              g the value provided by the host real time clock
+ [-stop_at=<time>]            :In simulated seconds, when to stop automatically
+ [-flash=<path>]              :Path to binary file to be used as flash by flash, by default "flash.b
+                              in"
+ [-flash_erase]               :Erase the flash content of flash at startup
+ [-flash_rm]                  :Remove the flash file of flash when terminating the execution
+ [-flash_in_ram]              :Instead of a file, keep the content of flash just in RAM. If this is 
+                              set, flash, flash_erase & flash_rm are ignored. The flash content is a
+                              lways erased at startup.
+ [-flash@0=<path>]            :Path to binary file to be used as flash by flash@0, by default "flash
+                              .bin"
+ [-flash@0_erase]             :Erase the flash content of flash@0 at startup
+ [-flash@0_rm]                :Remove the flash file of flash@0 when terminating the execution
+ [-flash@0_in_ram]            :Instead of a file, keep the content of flash@0 just in RAM. If this i
+                              s set, flash@0, flash@0_erase & flash@0_rm are ignored. The flash cont
+                              ent is always erased at startup.
+ [-testargs <arg>...]         :Any argument that follows will be ignored by the top level, and made 
+                              available for possible tests
+
+Note that which options are available depends on the enabled features/drivers
+

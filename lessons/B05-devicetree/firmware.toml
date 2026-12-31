@@ -1,0 +1,24 @@
+# Every build `python3 tools/build_lesson.py lessons/B05-devicetree` runs.
+# `expect` lines are checked on native_sim.
+#
+# Two builds shown in the video fail on purpose and are NOT listed here
+# (tools/build_lesson.py must pass): blinky for the ESP32-DevKitC without the
+# overlay (the video, logs/blinky_esp32_no_overlay.log) and blinky on the
+# Nucleo with experiments/no_gpios.overlay (the video,
+# logs/required_property.log). README.md has their commands.
+
+[[build]]
+app = "blinky"
+board = "nucleo_f401re"
+
+[[build]]
+app = "blinky"
+board = "esp32_devkitc/esp32/procpu"
+args = ["-DEXTRA_DTC_OVERLAY_FILE=esp32_devkitc_led.overlay"]
+
+# native_sim has an emulated led0, so blinky runs there and prints the lines
+# the board clip of the video shows on the Nucleo's serial console.
+[[build]]
+app = "blinky"
+board = "native_sim"
+expect = ["*** Booting Zephyr OS build v4.5.0 ***", "LED state: OFF", "LED state: ON"]

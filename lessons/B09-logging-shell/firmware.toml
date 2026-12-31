@@ -1,0 +1,52 @@
+# Every build `python3 tools/build_lesson.py lessons/B09-logging-shell` runs.
+# `expect` lines are checked on native_sim, which runs each program for 3
+# simulated seconds.
+#
+# The experiments (deferred logging and a bigger buffer for log_burst) and the
+# shell sessions are NOT listed here: capture.sh builds and runs them, with
+# the logs in logs/ (README.md lists the commands).
+
+[[build]]
+app = "log_basics"
+board = "nucleo_f401re"
+
+[[build]]
+app = "log_basics"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "log_basics"
+board = "native_sim"
+expect = ["printk: just the text",
+          "<inf> app: information: running on native_sim/native",
+          "<dbg> sensor.sensor_read: raw 1013, 253 tenths of a degree",
+          "<inf> app: reading 3: 25.9 C"]
+
+[[build]]
+app = "log_burst"
+board = "nucleo_f401re"
+
+[[build]]
+app = "log_burst"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "log_burst"
+board = "native_sim"
+expect = ["<inf> burst: message 1 of 100", "<inf> burst: message 100 of 100",
+          "<inf> burst: after the burst"]
+
+[[build]]
+app = "shell_blink"
+board = "nucleo_f401re"
+
+[[build]]
+app = "shell_blink"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "shell_blink"
+board = "native_sim"
+# The shell is on its own pseudo terminal here; standard output shows its
+# name and the first log line.
+expect = ["uart connected to pseudotty", "<inf> app: blinking every 1000 ms"]

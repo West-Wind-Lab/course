@@ -1,0 +1,12 @@
+# Builds `python3 tools/build_lesson.py lessons/I18-networking` checks: the
+# station for the simulator and for the ESP32's Wi-Fi. The run with a network
+# is in capture.sh: it needs a virtual network card.
+
+[[build]]
+app = "station"
+board = "native_sim"
+
+[[build]]
+app = "station"
+board = "esp32_devkitc/esp32/procpu"
+args = ["-DEXTRA_CONF_FILE=wifi.conf.example"]

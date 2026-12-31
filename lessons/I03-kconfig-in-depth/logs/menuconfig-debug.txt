@@ -1,0 +1,135 @@
+TITLE Zephyr Kernel Configuration
+==== main help lines
+[Space/Enter] Toggle/enter  [ESC] Leave menu           [S] Save
+[O] Load                    [?] Symbol info            [/] Jump to symbol
+[F] Toggle show-help mode   [C] Toggle show-name mode  [A] Toggle show-all mode
+[Q] Quit (prompts for save) [D] Save minimal config (advanced)
+==== (Top) -> Modules
+'[ ] Build only mode (do not link firmware blob)'
+'    *** Available modules. ***'
+'    node (/home/you/node-workspace/node)  --->'
+'    cmsis_6 (/home/you/node-workspace/modules/hal/cmsis_6)  ----'
+'    hal_espressif (/home/you/node-workspace/modules/hal/espressif)  ----'
+'    picolibc (/home/you/node-workspace/modules/lib/picolibc)  --->'
+'[ ] LVGL support'
+'[ ] Microchip MEC HAL drivers support'
+'[ ] Microchip MPFS HAL drivers support'
+'[ ] Microchip MEC5 HAL drivers support'
+'[ ] MIPI SyS-T Library Support'
+'[ ] Telink Drivers'
+'[ ] MCUboot bootloader support'
+'[ ] MCUboot utility library  ----'
+'[ ] WPA Supplicant from hostap project [EXPERIMENTAL]'
+'    *** Unavailable modules, please install those via the project manifest. ***'
+'    *** hal_bouffalolab module not available. ***'
+'    *** hal_gigadevice module not available. ***'
+'    *** hal_nordic module not available. ***'
+'    *** hal_nxp module not available. ***'
+'    *** liblc3 module not available. ***'
+'    *** libsbc module not available. ***'
+'    *** LittleFS module not available. ***'
+'    *** mbedtls module not available. ***'
+'    *** Trusted-firmware-m module not available. ***'
+'    *** Trusted-firmware-a module not available. ***'
+'    *** Nanopb module not available. ***'
+'    *** loramac-node module not available. ***'
+'    *** LoRa Basics Modem module not available. ***'
+'    *** zcbor module not available. ***'
+'    *** Segger module not available. ***'
+'    *** LVGL module not available. ***'
+'    *** cmsis module not available. ***'
+'    *** cmsis-dsp module not available. ***'
+'    *** cmsis-nn module not available. ***'
+'    *** Dhara module not available. ***'
+==== (Top) -> Modules -> node (/home/you/node-workspace/node)
+'    Node  --->'
+==== (Top) -> Modules -> node (/home/you/node-workspace/node) -> Node
+'[*] Readings as text, for the uplink  --->'
+'[*] Send readings on a zbus channel'
+'(100)   Time between readings (ms)'
+==== ... -> Node -> Readings as text, for the uplink
+'(2) Digits after the point'
+'    Unit (Celsius)  --->'
+'    Max compiled-in log level for payload (Debug)  --->'
+==== information page: NODE_PAYLOAD_DECIMALS
+Name: NODE_PAYLOAD_DECIMALS
+Prompt: Digits after the point
+Type: int
+Value: 2
+
+Help:
+
+  How many digits payload() keeps after the point.
+
+Direct dependencies (=y):
+     NODE_PAYLOAD(=y)
+
+Default:
+  - 2
+
+Kconfig definition, with parent deps. propagated to 'depends on'
+================================================================
+
+At /home/you/node-workspace/node/lib/payload/Kconfig:9
+Included via /home/you/node-workspace/zephyr/Kconfig:8 -> Kconfig.zephyr:42 -> modules/Kconfig:21 -> /home/you/node-workspace/build-debug/Kconfig/Kconfig.modules:2 -> /home/you/node-workspace/node/Kconfig:4
+Menu path: (Top) -> Modules -> node (/home/you/node-workspace/node) -> Node -> Readings as text, for the uplink
+
+  config NODE_PAYLOAD_DECIMALS
+  	int "Digits after the point"
+  	range 0 3
+  	default 2
+  	depends on NODE_PAYLOAD(=y)
+  	help
+  	  How many digits payload() keeps after the point.
+==== information page: NODE_UPLINK
+Name: NODE_UPLINK
+Prompt: Send readings on a zbus channel
+Type: bool
+Value: y
+
+Help:
+
+  uplink_send() publishes a reading's text on node_uplink_chan.
+
+Direct dependencies (=y):
+     ZBUS(=y)
+
+Kconfig definition, with parent deps. propagated to 'depends on'
+================================================================
+
+At /home/you/node-workspace/node/lib/uplink/Kconfig:1
+Included via /home/you/node-workspace/zephyr/Kconfig:8 -> Kconfig.zephyr:42 -> modules/Kconfig:21 -> /home/you/node-workspace/build-debug/Kconfig/Kconfig.modules:2 -> /home/you/node-workspace/node/Kconfig:5
+Menu path: (Top) -> Modules -> node (/home/you/node-workspace/node) -> Node
+
+  config NODE_UPLINK
+  	bool "Send readings on a zbus channel"
+  	depends on ZBUS(=y)
+  	help
+  	  uplink_send() publishes a reading's text on node_uplink_chan.
+==== information page: NODE_PERIOD_MS
+Name: NODE_PERIOD_MS
+Prompt: Time between readings (ms)
+Type: int
+Value: 100
+
+Direct dependencies (=y):
+     NODE_UPLINK(=y)
+
+Defaults:
+  - 100
+    Condition (=y):
+       BOARD_NATIVE_SIM(=y)
+  - 1000
+
+Kconfig definition, with parent deps. propagated to 'depends on'
+================================================================
+
+At /home/you/node-workspace/node/lib/uplink/Kconfig:7
+Included via /home/you/node-workspace/zephyr/Kconfig:8 -> Kconfig.zephyr:42 -> modules/Kconfig:21 -> /home/you/node-workspace/build-debug/Kconfig/Kconfig.modules:2 -> /home/you/node-workspace/node/Kconfig:5
+Menu path: (Top) -> Modules -> node (/home/you/node-workspace/node) -> Node -> Send readings on a zbus channel
+
+  config NODE_PERIOD_MS
+  	int "Time between readings (ms)"
+  	default 100 if BOARD_NATIVE_SIM(=y)
+  	default 1000
+  	depends on NODE_UPLINK(=y)

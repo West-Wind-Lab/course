@@ -1,0 +1,14 @@
+# Lesson B12: a long job beside the timer's work (experiments/slow_item.conf),
+# then on a work queue of its own (experiments/own_queue.conf).
+#
+# SPDX-License-Identifier: Apache-2.0
+
+config DEFERRED_SLOW_MS
+	int "Milliseconds the report job takes (0: no report)"
+	default 0
+	range 0 1000
+
+config DEFERRED_OWN_QUEUE
+	bool "Run the report job on a work queue of its own"
+
+source "Kconfig.zephyr"

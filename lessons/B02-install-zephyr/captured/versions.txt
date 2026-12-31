@@ -1,0 +1,8 @@
+cmake version 4.2.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+Python 3.14.4
+Version: DTC 1.7.2
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"

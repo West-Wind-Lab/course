@@ -1,0 +1,15 @@
+/* A BME280 breakout on the ESP32's I2C0: SDA on GPIO21, SCL on GPIO22.
+ * Address 0x76 with the chip's SDO pin to ground; many breakouts tie it
+ * high instead: then 0x77 (i2c scan tells). */
+/ {
+	aliases {
+		ambient = &bme280;
+	};
+};
+
+&i2c0 {
+	bme280: bme280@76 {
+		compatible = "bosch,bme280";
+		reg = <0x76>;
+	};
+};

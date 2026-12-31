@@ -1,0 +1,16 @@
+[00:00:00.000,000] <inf> emul: Registering 1 emulator(s) for i2c@100
+[00:00:00.000,000] <inf> i2c_emul_ctlr: Register emulator 'thermo@48' at I2C addr 48
+[00:00:00.000,000] <inf> chip: asleep
+[00:00:00.000,000] <inf> chip: awake
+*** Booting Zephyr OS build v4.5.0 ***
+20.500 C
+19.500 C
+18.500 C
+17.500 C
+16.500 C
+15.500 C
+14.500 C
+13.500 C
+12.500 C
+11.500 C
+the chip was awake for 10620 ms of 10620

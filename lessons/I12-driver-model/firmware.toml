@@ -1,0 +1,10 @@
+# Builds `python3 tools/build_lesson.py lessons/I12-driver-model` checks. The
+# build that must fail (early.conf) runs in capture.sh.
+
+[[build]]
+app = "driver"
+board = "native_sim/native/64"
+
+[[build]]
+app = "driver"
+board = "nucleo_f401re"

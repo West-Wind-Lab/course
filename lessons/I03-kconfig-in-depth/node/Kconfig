@@ -1,0 +1,7 @@
+# The node module's options: one menu in menuconfig, under "Modules".
+menu "Node"
+
+rsource "lib/payload/Kconfig"
+rsource "lib/uplink/Kconfig"
+
+endmenu

@@ -1,0 +1,45 @@
+# Every build `python3 tools/build_lesson.py lessons/B06-kconfig` runs.
+# `expect` lines are checked on native_sim: the video shows them, so they must
+# be what Zephyr prints.
+#
+# firmware.py names each build folder <app>-<board>, so builds of the same
+# app with different args use different spellings of the same target:
+# native_sim = native_sim/native (32-bit), native_sim/native/64 (64-bit),
+# nucleo_f401re = nucleo_f401re/stm32f401xe.
+
+# prj.conf only: logging on at the default level 3.
+[[build]]
+app = "switches"
+board = "native_sim"
+expect = ["logging on, default level 3", "thread analyzer off",
+          "<inf> app: an info message"]
+
+# prj.conf + debug.conf: the level becomes 4 and the debug message appears,
+# while the thread analyzer does not stick on native_sim. The build log has
+# the Kconfig warning shown in the video.
+[[build]]
+app = "switches"
+board = "native_sim/native"
+args = ["-DEXTRA_CONF_FILE=debug.conf"]
+expect = ["logging on, default level 4", "thread analyzer off",
+          "<inf> app: an info message", "<dbg> app.main: a debug message"]
+
+# Logging switched off: the configuration the video makes in menuconfig (LOG =
+# n saved into build/zephyr/.config). Here CONFIG_LOG=n comes from the command
+# line, which gives the same .config.
+[[build]]
+app = "switches"
+board = "native_sim/native/64"
+args = ["-DCONFIG_LOG=n"]
+expect = ["logging off", "thread analyzer off"]
+
+# The Nucleo, prj.conf only.
+[[build]]
+app = "switches"
+board = "nucleo_f401re"
+
+# The Nucleo with debug.conf: no warning, CONFIG_THREAD_ANALYZER=y.
+[[build]]
+app = "switches"
+board = "nucleo_f401re/stm32f401xe"
+args = ["-DEXTRA_CONF_FILE=debug.conf"]

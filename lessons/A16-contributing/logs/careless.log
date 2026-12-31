@@ -1,0 +1,19 @@
+$ ./scripts/ci/check_compliance.py -c HEAD~1.. -m Gitlint -m Checkpatch -m GitDiffCheck -o /tmp/r.xml
+Running 3 checks using 3 parallel workers
+ERROR   : Test Checkpatch failed: 
+TRAILING_WHITESPACE: trailing whitespace
+File:soc/espressif/esp32/default_appcpu.ld
+Line:114
+ERROR   : Test GitDiffCheck failed: 
+22ddc544a882651050ff38022b74acf8606483b2: soc/espressif/esp32/default_appcpu.ld:114: trailing whitespace.
+ERROR   : Test Gitlint failed: 
+1: UC2 Commit message does not contain a 'Signed-off-by:' line
+1: UC3 Commit title does not follow [subsystem]: [subject] (and should not start with literal subsys or treewide): "Fixed the linker script."
+1: UC6 Commit message body is empty, should at least have 1 line(s).
+3: B6 Body message is missing
+Completed GitDiffCheck                   tests in /tmp/ws/zephyr
+Completed Checkpatch                     tests in /tmp/ws/zephyr
+Completed Gitlint                        tests in /tmp/ws/zephyr
+3 check(s) failed
+
+Complete results in /tmp/r.xml

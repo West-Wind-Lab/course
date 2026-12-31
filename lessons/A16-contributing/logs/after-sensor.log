@@ -1,0 +1,27 @@
+*** Booting Zephyr OS build v4.5.1-83-g30f55778e609 ***
+[00:00:00.208,000] <inf> sensor: measuring every 500 ms
+[00:00:00.208,000] <inf> sensor: measured 1
+[00:00:00.709,000] <inf> sensor: measured 2
+[00:00:01.210,000] <inf> sensor: measured 3
+[00:00:01.711,000] <inf> sensor: measured 4
+[00:00:02.212,000] <inf> sensor: measured 5
+[00:00:02.713,000] <inf> sensor: measured 6
+[00:00:03.213,000] <inf> sensor: measured 7
+[00:00:03.713,000] <inf> sensor: measured 8
+[00:00:04.214,000] <inf> sensor: measured 9
+[00:00:04.714,000] <inf> sensor: measured 10
+[00:00:05.215,000] <inf> sensor: measured 11
+[00:00:05.717,000] <inf> sensor: measured 12
+[00:00:06.217,000] <inf> sensor: measured 13
+[00:00:06.718,000] <inf> sensor: measured 14
+[00:00:07.220,000] <inf> sensor: measured 15
+[00:00:07.720,000] <inf> sensor: measured 16
+[00:00:08.221,000] <inf> sensor: measured 17
+[00:00:08.723,000] <inf> sensor: measured 18
+[00:00:09.223,000] <inf> sensor: measured 19
+[00:00:09.724,000] <inf> sensor: measured 20
+[00:00:10.226,000] <inf> sensor: measured 21
+[00:00:10.727,000] <inf> sensor: measured 22
+[00:00:11.228,000] <inf> sensor: measured 23
+[00:00:11.730,000] <inf> sensor: measured 24
+[00:00:12.230,000] <inf> sensor: measured 25

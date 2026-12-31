@@ -1,0 +1,10 @@
+*** Booting Zephyr OS build v4.5.0 ***
+name   leds
+config 0x40dd50
+api    0x40e690
+data   (nil)
+ready  1
+led_on(leds, 0): 0
+led_on(leds, 7): -22
+
+Stopped at 2.020s

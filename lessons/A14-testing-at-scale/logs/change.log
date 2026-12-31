@@ -1,0 +1,26 @@
+INFO    - Using Ninja..
+INFO    - Zephyr version: v4.5.0
+INFO    - Using 'zephyr/gnu' toolchain variant.
+INFO    - Selecting default platforms per testsuite scenario
+INFO    - Building initial testsuite list...
+INFO    - Built testsuite list in 0.00 seconds
+INFO    - Writing JSON report /tmp/change/testplan.json
+INFO    - JOBS: 2
+INFO    - Adding tasks to the queue...
+INFO    - Added initial list of jobs to queue
+INFO    - 1/5 nucleo_f401re/stm32f401xe station.report                                     NOT RUN (build <zephyr/gnu>)
+INFO    - 2/5 nucleo_f401re/stm32f401xe station.wire                                       NOT RUN (build <zephyr/gnu>)
+INFO    - 3/5 native_sim/native         station.report                                     PASSED (native 0.009s <host/gnu>)
+INFO    - 4/5 nucleo_f401re/stm32f401xe station.average                                    NOT RUN (build <zephyr/gnu>)
+INFO    - 5/5 native_sim/native         station.average                                    PASSED (native 0.002s <host/gnu>)
+
+INFO    - 3 test scenarios (5 configurations) selected, 0 configurations filtered (0 by static filter, 0 at runtime).
+INFO    - 2 of 5 executed test configurations passed (40.00%), 3 built (not run), 0 failed, 0 errored, with no warnings in 64.25 seconds.
+INFO    - 3 of 3 executed test cases passed (100.00%) on 1 out of total 1784 platforms (0.06%).
+INFO    - 4 selected test cases not executed: 4 not run (built only).
+INFO    - 2 test configurations executed on platforms, 3 test configurations were only built.
+INFO    - Saving reports...
+INFO    - Writing JSON report /tmp/change/twister.json
+INFO    - Writing xunit report /tmp/change/twister.xml...
+INFO    - Writing xunit report /tmp/change/twister_report.xml...
+INFO    - Run completed

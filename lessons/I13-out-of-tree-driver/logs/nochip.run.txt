@@ -1,0 +1,6 @@
+[00:00:00.000,000] <inf> emul: Registering 1 emulator(s) for i2c@100
+[00:00:00.000,000] <wrn> emul: Cannot find emulator for 'thermo@48'
+*** Booting Zephyr OS build v4.5.0 ***
+thermo@48 is not ready
+
+Stopped at 3.000s

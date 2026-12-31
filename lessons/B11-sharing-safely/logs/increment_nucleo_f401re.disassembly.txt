@@ -1,0 +1,36 @@
+
+build/zephyr/zephyr.elf:     file format elf32-littlearm
+
+
+Disassembly of section rom_start:
+
+Disassembly of section text:
+
+08000458 <plain_increment>:
+ 8000458:	ldr	r2, [pc, #8]	@ (8000464 <plain_increment+0xc>)
+ 800045a:	ldr	r3, [r2, #0]
+ 800045c:	adds	r3, #1
+ 800045e:	str	r3, [r2, #0]
+ 8000460:	bx	lr
+ 8000462:	nop
+ 8000464:	.word	0x2000025c
+
+build/zephyr/zephyr.elf:     file format elf32-littlearm
+
+
+Disassembly of section rom_start:
+
+Disassembly of section text:
+
+08000468 <atomic_increment>:
+ 8000468:	ldr	r3, [pc, #24]	@ (8000484 <atomic_increment+0x1c>)
+ 800046a:	dmb	ish
+ 800046e:	ldrex	r1, [r3]
+ 8000472:	adds	r1, #1
+ 8000474:	strex	r2, r1, [r3]
+ 8000478:	cmp	r2, #0
+ 800047a:	bne.n	800046e <atomic_increment+0x6>
+ 800047c:	dmb	ish
+ 8000480:	bx	lr
+ 8000482:	nop
+ 8000484:	.word	0x20000258

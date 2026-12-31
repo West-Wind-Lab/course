@@ -1,0 +1,49 @@
+/* The memory both programs can see, and the signal between them.
+ *
+ * Zephyr's sample (samples/subsys/zbus/proxy_agent_ipc, 4.5.0) puts these a
+ * little higher, where they overlap the second core's own data. They are
+ * below it here: 0x3ffe5640 to 0x3ffe8714.
+ */
+/delete-node/ &shm0;
+
+/ {
+	bell: bell {
+		compatible = "westwind,patient-mbox";
+		behind = <&mbox0>;
+		#mbox-cells = <1>;
+	};
+
+	soc {
+		to_sensor: memory@3ffe5640 {
+			compatible = "mmio-sram";
+			reg = <0x3ffe5640 0x1800>;
+		};
+
+		to_station: memory@3ffe6e40 {
+			compatible = "mmio-sram";
+			reg = <0x3ffe6e40 0x1800>;
+		};
+
+		/* one word: the sensor is awake */
+		awake: memory@3ffe8710 {
+			compatible = "mmio-sram";
+			reg = <0x3ffe8710 0x4>;
+		};
+	};
+
+	ipc {
+		link: ipc0 {
+			compatible = "zephyr,ipc-icbmsg";
+			dcache-alignment = <32>;
+			tx-blocks = <32>;
+			rx-blocks = <32>;
+			mbox-names = "tx", "rx";
+			status = "okay";
+		};
+	};
+};
+
+&mbox0 {
+	reg = <0x3ffe8700 0x8>;
+	status = "okay";
+};

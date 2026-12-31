@@ -1,0 +1,9 @@
+*** Booting Zephyr OS build v4.5.0 ***
+station: mountain
+ASSERTION FAIL [(count > 0)] @ CMAKE_SOURCE_DIR/src/main.c:12
+	no samples
+@ WEST_TOPDIR/zephyr/subsys/debug/zassert/zassert.c:61
+>>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+Current thread: 0x8056720 (main)
+Halting system
+Exiting due to fatal error

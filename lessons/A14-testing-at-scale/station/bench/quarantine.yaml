@@ -1,0 +1,5 @@
+- scenarios:
+    - station.report
+  platforms:
+    - esp32_devkitc/esp32/procpu/qemu
+  comment: "too big for the stack, issue 12"

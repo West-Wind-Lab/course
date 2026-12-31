@@ -1,0 +1,12 @@
+/* The last 128 KiB: MCUboot's scratch area, which this program does not use. */
+/delete-node/ &scratch_partition;
+
+&flash0 {
+	partitions {
+		coredump_partition: partition@60000 {
+			compatible = "zephyr,mapped-partition";
+			label = "coredump-partition";
+			reg = <0x00060000 DT_SIZE_K(128)>;
+		};
+	};
+};

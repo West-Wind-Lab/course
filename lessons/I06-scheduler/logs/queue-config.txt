@@ -1,0 +1,2 @@
+/tmp/sim-queue/zephyr/.config:CONFIG_SCHED_SIMPLE=y
+/tmp/m3-queue/zephyr/.config:CONFIG_SCHED_MULTIQ=y

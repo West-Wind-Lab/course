@@ -1,0 +1,71 @@
+z_arm_reset () at /opt/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+147	    ldr r0, =z_main_stack + CONFIG_MAIN_STACK_SIZE
+Breakpoint 1 at 0xd0: file /tmp/two/zephyr/include/generated/zephyr/syscalls/kernel.h, line 1125.
+
+Breakpoint 1, k_sem_give (sem=0x200000b0 <ready>) at /tmp/two/zephyr/include/generated/zephyr/syscalls/kernel.h:1125
+1125		z_impl_k_sem_give(sem);
+== give
+running: giver_id
+waiter_id: state 0x02
+first in the queue: waiter_id
+ready: count 0
+Breakpoint 2 at 0x888: file /opt/zephyrproject/zephyr/arch/arm/core/cortex_m/swap_helper.S, line 67.
+
+Breakpoint 2, z_arm_pendsv () at /opt/zephyrproject/zephyr/arch/arm/core/cortex_m/swap_helper.S:67
+67	    ldr r1, =_kernel
+== pendsv
+running: giver_id
+next: waiter_id
+waiter_id: state 0x80
+queue empty: 1
+ready: count 0
+== stack
+r0  0x00000000
+r1  0x10000000
+r2  0x00000000
+r3  0x20000520
+r12 0x00000000
+lr  0x000000d7
+pc  0x000013d6
+psr 0x61000000
+== switch
+current: giver_id
+69	    ldr r2, [r1, #_kernel_offset_to_current]
+77	    ldr r0, =_thread_offset_to_callee_saved
+78	    add r0, r2
+81	    mrs ip, PSP
+95	    stmia r0, {r4-r11, ip}
+122	    movs.n r0, #_EXC_IRQ_DEFAULT_PRIO
+123	    msr BASEPRI_MAX, r0
+146	    ldr r7, =_SCS_ICSR
+148	    ldr r6, =_SCS_ICSR_UNPENDSV
+153	    ldr r2, [r1, #_kernel_offset_to_ready_q_cache]
+155	    str r2, [r1, #_kernel_offset_to_current]
+167	    str r6, [r7, #0]
+current: waiter_id
+saved in giver_id: stack 0x20000920
+stack: 0x20000920
+176	    ldr r0, [r2, #_thread_offset_to_tls]
+183	    ldr r4, =z_arm_tls_ptr
+184	    str r0, [r4]
+207	    ldr r0, [r2, #_thread_offset_to_basepri]
+208	    movs r3, #0
+209	    str r3, [r2, #_thread_offset_to_basepri]
+270	    msr BASEPRI, r0
+344	    add r0, r2, #_thread_offset_to_callee_saved
+345	    ldmia r0, {r4-r11, ip}
+350	    msr PSP, ip
+375	    bx lr
+stack: 0x20000d10
+_k_thread_stack_waiter_id + 944 in section noinit
+== back
+Temporary breakpoint 3 at 0x13d6: file /opt/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h, line 175.
+
+Temporary breakpoint 3, __ISB () at /opt/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/cmsis_gcc.h:175
+175	  __ASM volatile ("isb 0xF":::"memory");
+0x000013dc in z_swap_irqlock (key=0) at /opt/zephyrproject/zephyr/kernel/include/kswap.h:210
+210	}
+#0  0x000013dc in z_swap_irqlock (key=0) at /opt/zephyrproject/zephyr/kernel/include/kswap.h:210
+#1  0x000017ae in z_swap (lock=0x2000055b, key=...) at /opt/zephyrproject/zephyr/kernel/include/kswap.h:219
+#2  0x000012aa in z_impl_k_sem_take (sem=sem@entry=0x200000b0 <ready>, timeout=...) at /opt/zephyrproject/zephyr/kernel/sem.c:176
+[Inferior 1 (process 1) detached]

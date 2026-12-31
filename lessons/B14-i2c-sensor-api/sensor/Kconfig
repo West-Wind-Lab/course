@@ -1,0 +1,27 @@
+# The app's own options (see prj.conf and ../experiments/).
+
+config SENSOR_READINGS
+	int "Readings to take, one a second"
+	default 5
+
+config SENSOR_STAND_IN
+	bool "Play a room on the emulated sensor (native_sim)"
+	default y
+	depends on EMUL
+	help
+	  native_sim has no room to measure: src/stand_in.c sets the emulated
+	  chip's temperature before each reading.
+
+if SENSOR_STAND_IN
+
+config SENSOR_STAND_IN_START_MILLI
+	int "First temperature, in thousandths of a degree"
+	default 21000
+
+config SENSOR_STAND_IN_STEP_MILLI
+	int "Change between readings, in thousandths of a degree"
+	default 250
+
+endif
+
+source "Kconfig.zephyr"

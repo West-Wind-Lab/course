@@ -1,0 +1,30 @@
+=== Initializing in /home/user/zephyrproject
+--- Cloning manifest repository from https://github.com/zephyrproject-rtos/zephyr, rev. v4.5.0
+Cloning into '/home/user/zephyrproject/.west/manifest-tmp'...
+remote: Enumerating objects: 1806748, done.
+remote: Counting objects: 100% (1389/1389), done.
+remote: Compressing objects: 100% (433/433), done.
+remote: Total 1806748 (delta 1114), reused 956 (delta 956), pack-reused 1805359 (from 2)
+Receiving objects: 100% (1806748/1806748), 992.64 MiB | 14.24 MiB/s, done.
+Resolving deltas: 100% (1321440/1321440), done.
+warning: refs/tags/v4.5.0 d6e5dc6ae358a6bbe05d040e0428e4161f09d006 is not a commit!
+Note: switching to '41d10b59730406bbab4ca9f1fbbe9e96aafb4966'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Updating files: 100% (68770/68770), done.
+--- setting manifest.path to zephyr
+=== Initialized. Now run "west update" inside /home/user/zephyrproject.

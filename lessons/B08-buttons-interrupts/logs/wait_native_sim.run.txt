@@ -1,0 +1,8 @@
+*** Booting Zephyr OS build v4.5.0 ***
+Waiting for the button on native_sim/native
+@ WEST_TOPDIR/zephyr/kernel/sched.c:533
+>>> ZEPHYR FATAL ERROR 4: Kernel panic on CPU 0
+Current thread: 0x80557a0 (unknown)
+Halting system
+Exiting due to fatal error
+

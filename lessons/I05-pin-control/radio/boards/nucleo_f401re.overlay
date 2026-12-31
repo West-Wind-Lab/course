@@ -1,0 +1,20 @@
+/* The node's radio module on a second serial port: USART6, TX on PC6 and
+ * RX on PC7 (alternate function 8 on both pins). */
+/ {
+	aliases {
+		radio-uart = &usart6;
+	};
+};
+
+&usart6 {
+	pinctrl-0 = <&usart6_tx_pc6 &usart6_rx_pc7>;
+	pinctrl-names = "default";
+	current-speed = <9600>;
+	status = "okay";
+};
+
+/* This app drives no SPI device. Switching spi1 off frees PA5 (the LED)
+ * and PB6 (USART1's TX), which the board file also gives to spi1. */
+&spi1 {
+	status = "disabled";
+};

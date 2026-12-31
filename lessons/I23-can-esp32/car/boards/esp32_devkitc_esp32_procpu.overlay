@@ -1,0 +1,17 @@
+/* The ESP32's CAN controller (Espressif calls it TWAI), on two free pins. */
+#include <zephyr/dt-bindings/pinctrl/esp32-pinctrl.h>
+
+&pinctrl {
+	twai_default: twai_default {
+		group1 {
+			pinmux = <TWAI_TX_GPIO5>, <TWAI_RX_GPIO4>;
+		};
+	};
+};
+
+&twai {
+	pinctrl-0 = <&twai_default>;
+	pinctrl-names = "default";
+	bitrate = <500000>;
+	status = "okay";
+};

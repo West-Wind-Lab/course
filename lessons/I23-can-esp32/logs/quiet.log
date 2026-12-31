@@ -1,0 +1,11 @@
+*** Booting Zephyr OS build v4.5.0 ***
+can_loopback0: started
+speed 50.0 km/h
+speed 50.5 km/h
+speed 51.0 km/h
+engine: off
+speed --
+speed --
+speed --
+
+Stopped at 8.000s

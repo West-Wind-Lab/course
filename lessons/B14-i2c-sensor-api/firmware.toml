@@ -1,0 +1,49 @@
+# Builds `python3 tools/build_lesson.py lessons/B14-i2c-sensor-api` checks.
+
+# native_sim: the emulated ADT7420, read five times through the sensor API
+[[build]]
+app = "sensor"
+board = "native_sim"
+seconds = 5
+expect = ["reading adt7420@48", "temperature: val1 21, val2 250000", "temperature 21.25 C",
+          "no humidity on this sensor", "no pressure on this sensor", "temperature 22.00 C"]
+
+# a colder room: below zero, val1 and val2 both negative
+[[build]]
+app = "sensor"
+board = "native_sim"
+name = "sensor-cold-native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/cold.conf"]
+seconds = 6
+expect = ["temperature 1.00 C", "temperature: val1 0, val2 -250000", "temperature -0.25 C"]
+
+# the shell: a bus scan, the chip's ID register, the sensor shell
+[[build]]
+app = "sensor"
+board = "native_sim"
+name = "sensor-shell-native_sim"
+args = ["-DEXTRA_CONF_FILE=../experiments/shell.conf;../experiments/stdin.conf"]
+input = ["sensor get adt7420@48", "i2c scan i2c@100", "i2c read_byte i2c@100 48 0b"]
+expect = ["(21.000000)", "0 devices found on i2c@100",
+          "<err> ADT7420: Unexpected msg0 length: 0", "Output: 0xcb"]
+
+# the boards: a BME280 breakout, the same main.c
+[[build]]
+app = "sensor"
+board = "nucleo_f401re"
+
+[[build]]
+app = "sensor"
+board = "esp32_devkitc/esp32/procpu"
+
+[[build]]
+app = "sensor"
+board = "nucleo_f401re"
+name = "sensor-shell-nucleo_f401re"
+args = ["-DEXTRA_CONF_FILE=../experiments/shell.conf"]
+
+[[build]]
+app = "sensor"
+board = "esp32_devkitc/esp32/procpu"
+name = "sensor-shell-esp32_devkitc_esp32_procpu"
+args = ["-DEXTRA_CONF_FILE=../experiments/shell.conf"]

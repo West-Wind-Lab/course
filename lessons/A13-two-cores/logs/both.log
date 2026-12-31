@@ -1,0 +1,3 @@
+the second thread starts on core 0
+the first thread starts on core 1
+both done after 970 ms

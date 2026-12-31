@@ -1,0 +1,32 @@
+# Builds `python3 tools/build_lesson.py lessons/I09-concurrency-bugs` checks.
+# The variants of deadlock and chain (their options) are run by capture.sh.
+
+[[build]]
+app = "deadlock"
+board = "native_sim"
+seconds = 2
+expect = ["t_show     pending", "t_adjust   pending"]
+
+[[build]]
+app = "chain"
+board = "native_sim"
+seconds = 2
+expect = ["low: priority 5", "high: has the lock, after 19 ms"]
+
+[[build]]
+app = "wait"
+board = "native_sim"
+seconds = 2
+expect = ["uplink: both ready", "uplink: sends 2", "uplink: stops"]
+
+[[build]]
+app = "deadlock"
+board = "nucleo_f401re"
+
+[[build]]
+app = "chain"
+board = "nucleo_f401re"
+
+[[build]]
+app = "wait"
+board = "nucleo_f401re"

@@ -1,0 +1,53 @@
+~/course$ docker run -it --rm -v .:/work westwind
+(docker) /work$ ls
+docker  lessons
+(docker) /work$ west build -b native_sim lessons/B02-install-zephyr/hello_world -t run
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /work/lessons/B02-install-zephyr/hello_world
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /var/cache/zephyr/zephyr
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /opt/zephyr-sdk-1.0.1/hosttools/sysroots/x86_64-pokysdk-linux/usr/bin/dtc (found suitable version "1.7.0", minimum required is "1.4.6")
+-- Found BOARD.dts: /opt/zephyrproject/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /work/build/zephyr/zephyr.dts
+-- Generated pickled edt: /work/build/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /work/build/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /opt/zephyrproject/zephyr/Kconfig
+Loaded configuration '/opt/zephyrproject/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/work/lessons/B02-install-zephyr/hello_world/prj.conf'
+Configuration saved to '/work/build/zephyr/.config'
+Kconfig header saved to '/work/build/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.44")
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+-- Found gen_kobject_list: /opt/zephyrproject/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (5.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /work/build
+-- west build: running target run
+[1/99] Preparing syscall dependency handling
+
+[2/99] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (/opt/zephyrproject/zephyr), build: v4.5.0
+[96/99] Linking C executable zephyr/zephyr.elf
+Generating files from /work/build/zephyr/zephyr.elf for board: native_sim/native
+[98/99] cd /work/build && /work/build/zephyr/zephyr.exe
+*** Booting Zephyr OS build v4.5.0 ***
+Hello World! native_sim/native
+^C
+Stopped at 2.130s
+ninja: build stopped: interrupted by user.
+
+(docker) /work$ exit
+exit
+~/course$ ls -l build/zephyr/zephyr.exe
+-rwxr-xr-x 1 user user 314900 Dec 29 15:06 build/zephyr/zephyr.exe

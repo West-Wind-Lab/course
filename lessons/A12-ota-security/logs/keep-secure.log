@@ -1,0 +1,6 @@
+WARNING: Using a test - not safe - entropy source
+*** Booting Zephyr OS build v4.5.0 ***
+WARNING: Using an insecure PSA ITS encryption key provider.
+the password is roof-1234
+
+Stopped at 1.000s

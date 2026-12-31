@@ -1,0 +1,67 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /home/you/node-workspace/node/app
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/home/you/node-workspace/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /home/you/node-workspace/zephyr/boards/native/native_sim/native_sim.dts
+-- Generated zephyr.dts: /home/you/node-workspace/build-nozbus/zephyr/zephyr.dts
+-- Generated pickled edt: /home/you/node-workspace/build-nozbus/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/you/node-workspace/build-nozbus/zephyr/include/generated/zephyr/devicetree_generated.h
+
+warning: NODE_UPLINK (defined at /home/you/node-workspace/node/lib/uplink/Kconfig:1) was assigned
+the value 'y' but got the value 'n'. Check these unsatisfied dependencies: ZBUS (=n). See
+http://docs.zephyrproject.org/latest/kconfig.html#CONFIG_NODE_UPLINK and/or look up NODE_UPLINK in
+the menuconfig/guiconfig interface. The Application Development Primer, Setting Configuration
+Values, and Kconfig - Tips and Best Practices sections of the manual might be helpful too.
+
+Parsing /home/you/node-workspace/zephyr/Kconfig
+Loaded configuration '/home/you/node-workspace/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/you/node-workspace/node/app/prj.conf'
+Configuration saved to '/home/you/node-workspace/build-nozbus/zephyr/.config'
+Kconfig header saved to '/home/you/node-workspace/build-nozbus/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.44")
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+-- Found gen_kobject_list: /home/you/node-workspace/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (2.6s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/you/node-workspace/build-nozbus
+-- west build: building application
+[1/100] Preparing syscall dependency handling
+
+[2/100] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (/home/you/node-workspace/zephyr), build: v4.5.0
+[3/100] Generating misc/generated/syscalls_subdirs.trigger
+[4/100] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/100] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[6/100] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[7/100] Generating include/generated/zephyr/driver-validation.h
+[8/100] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[9/100] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[10/100] Generating ../../include/generated/zephyr/heap_constants.h
+[11/100] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[12/100] Generating include/generated/zephyr/offsets.h
+[13/100] Building C object CMakeFiles/app.dir/src/main.c.obj
+FAILED: CMakeFiles/app.dir/src/main.c.obj 
+/usr/bin/gcc -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/you/node-workspace/zephyr/include -I/home/you/node-workspace/build-nozbus/zephyr/include/generated -I/home/you/node-workspace/zephyr/soc/native/inf_clock -I/home/you/node-workspace/zephyr/boards/native/native_sim -I/home/you/node-workspace/zephyr/scripts/native_simulator/common/src/include -I/home/you/node-workspace/zephyr/scripts/native_simulator/native/src/include -I/home/you/node-workspace/node/include -fno-strict-aliasing -Os -imacros /home/you/node-workspace/build-nozbus/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/you/node-workspace/node/app=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/you/node-workspace/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/you/node-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c17 -MD -MT CMakeFiles/app.dir/src/main.c.obj -MF CMakeFiles/app.dir/src/main.c.obj.d -o CMakeFiles/app.dir/src/main.c.obj -c /home/you/node-workspace/node/app/src/main.c
+/home/you/node-workspace/node/app/src/main.c: In function ‘main’:
+/home/you/node-workspace/node/app/src/main.c:23:16: error: ‘CONFIG_NODE_PERIOD_MS’ undeclared (first use in this function); did you mean ‘CONFIG_NODE_PAYLOAD’?
+   23 |                CONFIG_NODE_PERIOD_MS);
+      |                ^~~~~~~~~~~~~~~~~~~~~
+      |                CONFIG_NODE_PAYLOAD
+/home/you/node-workspace/node/app/src/main.c:23:16: note: each undeclared identifier is reported only once for each function it appears in
+[14/100] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[15/100] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+ninja: build stopped: subcommand failed.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /home/you/node-workspace/build-nozbus

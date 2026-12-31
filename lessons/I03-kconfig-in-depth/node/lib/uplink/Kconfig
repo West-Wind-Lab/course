@@ -1,0 +1,11 @@
+config NODE_UPLINK
+	bool "Send readings on a zbus channel"
+	depends on ZBUS
+	help
+	  uplink_send() publishes a reading's text on node_uplink_chan.
+
+config NODE_PERIOD_MS
+	int "Time between readings (ms)"
+	depends on NODE_UPLINK
+	default 100 if BOARD_NATIVE_SIM
+	default 1000

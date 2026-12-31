@@ -1,0 +1,13 @@
+diff --git a/app/boards/native_sim.overlay b/app/boards/native_sim.overlay
+index 2f61323..03e96d6 100644
+--- a/app/boards/native_sim.overlay
++++ b/app/boards/native_sim.overlay
+@@ -1,7 +1,7 @@
+ / {
+ 	node_sensor: node-sensor {
+ 		compatible = "westwind,node-sensor";
+-		location = "outdoor";
++		location = "attic";
+ 		offset-milli = <(-150)>;
+ 		readings = <24250 24310 (-500)>;
+ 	};

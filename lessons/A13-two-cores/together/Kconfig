@@ -1,0 +1,5 @@
+config APP_ONE_CORE
+	bool "Keep both threads on core 0"
+	select SCHED_CPU_MASK
+
+source "Kconfig.zephyr"

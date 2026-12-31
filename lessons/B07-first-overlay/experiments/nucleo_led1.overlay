@@ -1,0 +1,22 @@
+/*
+ * Your turn (scenes 12 and 13): a second LED, with a resistor, on the
+ * Nucleo's Arduino pin D4, which is PB5. Saved as
+ * led_button/boards/nucleo_f401re.overlay, the build would find it by
+ * name; capture.sh passes it as an extra overlay instead, so the app's
+ * own Nucleo build stays as it is.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	leds {
+		second_led: led_1 {
+			gpios = <&gpiob 5 GPIO_ACTIVE_HIGH>;
+			label = "Second LED";
+		};
+	};
+
+	aliases {
+		led1 = &second_led;
+	};
+};

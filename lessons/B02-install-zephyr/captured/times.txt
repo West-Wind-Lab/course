@@ -1,0 +1,23 @@
+# seconds on Ubuntu 26.04 (29 December 2026), a connection of about 80 MB/s
+apt	47
+versions	0.0
+pip_west	1.8
+west_version	0.1
+west_init	87.8
+west_update	308.2
+packages_list	0.2
+packages_install	285.9
+export	0.2
+nosdk	1.4
+sdk_install	16.3
+sdk_list	0.3
+build_native	9.7
+file	0.0
+run	3.0
+run_exe	2.0
+build64	6.8
+buildqemu	8.8
+runqemu2	6.0
+build_nucleo	10.7
+build_esp32	54.4
+outside	0.1

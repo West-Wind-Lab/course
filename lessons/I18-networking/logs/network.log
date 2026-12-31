@@ -1,0 +1,18 @@
+dnsmasq: started, version 2.91 cachesize 150
+dnsmasq: compile time options: IPv6 GNU-getopt DBus no-UBus i18n IDN2 DHCP DHCPv6 no-Lua TFTP conntrack ipset nftset auth DNSSEC loop-detect inotify dumpfile
+dnsmasq: warning: no upstream servers configured
+dnsmasq-dhcp: DHCP, IP range 192.0.2.50 -- 192.0.2.99, lease time 1h
+dnsmasq-dhcp: DHCP, sockets bound exclusively to interface zeth
+dnsmasq: cleared cache
+dnsmasq-dhcp: DHCPDISCOVER(zeth) 02:00:5e:00:53:3b 
+dnsmasq-dhcp: DHCPOFFER(zeth) 192.0.2.62 02:00:5e:00:53:3b 
+dnsmasq-dhcp: DHCPREQUEST(zeth) 192.0.2.62 02:00:5e:00:53:3b 
+dnsmasq-dhcp: DHCPACK(zeth) 192.0.2.62 02:00:5e:00:53:3b 
+dnsmasq: query[A] pc.lan from 192.0.2.62
+dnsmasq: config pc.lan is 192.0.2.1
+dnsmasq: query[A] pc.lan from 192.0.2.62
+dnsmasq: config pc.lan is 192.0.2.1
+dnsmasq: query[A] pc.lan from 192.0.2.62
+dnsmasq: config pc.lan is 192.0.2.1
+dnsmasq: query[A] pc.lan from 192.0.2.62
+dnsmasq: config pc.lan is 192.0.2.1

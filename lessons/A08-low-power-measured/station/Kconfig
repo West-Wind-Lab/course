@@ -1,0 +1,11 @@
+source "Kconfig.zephyr"
+
+config SIM_POWER
+	bool
+	default y if ARCH_POSIX
+	select HAS_PM
+	help
+	  The simulator has no low-power state of its own: src/sim.c plays one.
+
+config POLL_BUTTON
+	bool "A thread looks at the button again and again"

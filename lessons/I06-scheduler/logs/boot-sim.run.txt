@@ -1,0 +1,11 @@
+*** Booting Zephyr OS build v4.5.0 ***
+1  EARLY                  no threads yet
+2  PRE_KERNEL_1           no threads yet
+3  PRE_KERNEL_2           no threads yet
+4  POST_KERNEL            threads work
+5  APPLICATION            threads work
+6  a thread, priority -1  threads work
+7  main(), priority 0     threads work
+8  a thread, priority 5   threads work
+
+Stopped at 2.000s

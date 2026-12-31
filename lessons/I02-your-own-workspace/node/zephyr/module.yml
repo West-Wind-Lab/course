@@ -1,0 +1,4 @@
+name: node
+build:
+  cmake: .
+  kconfig: Kconfig

@@ -1,0 +1,26 @@
+$ ./scripts/get_maintainer.py path soc/espressif/esp32/default_appcpu.ld
+Boards/SoCs
+	status: odd fixes
+	maintainers: 
+	collaborators: kartben, nordicjm, sylvioalves
+	inform: 
+	labels: area: Boards/SoCs
+	tests: 
+	tags: 
+	meta: False
+	description: Grouping of all board and SoC platforms. For maintainership of individual platforms, see the relevant platform section. This area will have subgrouping of files for each platform with corresponding collaborators.
+
+Espressif Platforms
+	status: maintained
+	maintainers: sylvioalves
+	collaborators: LucasTambor, marekmatej, uLipe, raffarost, wmrsouza, tmedicci
+	inform: 
+	labels: platform: ESP32
+	tests: boards.esp32, esp.wifi.sec, sample.boards.esp32, sample.esp32.deep_sleep, boards.espressif
+	tags: 
+	meta: False
+	description: 
+	file-groups:
+		Espressif hosted Wi-Fi driver: no collaborators
+		Espressif esp-hosted transport core: no collaborators
+		Espressif ESP-AT Wi-Fi driver: no collaborators

@@ -1,0 +1,10 @@
+#include <zephyr/dt-bindings/sensor/bmp581.h>
+
+&arduino_i2c {
+	air: bmp581@46 {
+		compatible = "bosch,bmp581";
+		reg = <0x46>;
+		odr = <BMP581_DT_ODR_1_HZ>;
+		int-gpios = <&arduino_header 10 GPIO_ACTIVE_HIGH>; /* D4 */
+	};
+};

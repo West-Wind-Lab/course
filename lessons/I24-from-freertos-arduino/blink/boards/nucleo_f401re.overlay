@@ -1,0 +1,14 @@
+/* The LED on the pin an Arduino calls 13. */
+#include <zephyr/dt-bindings/gpio/arduino-header-r3.h>
+
+/ {
+	aliases {
+		my-led = &my_led;
+	};
+
+	leds {
+		my_led: my_led {
+			gpios = <&arduino_header ARDUINO_HEADER_R3_D13 GPIO_ACTIVE_HIGH>;
+		};
+	};
+};

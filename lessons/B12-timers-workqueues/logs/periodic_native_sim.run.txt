@@ -1,0 +1,11 @@
+*** Booting Zephyr OS build v4.5.0 ***
+[00:00:00.000,000] <inf> app: turn 1
+[00:00:00.140,000] <inf> app: turn 2
+[00:00:00.280,000] <inf> app: turn 3
+[00:00:00.420,000] <inf> app: turn 4
+[00:00:00.560,000] <inf> app: turn 5
+[00:00:00.700,000] <inf> app: turn 6
+[00:00:00.840,000] <inf> app: turn 7
+[00:00:00.980,000] <inf> app: turn 8
+
+Stopped at 1.050s

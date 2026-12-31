@@ -1,0 +1,10 @@
+config APP_WAIT
+	bool "Wait until the second core is awake"
+	default y
+	help
+	  A signal that comes before it is lost, and nobody repeats it.
+
+config APP_CRASH
+	bool "Crash after the busy time"
+
+source "Kconfig.zephyr"

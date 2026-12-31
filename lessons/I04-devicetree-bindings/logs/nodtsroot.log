@@ -1,0 +1,217 @@
+-- west build: generating a build system
+Loading Zephyr default modules (Zephyr base).
+-- Application: /home/you/node-workspace/node/app
+-- CMake version: 3.31.6
+-- Found Python3: /opt/venv/bin/python3 (found suitable version "3.13.5", minimum required is "3.12") found components: Interpreter
+-- Cache files will be written to: /work/.cache/zephyr
+-- Zephyr version: 4.5.0 (/home/you/node-workspace/zephyr)
+-- Found west (found suitable version "1.5.0", minimum required is "0.14.0")
+-- Board: native_sim, qualifiers: native
+-- Found host-tools: zephyr 1.0.1 (/opt/zephyr-sdk-1.0.1)
+-- Found toolchain: host (gcc/ld)
+-- Found Dtc: /usr/bin/dtc (found suitable version "1.7.2", minimum required is "1.4.6")
+-- Found BOARD.dts: /home/you/node-workspace/zephyr/boards/native/native_sim/native_sim.dts
+-- Found devicetree overlay: /home/you/node-workspace/node/app/boards/native_sim.overlay
+node '/node-sensor' compatible 'westwind,node-sensor' has unknown vendor prefix 'westwind'
+-- Generated zephyr.dts: /home/you/node-workspace/build-nodtsroot/zephyr/zephyr.dts
+-- Generated pickled edt: /home/you/node-workspace/build-nodtsroot/zephyr/edt.pickle
+-- Generated devicetree_generated.h: /home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/devicetree_generated.h
+Parsing /home/you/node-workspace/zephyr/Kconfig
+Loaded configuration '/home/you/node-workspace/zephyr/boards/native/native_sim/native_sim_defconfig'
+Merged configuration '/home/you/node-workspace/node/app/prj.conf'
+Configuration saved to '/home/you/node-workspace/build-nodtsroot/zephyr/.config'
+Kconfig header saved to '/home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/autoconf.h'
+-- Could NOT find Ccache (missing: CCACHE) (Required is at least version "4.12")
+Hint: The project() command has not yet been called.  It sets up system-specific search paths.
+-- Found GnuLd: /usr/bin/ld.bfd (found version "2.44")
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /usr/bin/gcc
+-- Found gen_kobject_list: /home/you/node-workspace/zephyr/scripts/build/gen_kobject_list.py
+-- Configuring done (2.6s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/you/node-workspace/build-nodtsroot
+-- west build: building application
+[1/105] Preparing syscall dependency handling
+
+[2/105] Generating include/generated/zephyr/version.h
+-- Zephyr version: 4.5.0 (/home/you/node-workspace/zephyr), build: v4.5.0
+[3/105] Generating misc/generated/syscalls_subdirs.trigger
+[4/105] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+[5/105] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+[6/105] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+[7/105] Generating include/generated/zephyr/driver-validation.h
+[8/105] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+[9/105] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+[10/105] Generating ../../include/generated/zephyr/heap_constants.h
+[11/105] Building C object zephyr/CMakeFiles/offsets.dir/arch/posix/core/offsets/offsets.c.obj
+[12/105] Generating include/generated/zephyr/offsets.h
+[13/105] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+[14/105] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/boot_banner.c.obj
+[15/105] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+[16/105] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+[17/105] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+[18/105] Building C object CMakeFiles/app.dir/src/main.c.obj
+FAILED: CMakeFiles/app.dir/src/main.c.obj 
+/usr/bin/gcc -DK_HEAP_MEM_POOL_SIZE=0 -D__ZEPHYR__=1 -I/home/you/node-workspace/zephyr/include -I/home/you/node-workspace/build-nodtsroot/zephyr/include/generated -I/home/you/node-workspace/zephyr/soc/native/inf_clock -I/home/you/node-workspace/zephyr/boards/native/native_sim -I/home/you/node-workspace/zephyr/scripts/native_simulator/common/src/include -I/home/you/node-workspace/zephyr/scripts/native_simulator/native/src/include -I/home/you/node-workspace/node/include -fno-strict-aliasing -Os -imacros /home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/autoconf.h -fno-common -g -fdiagnostics-color=always -Wall -Wformat -Wformat-security -Wno-format-zero-length -Wdouble-promotion -Wno-pointer-sign -Wpointer-arith -Wexpansion-to-defined -Wno-unused-but-set-variable -Werror=implicit-int -fno-pic -fno-pie -fno-asynchronous-unwind-tables -fno-reorder-functions --param=min-pagesize=0 -fno-defer-pop -fmacro-prefix-map=/home/you/node-workspace/node/app=CMAKE_SOURCE_DIR -fmacro-prefix-map=/home/you/node-workspace/zephyr=ZEPHYR_BASE -fmacro-prefix-map=/home/you/node-workspace=WEST_TOPDIR -ffunction-sections -fdata-sections -m32 -msse2 -mfpmath=sse -fvisibility=hidden -fno-freestanding -std=c17 -MD -MT CMakeFiles/app.dir/src/main.c.obj -MF CMakeFiles/app.dir/src/main.c.obj.d -o CMakeFiles/app.dir/src/main.c.obj -c /home/you/node-workspace/node/app/src/main.c
+In file included from /home/you/node-workspace/zephyr/include/zephyr/arch/posix/arch.h:21,
+                 from /home/you/node-workspace/zephyr/include/zephyr/arch/cpu.h:31,
+                 from /home/you/node-workspace/zephyr/include/zephyr/kernel_includes.h:36,
+                 from /home/you/node-workspace/zephyr/include/zephyr/kernel.h:17,
+                 from /home/you/node-workspace/node/app/src/main.c:1:
+/home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/devicetree_generated.h:2685:42: error: ‘DT_N_S_node_sensor_P_readings’ undeclared here (not in a function); did you mean ‘DT_N_S_node_sensor_PARENT’?
+ 2685 | #define DT_N_NODELABEL_node_sensor       DT_N_S_node_sensor
+      |                                          ^~~~~~~~~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6431:29: note: in definition of macro ‘DT_CAT3’
+ 6431 | #define DT_CAT3(a1, a2, a3) a1 ## a2 ## a3
+      |                             ^~
+/home/you/node-workspace/node/app/src/main.c:10:35: note: in expansion of macro ‘DT_PROP’
+   10 | static const int32_t readings[] = DT_PROP(SENSOR, readings);
+      |                                   ^~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6429:24: note: in expansion of macro ‘DT_N_NODELABEL_node_sensor’
+ 6429 | #define DT_CAT(a1, a2) a1 ## a2
+      |                        ^~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:197:29: note: in expansion of macro ‘DT_CAT’
+  197 | #define DT_NODELABEL(label) DT_CAT(DT_N_NODELABEL_, label)
+      |                             ^~~~~~
+/home/you/node-workspace/node/app/src/main.c:7:16: note: in expansion of macro ‘DT_NODELABEL’
+    7 | #define SENSOR DT_NODELABEL(node_sensor)
+      |                ^~~~~~~~~~~~
+/home/you/node-workspace/node/app/src/main.c:10:43: note: in expansion of macro ‘SENSOR’
+   10 | static const int32_t readings[] = DT_PROP(SENSOR, readings);
+      |                                           ^~~~~~
+/home/you/node-workspace/node/app/src/main.c: In function ‘main’:
+/home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/devicetree_generated.h:2685:42: error: ‘DT_N_S_node_sensor_P_location’ undeclared (first use in this function); did you mean ‘DT_N_S_node_sensor_P_compatible’?
+ 2685 | #define DT_N_NODELABEL_node_sensor       DT_N_S_node_sensor
+      |                                          ^~~~~~~~~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6431:29: note: in definition of macro ‘DT_CAT3’
+ 6431 | #define DT_CAT3(a1, a2, a3) a1 ## a2 ## a3
+      |                             ^~
+/home/you/node-workspace/node/app/src/main.c:28:16: note: in expansion of macro ‘DT_PROP’
+   28 |                DT_PROP(SENSOR, location), DT_ENUM_IDX(SENSOR, location),
+      |                ^~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6429:24: note: in expansion of macro ‘DT_N_NODELABEL_node_sensor’
+ 6429 | #define DT_CAT(a1, a2) a1 ## a2
+      |                        ^~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:197:29: note: in expansion of macro ‘DT_CAT’
+  197 | #define DT_NODELABEL(label) DT_CAT(DT_N_NODELABEL_, label)
+      |                             ^~~~~~
+/home/you/node-workspace/node/app/src/main.c:7:16: note: in expansion of macro ‘DT_NODELABEL’
+    7 | #define SENSOR DT_NODELABEL(node_sensor)
+      |                ^~~~~~~~~~~~
+/home/you/node-workspace/node/app/src/main.c:28:24: note: in expansion of macro ‘SENSOR’
+   28 |                DT_PROP(SENSOR, location), DT_ENUM_IDX(SENSOR, location),
+      |                        ^~~~~~
+/home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/devicetree_generated.h:2685:42: note: each undeclared identifier is reported only once for each function it appears in
+ 2685 | #define DT_N_NODELABEL_node_sensor       DT_N_S_node_sensor
+      |                                          ^~~~~~~~~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6431:29: note: in definition of macro ‘DT_CAT3’
+ 6431 | #define DT_CAT3(a1, a2, a3) a1 ## a2 ## a3
+      |                             ^~
+/home/you/node-workspace/node/app/src/main.c:28:16: note: in expansion of macro ‘DT_PROP’
+   28 |                DT_PROP(SENSOR, location), DT_ENUM_IDX(SENSOR, location),
+      |                ^~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6429:24: note: in expansion of macro ‘DT_N_NODELABEL_node_sensor’
+ 6429 | #define DT_CAT(a1, a2) a1 ## a2
+      |                        ^~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:197:29: note: in expansion of macro ‘DT_CAT’
+  197 | #define DT_NODELABEL(label) DT_CAT(DT_N_NODELABEL_, label)
+      |                             ^~~~~~
+/home/you/node-workspace/node/app/src/main.c:7:16: note: in expansion of macro ‘DT_NODELABEL’
+    7 | #define SENSOR DT_NODELABEL(node_sensor)
+      |                ^~~~~~~~~~~~
+/home/you/node-workspace/node/app/src/main.c:28:24: note: in expansion of macro ‘SENSOR’
+   28 |                DT_PROP(SENSOR, location), DT_ENUM_IDX(SENSOR, location),
+      |                        ^~~~~~
+/home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/devicetree_generated.h:2685:42: error: ‘DT_N_S_node_sensor_P_location_IDX_0_ENUM_IDX’ undeclared (first use in this function); did you mean ‘DT_N_S_node_sensor_P_compatible_IDX_0_EXISTS’?
+ 2685 | #define DT_N_NODELABEL_node_sensor       DT_N_S_node_sensor
+      |                                          ^~~~~~~~~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6437:41: note: in definition of macro ‘DT_CAT6’
+ 6437 | #define DT_CAT6(a1, a2, a3, a4, a5, a6) a1 ## a2 ## a3 ## a4 ## a5 ## a6
+      |                                         ^~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:1114:36: note: in expansion of macro ‘DT_ENUM_IDX_BY_IDX’
+ 1114 | #define DT_ENUM_IDX(node_id, prop) DT_ENUM_IDX_BY_IDX(node_id, prop, 0)
+      |                                    ^~~~~~~~~~~~~~~~~~
+/home/you/node-workspace/node/app/src/main.c:28:43: note: in expansion of macro ‘DT_ENUM_IDX’
+   28 |                DT_PROP(SENSOR, location), DT_ENUM_IDX(SENSOR, location),
+      |                                           ^~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6429:24: note: in expansion of macro ‘DT_N_NODELABEL_node_sensor’
+ 6429 | #define DT_CAT(a1, a2) a1 ## a2
+      |                        ^~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:197:29: note: in expansion of macro ‘DT_CAT’
+  197 | #define DT_NODELABEL(label) DT_CAT(DT_N_NODELABEL_, label)
+      |                             ^~~~~~
+/home/you/node-workspace/node/app/src/main.c:7:16: note: in expansion of macro ‘DT_NODELABEL’
+    7 | #define SENSOR DT_NODELABEL(node_sensor)
+      |                ^~~~~~~~~~~~
+/home/you/node-workspace/node/app/src/main.c:28:55: note: in expansion of macro ‘SENSOR’
+   28 |                DT_PROP(SENSOR, location), DT_ENUM_IDX(SENSOR, location),
+      |                                                       ^~~~~~
+/home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/devicetree_generated.h:2685:42: error: ‘DT_N_S_node_sensor_P_offset_milli’ undeclared (first use in this function); did you mean ‘DT_N_S_node_sensor_P_compatible’?
+ 2685 | #define DT_N_NODELABEL_node_sensor       DT_N_S_node_sensor
+      |                                          ^~~~~~~~~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6431:29: note: in definition of macro ‘DT_CAT3’
+ 6431 | #define DT_CAT3(a1, a2, a3) a1 ## a2 ## a3
+      |                             ^~
+/home/you/node-workspace/node/app/src/main.c:29:16: note: in expansion of macro ‘DT_PROP’
+   29 |                DT_PROP(SENSOR, offset_milli),
+      |                ^~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6429:24: note: in expansion of macro ‘DT_N_NODELABEL_node_sensor’
+ 6429 | #define DT_CAT(a1, a2) a1 ## a2
+      |                        ^~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:197:29: note: in expansion of macro ‘DT_CAT’
+  197 | #define DT_NODELABEL(label) DT_CAT(DT_N_NODELABEL_, label)
+      |                             ^~~~~~
+/home/you/node-workspace/node/app/src/main.c:7:16: note: in expansion of macro ‘DT_NODELABEL’
+    7 | #define SENSOR DT_NODELABEL(node_sensor)
+      |                ^~~~~~~~~~~~
+/home/you/node-workspace/node/app/src/main.c:29:24: note: in expansion of macro ‘SENSOR’
+   29 |                DT_PROP(SENSOR, offset_milli),
+      |                        ^~~~~~
+/home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/devicetree_generated.h:2685:42: error: ‘DT_N_S_node_sensor_P_low_power’ undeclared (first use in this function); did you mean ‘DT_N_S_node_sensor_FULL_NAME’?
+ 2685 | #define DT_N_NODELABEL_node_sensor       DT_N_S_node_sensor
+      |                                          ^~~~~~~~~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6431:29: note: in definition of macro ‘DT_CAT3’
+ 6431 | #define DT_CAT3(a1, a2, a3) a1 ## a2 ## a3
+      |                             ^~
+/home/you/node-workspace/node/app/src/main.c:30:16: note: in expansion of macro ‘DT_PROP’
+   30 |                DT_PROP(SENSOR, low_power) ? "low power" : "always on",
+      |                ^~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6429:24: note: in expansion of macro ‘DT_N_NODELABEL_node_sensor’
+ 6429 | #define DT_CAT(a1, a2) a1 ## a2
+      |                        ^~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:197:29: note: in expansion of macro ‘DT_CAT’
+  197 | #define DT_NODELABEL(label) DT_CAT(DT_N_NODELABEL_, label)
+      |                             ^~~~~~
+/home/you/node-workspace/node/app/src/main.c:7:16: note: in expansion of macro ‘DT_NODELABEL’
+    7 | #define SENSOR DT_NODELABEL(node_sensor)
+      |                ^~~~~~~~~~~~
+/home/you/node-workspace/node/app/src/main.c:30:24: note: in expansion of macro ‘SENSOR’
+   30 |                DT_PROP(SENSOR, low_power) ? "low power" : "always on",
+      |                        ^~~~~~
+/home/you/node-workspace/build-nodtsroot/zephyr/include/generated/zephyr/devicetree_generated.h:2685:42: error: ‘DT_N_S_node_sensor_P_readings_LEN’ undeclared (first use in this function); did you mean ‘DT_N_S_node_sensor_P_compatible_LEN’?
+ 2685 | #define DT_N_NODELABEL_node_sensor       DT_N_S_node_sensor
+      |                                          ^~~~~~~~~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6433:33: note: in definition of macro ‘DT_CAT4’
+ 6433 | #define DT_CAT4(a1, a2, a3, a4) a1 ## a2 ## a3 ## a4
+      |                                 ^~
+/home/you/node-workspace/node/app/src/main.c:31:16: note: in expansion of macro ‘DT_PROP_LEN’
+   31 |                DT_PROP_LEN(SENSOR, readings));
+      |                ^~~~~~~~~~~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:6429:24: note: in expansion of macro ‘DT_N_NODELABEL_node_sensor’
+ 6429 | #define DT_CAT(a1, a2) a1 ## a2
+      |                        ^~
+/home/you/node-workspace/zephyr/include/zephyr/devicetree.h:197:29: note: in expansion of macro ‘DT_CAT’
+  197 | #define DT_NODELABEL(label) DT_CAT(DT_N_NODELABEL_, label)
+      |                             ^~~~~~
+/home/you/node-workspace/node/app/src/main.c:7:16: note: in expansion of macro ‘DT_NODELABEL’
+    7 | #define SENSOR DT_NODELABEL(node_sensor)
+      |                ^~~~~~~~~~~~
+/home/you/node-workspace/node/app/src/main.c:31:28: note: in expansion of macro ‘SENSOR’
+   31 |                DT_PROP_LEN(SENSOR, readings));
+      |                            ^~~~~~
+[19/105] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+[20/105] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+ninja: build stopped: subcommand failed.
+FATAL ERROR: command exited with status 1: /usr/bin/cmake --build /home/you/node-workspace/build-nodtsroot

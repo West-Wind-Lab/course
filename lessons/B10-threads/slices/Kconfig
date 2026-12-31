@@ -1,0 +1,14 @@
+# Lesson B10: the priority of both threads, and whether they yield after
+# each job (experiments/*.conf).
+#
+# SPDX-License-Identifier: Apache-2.0
+
+config LOOP_PRIORITY
+	int "Priority of both threads (negative: cooperative)"
+	default 7
+	range -16 14
+
+config LOOP_YIELDS
+	bool "Each thread calls k_yield() after each job"
+
+source "Kconfig.zephyr"

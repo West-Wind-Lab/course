@@ -1,0 +1,3 @@
+esp32_devkitc/esp32/procpu
+esp32_devkitc/esp32/procpu/qemu
+esp32_devkitc/esp32/appcpu

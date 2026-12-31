@@ -1,0 +1,40 @@
+name: tests
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 2 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  every-change:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: station
+      - uses: zephyrproject-rtos/action-zephyr-setup@v1
+        with:
+          app-path: station
+          toolchains: arm-zephyr-eabi
+      - run: west twister -T station/tests --integration
+
+  every-night:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1/2, 2/2]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: station
+      - uses: zephyrproject-rtos/action-zephyr-setup@v1
+        with:
+          app-path: station
+          toolchains: arm-zephyr-eabi:xtensa-espressif_esp32_zephyr-elf
+      - run: west twister -T station/tests --all --subset ${{ matrix.part }}

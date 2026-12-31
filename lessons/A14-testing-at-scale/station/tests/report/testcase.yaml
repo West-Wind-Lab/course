@@ -1,0 +1,9 @@
+tests:
+  station.report:
+    platform_allow:
+      - native_sim
+      - nucleo_f401re
+      - esp32_devkitc/esp32/procpu/qemu
+    integration_platforms:
+      - native_sim
+      - nucleo_f401re

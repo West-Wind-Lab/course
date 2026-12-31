@@ -1,0 +1,9 @@
+*** Booting Zephyr OS build v4.5.0 ***
+device id: 00 00 b0 16 (4 bytes)
+buffer: 4 KB
+LED on
+LED off
+LED on
+LED off
+
+Stopped at 2.000s

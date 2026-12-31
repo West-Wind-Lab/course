@@ -1,0 +1,28 @@
+*** Booting Zephyr OS build v4.5.0 ***
+RunID started: a1647885a1c394265124054db22ccf45
+Running TESTSUITE report
+===================================================================
+START - test_a_whole_day
+E:  ** FATAL EXCEPTION
+E:  ** CPU 0 EXCCAUSE 63 (zephyr exception)
+E:  **  PC 0x40081c5b VADDR 0
+E:  **  PS 0x60320
+E:  **    (INTLEVEL:0 EXCM: 0 UM:1 RING:0 WOE:1 OWB:3 CALLINC:2)
+E:  **  A0 0x80082838  SP 0x3ffe9230  A2 0x2  A3 0
+E:  **  A4 0xc8  A5 0x1  A6 0x20  A7 0x3ffb35e8
+E:  **  A8 0x60323  A9 0x3ffe91f0 A10 0xc9 A11 0
+E:  ** A12 0x3ffb3600 A13 0x3ffb0164 A14 0x3ffb0164 A15 0x20
+E:  ** LBEG 0x400014fd LEND 0x4000150d LCOUNT 0xffffff93
+E:  ** SAR 0x3
+E:  **  THREADPTR 0
+E: Backtrace:
+E: 0x40081c58:0x3ffe9230
+E: 0x40082835:0x3ffe9240
+E: 0x40082b27:0x3ffe9260
+E: 0x40082ec1:0x3ffe9280
+E: 0x40082a26:0x3ffe92b0
+E: 0x40082a4d:0x3ffe92d0
+E: 0x400d19ab:0x3ffe92f0
+E: >>> ZEPHYR FATAL ERROR 2: Stack overflow on CPU 0
+E: Current thread: 0x3ffb3398 (test_a_whole_day)
+E: Halting system

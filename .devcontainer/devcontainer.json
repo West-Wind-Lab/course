@@ -1,0 +1,35 @@
+// VS Code connected to Docker: with the extension "Dev Containers", VS Code opens this folder in the course's
+// box. It asks "Reopen in Container" when you open the folder; F1, "Dev Containers: Reopen in Container" does the
+// same. The first time makes the image, which takes some minutes. Lesson B02 shows it.
+{
+  "name": "West Wind Lab",
+
+  // the box: docker build -t westwind docker
+  "build": {
+    "context": "../docker",
+    "dockerfile": "../docker/Dockerfile"
+  },
+
+  // this folder is /work in it: -v .:/work
+  "workspaceFolder": "/work",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/work,type=bind",
+
+  // not root: what you build belongs to you
+  "remoteUser": "you",
+
+  // A real board on Linux: take the // away from the next line, then F1, "Dev Containers: Rebuild Container".
+  // It gives the box your USB and serial ports, also those of a board that you plug in later.
+  // "runArgs": ["-v", "/dev:/dev", "--device-cgroup-rule=c 189:* rmw", "--device-cgroup-rule=c 166:* rmw", "--device-cgroup-rule=c 188:* rmw"],
+
+  "customizations": {
+    "vscode": {
+      // C and C++: Ctrl+click finds Zephyr's own functions once you have built a program
+      "extensions": ["ms-vscode.cpptools"],
+      "settings": {
+        "C_Cpp.default.compileCommands": "/work/build/compile_commands.json",
+        "extensions.ignoreRecommendations": true,
+        "workbench.welcomePage.walkthroughs.openOnInstall": false
+      }
+    }
+  }
+}
