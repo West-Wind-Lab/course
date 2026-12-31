@@ -38,10 +38,13 @@ FLASH:       40044 B       128 KB     30.55%
 wind: 4.1 m/s
 ```
 
+**On the NUCLEO-F401RE** the station is made for a board with MCUboot (lesson I17): it lies above it in the flash, and
+alone it would not start. `--sysbuild` below builds both.
+
 **For the NUCLEO-F401RE**
 
 ```bash
-west build -p always -b nucleo_f401re lessons/A04-footprint/station
+west build -p always --sysbuild -b nucleo_f401re lessons/A04-footprint/station -- -DSB_CONFIG_BOOTLOADER_MCUBOOT=y
 ```
 
 On Linux, plug the board in, start the container with its port, and build in it as above:
@@ -56,8 +59,10 @@ Then, in the container, put the program on the board:
 west flash -r openocd
 ```
 
-On Windows and Mac, build as above, then flash `build/zephyr/zephyr.hex` from
-your own system with STM32CubeProgrammer ([Put a program on a
+On Windows and Mac, build as above, then flash
+`build/mcuboot/zephyr/zephyr.hex` and
+`build/station/zephyr/zephyr.signed.hex`, one after the other, from your own
+system with STM32CubeProgrammer ([Put a program on a
 board](../../README.md#put-a-program-on-a-board) says more).
 
 **For the ESP32-DevKitC**
@@ -85,6 +90,12 @@ board](../../README.md#put-a-program-on-a-board) says more):
 ```sh
 esptool --port COM3 write-flash 0x1000 build/zephyr/zephyr.bin
 ```
+
+**Without building anything:**
+[A04-footprint.zip](https://github.com/West-Wind-Lab/course/releases/latest/download/A04-footprint.zip)
+has the finished programs for the NUCLEO-F401RE and the ESP32-DevKitC, and a
+text that says how to put them on the board
+([more](../../README.md#download-the-finished-programs)).
 
 Everything at once:
 

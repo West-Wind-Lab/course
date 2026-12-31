@@ -1,9 +1,13 @@
 # Builds `python3 tools/build_lesson.py lessons/A04-footprint` checks. The
 # steps of the diet, and the build that must not fit, are in capture.sh.
 
+# boards/nucleo_f401re.conf makes this one for a board with MCUboot, and alone it would
+# not start: sysbuild builds both.
 [[build]]
 app = "station"
 board = "nucleo_f401re"
+sysbuild = true
+args = ["-DSB_CONFIG_BOOTLOADER_MCUBOOT=y"]
 
 [[build]]
 app = "station"

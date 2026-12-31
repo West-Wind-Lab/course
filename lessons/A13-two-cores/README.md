@@ -75,6 +75,11 @@ board](../../README.md#put-a-program-on-a-board) says more):
 esptool --port COM3 write-flash 0x1000 build/mcuboot/zephyr/zephyr.bin 0x20000 build/station/zephyr/zephyr.signed.bin 0x2c0000 build/sensor/zephyr/zephyr.signed.bin
 ```
 
+**Without building anything:**
+[A13-two-cores.zip](https://github.com/West-Wind-Lab/course/releases/latest/download/A13-two-cores.zip)
+has the finished program for the ESP32-DevKitC, and a text that says how to
+put it on the board ([more](../../README.md#download-the-finished-programs)).
+
 Everything at once:
 
 ```bash

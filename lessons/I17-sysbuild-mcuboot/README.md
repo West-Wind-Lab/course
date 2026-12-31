@@ -99,6 +99,12 @@ board](../../README.md#put-a-program-on-a-board) says more):
 esptool --port COM3 write-flash 0x1000 build/mcuboot/zephyr/zephyr.bin 0x20000 build/station/zephyr/zephyr.signed.bin
 ```
 
+**Without building anything:**
+[I17-sysbuild-mcuboot.zip](https://github.com/West-Wind-Lab/course/releases/latest/download/I17-sysbuild-mcuboot.zip)
+has the finished programs for the NUCLEO-F401RE and the ESP32-DevKitC, and a
+text that says how to put them on the board
+([more](../../README.md#download-the-finished-programs)).
+
 Everything at once:
 
 ```bash

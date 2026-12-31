@@ -6,11 +6,13 @@ app = "car"
 board = "native_sim"
 
 [[build]]
+name = "car-engine-esp32"
 app = "car"
 board = "esp32_devkitc/esp32/procpu"
 args = ["-DEXTRA_CONF_FILE=engine.conf"]
 
 [[build]]
+name = "car-dashboard-esp32"
 app = "car"
 board = "esp32_devkitc/esp32/procpu"
 args = ["-DEXTRA_CONF_FILE=dashboard.conf"]

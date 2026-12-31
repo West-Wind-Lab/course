@@ -2,7 +2,7 @@
 
 The code of the West Wind Lab video lessons, one folder per lesson, with a Docker image in which every
 example builds. The examples use Zephyr 4.5.0 and run in a simulator on your computer (`native_sim`), on a
-NUCLEO-F401RE and on an ESP32-DevKitC.
+NUCLEO-F401RE and on an ESP32-DevKitC. For these two boards you can also [download them finished](#download-the-finished-programs).
 
 ## Start with Docker
 
@@ -125,8 +125,8 @@ Docker", with the whole command.
 
 Each lesson's README has the lines for its own programs. They all work like this.
 
-<!-- TODO before publishing: try the lines for Linux with real boards, then delete this and the next line -->
-**The lines for Linux are not tried on a real board yet.**
+<!-- TODO before publishing: try the lines for Linux and a download with real boards, then delete this and the next line -->
+**The lines for Linux and the downloads are not tried on a real board yet.**
 
 **On Linux** the container can do it, if it gets the board's port. Plug the board in, start the container with
 one more option, build, and flash:
@@ -159,9 +159,23 @@ put the program on the board from your own system. Its files are in the folder `
   `build/zephyr/zephyr.bin` onto the small USB drive that the board shows.
 - ESP32-DevKitC: with [esptool](https://docs.espressif.com/projects/esptool/): `pip install esptool`, then
   `esptool --port COM3 write-flash 0x1000 build/zephyr/zephyr.bin` (your port instead of `COM3`).
-- A program with MCUboot (lessons I17, I22 and A11 to A13) is more than one file: its README names them.
+- A program with MCUboot (lessons I17, I22, A04 and A11 to A13) is more than one file: its README names them.
 
 A serial terminal at 115200 baud on the board's port shows what the program prints.
+
+## Download the finished programs
+
+You only want to see a lesson's program run on your board? Then you need no Docker, no Zephyr and no compiler. GitHub
+builds all of them from this code, and [the newest ones](https://github.com/West-Wind-Lab/course/releases/latest) are there as one
+zip file for each lesson. The lesson's README links its own.
+
+In it is a folder for each board, with every program as `.bin`, `.hex` (for the Nucleo) and `.elf` (for a debugger).
+`README.txt` says how to put one on the board. The Nucleo shows a small USB drive: copy the `.bin` file onto it. The
+ESP32 takes its `.bin` file from [a page of Espressif](https://espressif.github.io/esptool-js/) in Chrome or Edge, at the
+address `0x1000`, or from `esptool`.
+
+Each program for the ESP32 has started in Espressif's emulator before it goes there. A program with the name and the
+password of your Wi-Fi in it is not there: that one you have to build yourself.
 
 ## Lessons
 

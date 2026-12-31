@@ -70,6 +70,11 @@ board](../../README.md#put-a-program-on-a-board) says more):
 esptool --port COM3 write-flash 0x1000 build/zephyr/zephyr.bin
 ```
 
+**Without building anything:**
+[I20-bluetooth-le.zip](https://github.com/West-Wind-Lab/course/releases/latest/download/I20-bluetooth-le.zip)
+has the finished program for the ESP32-DevKitC, and a text that says how to
+put it on the board ([more](../../README.md#download-the-finished-programs)).
+
 Everything at once:
 
 ```bash

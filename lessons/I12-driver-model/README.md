@@ -55,6 +55,11 @@ On Windows and Mac, build as above, then flash `build/zephyr/zephyr.hex` from
 your own system with STM32CubeProgrammer ([Put a program on a
 board](../../README.md#put-a-program-on-a-board) says more).
 
+**Without building anything:**
+[I12-driver-model.zip](https://github.com/West-Wind-Lab/course/releases/latest/download/I12-driver-model.zip)
+has the finished program for the NUCLEO-F401RE, and a text that says how to
+put it on the board ([more](../../README.md#download-the-finished-programs)).
+
 Everything at once:
 
 ```bash

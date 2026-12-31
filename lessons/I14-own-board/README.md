@@ -42,6 +42,11 @@ board](../../README.md#put-a-program-on-a-board) says more).
 west build -p always -b wind_node lessons/I14-own-board/node/app -- -DEXTRA_ZEPHYR_MODULES=/work/lessons/I14-own-board/node
 ```
 
+**Without building anything:**
+[I14-own-board.zip](https://github.com/West-Wind-Lab/course/releases/latest/download/I14-own-board.zip)
+has the finished program for the NUCLEO-F401RE, and a text that says how to
+put it on the board ([more](../../README.md#download-the-finished-programs)).
+
 Everything at once:
 
 ```bash
